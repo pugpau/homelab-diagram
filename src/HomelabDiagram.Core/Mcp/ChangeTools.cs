@@ -23,7 +23,7 @@ internal static partial class ChangeTools
 {
     public static readonly IReadOnlySet<string> Names = new HashSet<string>
     {
-        "add_device", "add_devices", "add_node", "update_node", "connect", "set_network", "move_node", "arrange", "route_link", "remove", "apply_commands",
+        "add_device", "add_devices", "add_node", "update_node", "set_status", "connect", "set_network", "move_node", "arrange", "route_link", "remove", "apply_commands",
         "undo_last",
     };
 
@@ -40,6 +40,7 @@ internal static partial class ChangeTools
                 "add_devices" => AddDevices(args, ctx),
                 "add_node" => AddNode(args, ctx),
                 "update_node" => UpdateNode(args, ctx),
+                "set_status" => SetStatus(args, ctx),
                 "connect" => Connect(args, ctx),
                 "set_network" => SetNetwork(args, ctx),
                 "move_node" => MoveNode(args, ctx),
@@ -358,6 +359,60 @@ internal static partial class ChangeTools
         foreach (var gone in p.Links.Where(l => w.P.FindLink(l.Id) is null))
             w.Warnings.Add($"The cable {gone.Id} ({Port(p, gone.A)} → {Port(p, gone.B)}) went with its port.");
         return w.Done($"Changed {Named(n)}: {string.Join("; ", changed)}.", N("Assistant: change {0}"), n.DisplayName);
+    }
+
+    // ------------------------------------------------------------------ set_status (netmap FR-D12)
+
+    private static readonly HashSet<string> StatusWords = ["ok", "warning", "critical", "unknown"];
+    private static readonly HashSet<string> ConfidenceWords = ["confirmed", "inferred", "unknown"];
+
+    /// <summary>The status layer in one call: status, issues, lastSeen and source of cards, status of ports, status, issues and
+    /// confidence of links. Every item is checked before anything is built, so a refused call changes nothing.</summary>
+    private static ToolOutcome SetStatus(JsonObject a, ToolContext ctx)
+    {
+        var p = ctx.Project;
+        if (a["items"] is not JsonArray items || items.Count == 0) throw new ArgumentException("items is required: at least one card, port or link");
+        var w = new Work(p);
+        var touched = new List<string>();
+        foreach (var node in items)
+        {
+            if (node is not JsonObject it) throw new ArgumentException("each item is an object");
+            foreach (var (key, words) in new[] { ("status", StatusWords), ("confidence", ConfidenceWords) })
+                if (it.TryGetPropertyValue(key, out var v) && v is not null && (v.GetValueKind() != System.Text.Json.JsonValueKind.String || !words.Contains(v.GetValue<string>())))
+                    throw new Refused($"'{v}' is not a {key}: {string.Join(", ", words)}.");
+            var props = new JsonObject();
+            foreach (var k in new[] { "status", "issues", "lastSeen", "source", "confidence" })
+                if (it.TryGetPropertyValue(k, out var v)) props[k] = v?.DeepClone();
+            if (Text(it, "link") is { } linkId)
+            {
+                if (p.FindLink(linkId) is null) throw new Refused($"There is no link '{linkId}'.");
+                props.Remove("lastSeen");
+                props.Remove("source");
+                if (props.Count == 0) continue;
+                w.Do(new SetLink { Id = linkId, Props = props }, "status");
+                touched.Add($"link {linkId}");
+                continue;
+            }
+            var id = Text(it, "id") ?? throw new ArgumentException("each item names a card (id) or a link (link)");
+            var n = NodeArg(p, id, "id");
+            if (Text(it, "port") is { } port)
+            {
+                var ports = n switch { DeviceNode d => d.Ports, InternetNode i => i.Ports, _ => [] };
+                if (ports.All(x => x.Id != port)) throw new Refused($"{Named(n)} has no port '{port}'.");
+                var pp = new JsonObject();
+                if (props.TryGetPropertyValue("status", out var st)) pp["status"] = st?.DeepClone();
+                if (pp.Count == 0) continue;
+                w.Do(new SetPort { Node = id, Port = port, Props = pp }, "status");
+                touched.Add($"{Named(n)} port {port}");
+                continue;
+            }
+            props.Remove("confidence");
+            if (props.Count == 0) continue;
+            w.Do(new SetNodeProps { Id = id, Props = props }, "status");
+            touched.Add(Named(n));
+        }
+        return w.Done($"Set the status of {touched.Count}: {string.Join("; ", touched)}.",
+            N("Assistant: set the status of {0} items"), touched.Count.ToString(CultureInfo.InvariantCulture));
     }
 
     // ------------------------------------------------------------------ connect

@@ -183,6 +183,7 @@ If you have the `homelab-diagram` MCP tools (`get_overview`, `add_device`, `conn
 - A link that `render` shows through a card or on top of another, and that `arrange` doesn't fix: `get_node` on the link gives its route and what it runs under or along, in diagram px (a card's `get_node` gives its bounds), and `route_link` sets its corners (and which edge each end touches) by hand; `reset: true` gives it back to the editor. Use it for that only, not to draw routes the editor would make anyway.
 - Each call is one undo step in their tab ("Assistant: …"); `undo_last` takes back yours while it is still the last one. For bulk work use `add_devices` and `apply_commands` (ports, link details, many commands in one step).
 - At the end, remind them to **Save file**, and go through "Before they share it" below.
+- A monitoring tool (netmap) uses `set_status` to colour cards, ports and links by health (ok, warning, critical, unknown) and to attach its problem records; the Layers menu's "Status (monitoring)" row hides that layer. You don't set statuses yourself.
 
 Without the tools, write the project file as described above. If the user would rather watch the diagram being built, they can connect you: **Connect an assistant** in the editor's status bar (the download, Docker or `dotnet run`; not the online version), see the README.
 

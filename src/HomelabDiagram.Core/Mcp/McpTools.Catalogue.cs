@@ -145,6 +145,25 @@ public static partial class McpTools
             },"required":["id"],"additionalProperties":false}
             """),
 
+        Changer("set_status", "Set the health of cards, ports and links",
+            """
+            For a monitoring tool (netmap): sets the status (ok, warning, critical, unknown) and the problem records of cards, ports and links in one call, one undo step. Each item names a card (id), a port on it (id + port) or a link (link). status colours it on the diagram; issues replaces the card's or link's list of problems (type, severity, firstDetected, lastSeen, value, threshold, source, resolvedAt, causedBy); lastSeen and source are the card's; confidence (confirmed / inferred / unknown) is a link's. null removes a field. Ports take status only. Nothing else about the cards changes.
+            """,
+            """
+            {"type":"object","properties":{
+              "items":{"type":"array","minItems":1,"items":{"type":"object","properties":{
+                "id":{"type":"string","description":"The card (device, item, internet node)."},
+                "port":{"type":"string","description":"With id: a port on that card; then only status applies."},
+                "link":{"type":"string","description":"A link's id instead of a card."},
+                "status":{"type":["string","null"],"enum":["ok","warning","critical","unknown",null]},
+                "issues":{"type":["array","null"],"items":{"type":"object","additionalProperties":true}},
+                "lastSeen":{"type":["string","null"]},
+                "source":{"type":["string","null"]},
+                "confidence":{"type":["string","null"],"enum":["confirmed","inferred","unknown",null]}
+              },"additionalProperties":false}}
+            },"required":["items"],"additionalProperties":false}
+            """),
+
         Adder("connect", "Link two cards",
             """
             Adds a link from a to b. kind: cable (network cable, port to port; from_port/to_port default to a free port, or a new one), wireless (Wi-Fi from the access point or router to the client; label = the SSID), tunnel (WireGuard or site-to-site VPN, the internet line to the ISP box), power (from the UPS or PDU to what it feeds; label = the outlet), console (KVM, serial, a UPS's USB to the host it shuts down), flow (data a → b: port forward from the internet, label 443/tcp; reverse proxy to an app, label = host name; backup from the pool to its target; mount from a host to a pool, label = the shares), powerline (network over the mains wiring between two devices, or two powerline adapter cards (template plc); label = the rate, e.g. 600 Mbit/s; network = what it carries). Default kind: what the editor picks for the two cards (the internet and a box: the tunnel into its WAN port). Wi-Fi, power and flows end on the card, without ports. Link aggregation: one connect per member cable, each with the same bond.

@@ -462,6 +462,9 @@
   <data name="Assistant: run {0} commands" xml:space="preserve">
     <value>Assistant: run {0} commands</value>
   </data>
+  <data name="Assistant: set the status of {0} items" xml:space="preserve">
+    <value>Assistant: set the status of {0} items</value>
+  </data>
   <data name="Assistant: {0}" xml:space="preserve">
     <value>Assistant: {0}</value>
   </data>
