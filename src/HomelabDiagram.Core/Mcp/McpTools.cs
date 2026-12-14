@@ -51,7 +51,7 @@ public static partial class McpTools
         "addPort", "setPort", "removePort",
         "connect", "disconnect", "setLink", "moveLinkEnd", "reverseLink",
         "addVlan", "setVlan", "removeVlan",
-        "setMeta", "setRedaction", "setLayers", "setThemeColors",
+        "setMeta", "setRedaction", "setLayers", "setStatusLayer", "setThemeColors",
     ];
 
     /// <summary>Examples of <c>apply_commands</c> commands, quoted in its description (a test reads each as a command).</summary>

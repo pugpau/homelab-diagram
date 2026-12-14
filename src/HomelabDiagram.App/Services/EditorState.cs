@@ -129,6 +129,37 @@ public sealed class EditorState
     /// <summary>A problem's text in the editor's language, with its values filled in.</summary>
     public string Describe(Problem p) => L[p.Text, [.. p.Args]];
 
+    /// <summary>One open problem a monitoring tool reported (netmap): where it is and what it says.</summary>
+    public sealed record IssueRow(Issue Issue, string Where, string? Node, string? Link)
+    {
+        public int Rank => Issue.Severity == "critical" ? 2 : Issue.Severity == "warning" ? 1 : 0;
+    }
+
+    private Project? _issuesFor;
+    private IReadOnlyList<IssueRow> _issues = [];
+
+    /// <summary>The open issues of every card, port and link, worst first (worked out once per change).</summary>
+    public IReadOnlyList<IssueRow> Issues
+    {
+        get
+        {
+            if (!ReferenceEquals(_issuesFor, Project))
+            {
+                var rows = new List<IssueRow>();
+                foreach (var n in Project.Nodes)
+                    foreach (var i in StatusInfo.OpenIssues(n))
+                        rows.Add(new IssueRow(i, n.DisplayName, n.Id, null));
+                foreach (var l in Project.Links)
+                    foreach (var i in (l.Issues ?? []).Where(i => i.Open))
+                        rows.Add(new IssueRow(i, $"{Project.Find(l.A.Node)?.DisplayName ?? l.A.Node} – {Project.Find(l.B.Node)?.DisplayName ?? l.B.Node}", null, l.Id));
+                (_issues, _issuesFor) = (rows.OrderByDescending(r => r.Rank).ThenBy(r => r.Where, StringComparer.CurrentCulture).ToList(), Project);
+            }
+            return _issues;
+        }
+    }
+
+    public int CriticalIssues => Issues.Count(r => r.Issue.Severity == "critical");
+
     private void OnHistoryChanged()
     {
         LastInfo = null;

@@ -2140,12 +2140,20 @@
         ]
       }
     },
+    "hideStatus": {
+      "description": "The \"status\" layer is off: the health colours and marks a monitoring tool set (status, issues) are not drawn, on the canvas and in exports. Missing = drawn.",
+      "type": "boolean"
+    },
     "icons": {
       "description": "Embedded icon SVGs by name: downloaded icons and the user's own images (custom-…), so a project file is self-contained.",
       "type": "object",
       "additionalProperties": {
         "type": "string"
       }
+    },
+    "showsStatus": {
+      "description": "Are the health colours and marks drawn (the \"status\" layer)?",
+      "type": "boolean"
     },
     "topLevel": {
       "type": [

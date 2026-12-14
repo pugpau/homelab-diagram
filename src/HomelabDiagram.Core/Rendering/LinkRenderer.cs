@@ -67,7 +67,17 @@ public static class LinkRenderer
         var t = ctx.Theme;
         var c = rc.Link;
         var look = LookOf(ctx, c);
-        var g = d.Group(c.Kind is LinkKind.Cable or LinkKind.Console or LinkKind.Tunnel or LinkKind.Powerline ? "cable" : $"link link-{Key(c.Kind)}").A("data-cable", c.Id);
+        var cls = c.Kind is LinkKind.Cable or LinkKind.Console or LinkKind.Tunnel or LinkKind.Powerline ? "cable" : $"link link-{Key(c.Kind)}";
+        // the status layer (netmap): a warning or fault colours the line; an inferred link (from a MAC table) is dashed
+        var statusColor = ctx.StatusColor(c.Status);
+        if (statusColor is not null)
+        {
+            cls += $" status status-{RenderContext.StatusWord(c.Status)}";
+            look = look with { Trunk = false, Color = statusColor };
+        }
+        var inferred = c.Confidence == LinkConfidence.Inferred;
+        if (inferred) cls += " confidence-inferred";
+        var g = d.Group(cls).A("data-cable", c.Id);
         var pts = rc.Points;
         var drawn = look.Width;
         if (rc.Over && pts.Count >= 2)
@@ -100,7 +110,7 @@ public static class LinkRenderer
                 break;
             default:
                 g.Add(d.Line(pts, t.Background, look.Width + 6, cap: "butt"));   // knock-out where cables cross
-                g.Add(look.Trunk ? d.Trunk(pts, look.Width) : d.Line(pts, look.Color, look.Width));
+                g.Add(look.Trunk && !inferred ? d.Trunk(pts, look.Width) : d.Line(pts, look.Color, look.Width, inferred ? "9 6" : null));
                 break;
         }
         if (ctx.Options.Editor)

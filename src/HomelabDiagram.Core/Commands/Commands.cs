@@ -30,6 +30,7 @@ namespace HomelabDiagram.Core.Commands;
 [JsonDerivedType(typeof(MoveLinkEnd), "moveLinkEnd")]
 [JsonDerivedType(typeof(ReverseLink), "reverseLink")]
 [JsonDerivedType(typeof(SetLayers), "setLayers")]
+[JsonDerivedType(typeof(SetStatusLayer), "setStatusLayer")]
 [JsonDerivedType(typeof(AddVlan), "addVlan")]
 [JsonDerivedType(typeof(SetVlan), "setVlan")]
 [JsonDerivedType(typeof(RemoveVlan), "removeVlan")]
@@ -742,6 +743,15 @@ public sealed record SetLayers : Command
         var hidden = Hidden.Distinct().OrderBy(k => k).ToImmutableList();
         return CommandResult.Success(p with { HiddenLayers = hidden.IsEmpty ? null : hidden });
     }
+}
+
+/// <summary>Shows or hides the "status" layer: the health colours and marks a monitoring tool set (netmap).</summary>
+public sealed record SetStatusLayer : Command
+{
+    public bool Hidden { get; init; }
+    protected override string Describe() => Hidden ? "Hide status" : "Show status";
+
+    protected override CommandResult Run(Project p) => CommandResult.Success(p with { HideStatus = Hidden });
 }
 
 public sealed record AddVlan : Command

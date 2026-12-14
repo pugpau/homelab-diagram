@@ -197,6 +197,33 @@
                 <span class="muted">@L["Click a row for its details. Edit to change cells, add devices or delete rows."]</span>
             }
         </div>
+        @if (State.Issues.Count > 0)
+        {
+            @* netmap FR-D22: the problems a monitoring tool found, worst first; a click goes to the card or the link *@
+            <div class="menu-anchor inv-problems-anchor">
+                <button type="button" class="btn ghost small inv-problems-btn inv-issues-btn @(State.CriticalIssues > 0 ? "critical" : "warning")" aria-haspopup="menu" aria-expanded="@(_menu == "issues" ? "true" : "false")"
+                        title="@L["Faults and warnings reported by the monitoring (netmap), worst first"]" @onclick='() => ToggleMenu("issues")'>
+                    <svg class="inv-warn-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v5M12 16v.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    @(State.CriticalIssues > 0 ? L["{0} faults, {1} warnings", State.CriticalIssues, State.Issues.Count - State.CriticalIssues] : L["{0} warnings", State.Issues.Count])
+                    <svg class="inv-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                @if (_menu == "issues")
+                {
+                    <div class="menu-backdrop fixed" @onclick="CloseMenu"></div>
+                    <div class="context-menu dropdown inv-problem-menu" role="menu" aria-label="@L["Faults and warnings"]" tabindex="-1" @ref="_menuEl" @onkeydown="MenuKey">
+                        <div class="menu-head">@L["Click one to go to its card or link"]</div>
+                        @foreach (var row in State.Issues)
+                        {
+                            var issue = row;
+                            <button type="button" role="menuitem" class="menu-item inv-problem inv-issue-@issue.Issue.Severity" @onclick="() => ShowIssue(issue)">
+                                <span class="inv-issue-sev" aria-hidden="true">@(issue.Issue.Severity == "critical" ? "▲" : "●")</span>
+                                <span><strong>@issue.Where</strong> · @issue.Issue.Type @(issue.Issue.Value is { } v ? $"· {v}" : "") <span class="muted">@(issue.Issue.LastSeen is { Length: >= 16 } ls ? ls[..16].Replace('T', ' ') : "")</span></span>
+                            </button>
+                        }
+                    </div>
+                }
+            </div>
+        }
         @if (State.Problems.Count > 0)
         {
             @* the list opens only on request, over the table *@
@@ -904,6 +931,29 @@
     {
         if (State.Selection.Single != id) State.SelectNode(id);
         return OnShow.InvokeAsync(id);
+    }
+
+    private async Task ShowIssue(EditorState.IssueRow row)
+    {
+        _menu = null;
+        if (row.Link is { } link && State.Project.FindLink(link) is not null)
+        {
+            State.SelectCable(link);
+            await OnShow.InvokeAsync(row.Link);
+            return;
+        }
+        if (row.Node is not { } id || State.Project.Find(id) is null) return;
+        var r = RowFor(id);
+        if (r is null)
+        {
+            State.SelectNode(id);
+            await OnShow.InvokeAsync(id);
+            return;
+        }
+        if (!_shown.Any(x => x.Id == r)) _query = "";
+        _revealed = null;
+        State.SelectNode(r);
+        if (!Editing) await OnDetails.InvokeAsync(true);
     }
 
     private async Task ShowProblem(Problem p)

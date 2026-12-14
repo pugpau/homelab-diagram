@@ -19,9 +19,25 @@
         <div class="menu-backdrop fixed" @onclick="Close"></div>
         <div class="context-menu dropdown" role="menu" aria-label="@L["Layers"]" tabindex="-1" @ref="_menu" @onkeydown="Key">
             <div class="menu-head">@L["Show on the diagram"]</div>
-            @if (InUse.Count == 0)
+            @if (InUse.Count == 0 && StatusCount == 0)
             {
                 <p class="menu-empty">@L["No links yet. Cables, power, Wi-Fi, tunnels and flows you add can be shown or hidden here."]</p>
+            }
+            @if (StatusCount > 0)
+            {
+                var shown = State.Project.ShowsStatus;
+                <button type="button" role="menuitemcheckbox" aria-checked="@(shown ? "true" : "false")" class="menu-item toggle-item"
+                        title="@L["The health colours and marks a monitoring tool set (netmap): on the diagram and in exports"]"
+                        @onclick="() => State.Dispatch(new HomelabDiagram.Core.Commands.SetStatusLayer { Hidden = shown })">
+                    <span class="menu-check" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="m2.5 6.2 2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                    <span class="layer-sample status" style="color:@State.Layout.Ctx.Theme.StatusCritical" aria-hidden="true"></span>
+                    <span>@L["Status (monitoring)"]</span>
+                    <span class="menu-note">@StatusCount</span>
+                </button>
+                @if (InUse.Count > 0)
+                {
+                    <div class="menu-sep" role="separator"></div>
+                }
             }
             @foreach (var (kind, count) in InUse)
             {
@@ -50,7 +66,11 @@
 
     private IReadOnlyList<(LinkKinds.Entry Kind, int Count)> InUse => LinkKinds.InUse(State.Project);
 
-    private int HiddenCount => InUse.Count(k => !State.Project.Shows(k.Kind.Kind));
+    private int HiddenCount => InUse.Count(k => !State.Project.Shows(k.Kind.Kind)) + (StatusCount > 0 && !State.Project.ShowsStatus ? 1 : 0);
+
+    /// <summary>Cards and links a monitoring tool gave a status: the status layer is offered when there are any.</summary>
+    private int StatusCount => State.Project.Nodes.Count(n => n.Status is not null || n.Issues is { Count: > 0 })
+        + State.Project.Links.Count(l => l.Status is not null || l.Confidence is not null);
 
     protected override void OnInitialized() => State.Changed += Refresh;
     public void Dispose() => State.Changed -= Refresh;

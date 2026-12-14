@@ -633,6 +633,9 @@
   <data name="Click a row to see everything about it here: its addresses, ports, what runs on it and its links." xml:space="preserve">
     <value>Click a row to see everything about it here: its addresses, ports, what runs on it and its links.</value>
   </data>
+  <data name="Click one to go to its card or link" xml:space="preserve">
+    <value>Click one to go to its card or link</value>
+  </data>
   <data name="Click one to go to its row" xml:space="preserve">
     <value>Click one to go to its row</value>
   </data>
@@ -1164,6 +1167,12 @@
   <data name="Faint text" xml:space="preserve">
     <value>Faint text</value>
   </data>
+  <data name="Faults and warnings" xml:space="preserve">
+    <value>Faults and warnings</value>
+  </data>
+  <data name="Faults and warnings reported by the monitoring (netmap), worst first" xml:space="preserve">
+    <value>Faults and warnings reported by the monitoring (netmap), worst first</value>
+  </data>
   <data name="Field {0}" xml:space="preserve">
     <value>Field {0}</value>
   </data>
@@ -1319,6 +1328,9 @@
   </data>
   <data name="Hide public IP addresses when redacted" xml:space="preserve">
     <value>Hide public IP addresses when redacted</value>
+  </data>
+  <data name="Hide status" xml:space="preserve">
+    <value>Hide status</value>
   </data>
   <data name="Hide the domain when redacted" xml:space="preserve">
     <value>Hide the domain when redacted</value>
@@ -2730,6 +2742,9 @@
   <data name="Show ports as a row" xml:space="preserve">
     <value>Show ports as a row</value>
   </data>
+  <data name="Show status" xml:space="preserve">
+    <value>Show status</value>
+  </data>
   <data name="Show the diagram" xml:space="preserve">
     <value>Show the diagram</value>
   </data>
@@ -2837,6 +2852,9 @@
   </data>
   <data name="Starting a new diagram" xml:space="preserve">
     <value>Starting a new diagram</value>
+  </data>
+  <data name="Status (monitoring)" xml:space="preserve">
+    <value>Status (monitoring)</value>
   </data>
   <data name="Stop editing (Esc)" xml:space="preserve">
     <value>Stop editing (Esc)</value>
@@ -2993,6 +3011,9 @@
   </data>
   <data name="The first time the assistant uses the diagram, this tab asks you to allow it. What it reads is sent to that assistant's provider." xml:space="preserve">
     <value>The first time the assistant uses the diagram, this tab asks you to allow it. What it reads is sent to that assistant's provider.</value>
+  </data>
+  <data name="The health colours and marks a monitoring tool set (netmap): on the diagram and in exports" xml:space="preserve">
+    <value>The health colours and marks a monitoring tool set (netmap): on the diagram and in exports</value>
   </data>
   <data name="The hostname comes from Public host and Local name: show those columns to change it." xml:space="preserve">
     <value>The hostname comes from Public host and Local name: show those columns to change it.</value>
@@ -3618,6 +3639,9 @@
   <data name="{0} doesn't apply to {1}." xml:space="preserve">
     <value>{0} doesn't apply to {1}.</value>
   </data>
+  <data name="{0} faults, {1} warnings" xml:space="preserve">
+    <value>{0} faults, {1} warnings</value>
+  </data>
   <data name="{0} fields" xml:space="preserve">
     <value>{0} fields</value>
   </data>
@@ -3719,6 +3743,9 @@
   </data>
   <data name="{0} usable" xml:space="preserve">
     <value>{0} usable</value>
+  </data>
+  <data name="{0} warnings" xml:space="preserve">
+    <value>{0} warnings</value>
   </data>
   <data name="{0} zones" xml:space="preserve">
     <value>{0} zones</value>

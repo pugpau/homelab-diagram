@@ -31,6 +31,27 @@ public sealed class RenderContext
         _vlans = project.Vlans.ToDictionary(v => v.Id);
     }
 
+    /// <summary>Draw the health colours and marks (the project's "status" layer is on)?</summary>
+    public bool ShowsStatus => Project.ShowsStatus;
+
+    /// <summary>The theme colour of a status; null for none or ok.</summary>
+    public string? StatusColor(NodeStatus? s) => !ShowsStatus ? null : s switch
+    {
+        NodeStatus.Critical => Theme.StatusCritical,
+        NodeStatus.Warning => Theme.StatusWarning,
+        NodeStatus.Unknown => Theme.StatusUnknown,
+        _ => null,
+    };
+
+    /// <summary>The CSS word of a status ("critical", "warning", "unknown"); null for none or ok.</summary>
+    public static string? StatusWord(NodeStatus? s) => s switch
+    {
+        NodeStatus.Critical => "critical",
+        NodeStatus.Warning => "warning",
+        NodeStatus.Unknown => "unknown",
+        _ => null,
+    };
+
     private Redactor? _redactor;
     /// <summary>Hides the domain and public IPs in redacted output.</summary>
     public Redactor Redactor => _redactor ??= new Redactor(Project, Options.Redacted);

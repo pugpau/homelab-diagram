@@ -104,6 +104,26 @@ internal sealed class DeviceRenderer(Draw d)
         var addrColor = n.Vlan is null ? T.Trunk : color;
         var fill = n.Role switch { "switch" => T.SwitchFill, "server" => "#0f151e", _ => T.Panel };
         var sw = n.Role == "server" ? 2 : 1.6;
+        // the status layer (netmap): a warning or fault colours the frame and adds a mark; a card not seen lately is faded
+        var worst = StatusInfo.Worst(p, n);
+        var statusColor = Ctx.StatusColor(worst);
+        var cls = "node device";
+        if (statusColor is not null)
+        {
+            stroke = statusColor;
+            sw = worst == NodeStatus.Critical ? sw + 1.2 : sw + 0.6;
+            cls += $" status status-{RenderContext.StatusWord(worst)}";
+        }
+        if (n.Tags?.Contains("netmap:lost-candidate") == true)
+        {
+            cls += " lost-candidate";
+            g.A("opacity", 0.45);
+        }
+        if (cls != "node device")
+        {
+            g.Attrs.RemoveAll(a => a.Key == "class");
+            g.A("class", cls);
+        }
 
         // ---- header: icons + model / address / OS / config
         var body = new List<SvgEl?>();
@@ -377,6 +397,7 @@ internal sealed class DeviceRenderer(Draw d)
         }
 
         g.Add(Folder(0, B, width, bodyH, tabW, fill, stroke, sw, n.IsCluster ? "9 6" : null));
+        if (statusColor is not null) g.Add(StatusMark(worst!.Value, statusColor, width - 14, B + 14));
         if (glyph is not null) g.Add(d.Icon(glyph, 14, B - Tab + 8, 20));
         g.Add(Ctx.Link(n, TabTitle(0, B, n.Name, n.Type, glyph)));
         if (overlays.Count > 0) g.Add(d.OverlayDots(TabTextEnd(n.Name, n.Type, glyph) + 10, B - Tab / 2, overlays));
@@ -425,9 +446,30 @@ internal sealed class DeviceRenderer(Draw d)
         return room;
     }
 
+    /// <summary>The mark beside the status colour, so a fault is told from a warning without colour: a triangle with "!" for a
+    /// fault, a circle with "!" for a warning, a circle with "?" for unknown. Centred at (cx, cy).</summary>
+    private SvgEl StatusMark(NodeStatus status, string color, double cx, double cy)
+    {
+        var g = d.Group($"status-mark status-mark-{RenderContext.StatusWord(status)}");
+        if (status == NodeStatus.Critical)
+        {
+            g.Add(d.Path($"M{Draw.F(cx)},{Draw.F(cy - 9)} L{Draw.F(cx + 9.5)},{Draw.F(cy + 7.5)} L{Draw.F(cx - 9.5)},{Draw.F(cy + 7.5)} Z", color, T.Background, 1.5));
+            g.Add(d.Text(cx, cy + 5.5, "!", 11, T.Background, 800, "middle"));
+        }
+        else
+        {
+            g.Add(new SvgEl("circle").A("cx", cx).A("cy", cy).A("r", 8.5).A("fill", color).A("stroke", T.Background).A("stroke-width", 1.5));
+            g.Add(d.Text(cx, cy + 4.5, status == NodeStatus.Unknown ? "?" : "!", 11, T.Background, 800, "middle"));
+        }
+        g.Add(new SvgEl("title") { Text = RenderContext.StatusWord(status) });
+        return g;
+    }
+
     private SvgEl Jack(DeviceNode n, Port port, double cx, double y, double w, double labelRoom)
     {
         var g = d.Group("jack");
+        var portStatus = Ctx.StatusColor(port.Status);
+        if (portStatus is not null) g.A("class", $"jack jack-status jack-status-{RenderContext.StatusWord(port.Status)}");
         var cable = Ctx.Project.LinkAt(n.Id, port.Id);
         var x = cx - w / 2;
         const double h = 36;
@@ -446,7 +488,8 @@ internal sealed class DeviceRenderer(Draw d)
             else if (unt is null && !tagged) (jf, js) = (T.Unknown + "44", T.Unknown);
             else if (!tagged) (jf, js) = (Ctx.VlanColor(unt) + "55", Ctx.VlanColor(unt));
             else (jf, js) = (T.JackTrunk, T.Trunk);
-            g.Add(d.Rect(x, y, w, h, rx: 5, fill: jf, stroke: js, sw: 1.4));
+            if (portStatus is not null) js = portStatus;
+            g.Add(d.Rect(x, y, w, h, rx: 5, fill: jf, stroke: js, sw: portStatus is null ? 1.4 : 2.2));
             if (port.Type == PortType.Sfp)
                 g.Add(d.Fill(x + 8, y + 9, w - 16, h - 18, T.JackHole, 2));
             else if (port.Type == PortType.Other)
@@ -454,6 +497,14 @@ internal sealed class DeviceRenderer(Draw d)
             else
                 g.Add(d.Path($"M{Draw.F(x + 10)},{Draw.F(y + h - 8)} v-14 h6 v-5 h{Draw.F(w - 32)} v5 h6 v14 z", T.JackHole));
             g.Add(d.Ticks(cx, y + 41, port.Untagged, port.Tagged));
+            if (portStatus is not null)
+            {
+                // the mark: a cross over the hole for a fault, a dot at the corner for a warning or unknown
+                if (port.Status == NodeStatus.Critical)
+                    g.Add(d.Path($"M{Draw.F(x + 8)},{Draw.F(y + 8)} L{Draw.F(x + w - 8)},{Draw.F(y + h - 8)} M{Draw.F(x + w - 8)},{Draw.F(y + 8)} L{Draw.F(x + 8)},{Draw.F(y + h - 8)}", "none", portStatus, 2.4));
+                else
+                    g.Add(new SvgEl("circle").A("cx", x + w - 4).A("cy", y + 4).A("r", 4).A("fill", portStatus).A("stroke", T.Background).A("stroke-width", 1.2));
+            }
         }
         g.Add(d.Text(cx, y - 7, port.Label ?? port.Id, 11, T.Muted, 500, "middle", mono: true));
         var below = JackLabel(n, port, out var free);

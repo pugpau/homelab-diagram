@@ -45,6 +45,14 @@ public sealed record Theme
     public required string UsageTrack { get; init; }
     /// <summary>A pool's usage bar from 85 % used.</summary>
     public required string UsageWarn { get; init; }
+    /// <summary>A card, port or cable a monitoring tool reports as fine (netmap). Defaults when a theme leaves them out.</summary>
+    public string StatusOk { get; init; } = "#3fb950";
+    /// <summary>…as a warning.</summary>
+    public string StatusWarning { get; init; } = "#f0883e";
+    /// <summary>…as a fault.</summary>
+    public string StatusCritical { get; init; } = "#ff5f5f";
+    /// <summary>…as not monitored or not seen lately.</summary>
+    public string StatusUnknown { get; init; } = "#8d9aab";
     public Dictionary<string, double> SpeedWidths { get; init; } = [];
     public double TrunkExtra { get; init; } = 3.4;
 
@@ -108,6 +116,7 @@ public sealed record Theme
         "trunk", "trunkBorder", "hardware", "hardwareTile", "hardwareTileBorder", "switchFill",
         "jackFree", "jackTrunk", "jackHole", "unknown", "cloudFill", "cloudEdge", "selection", "power", "flow",
         "disk", "diskEdge", "diskAccent", "usageTrack", "usageWarn",
+        "statusOk", "statusWarning", "statusCritical", "statusUnknown",
     ];
 
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Theme, Dictionary<object, Theme>> Derived = new();

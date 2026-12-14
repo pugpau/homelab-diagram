@@ -20,6 +20,10 @@ public sealed record Project
     public ImmutableList<Link> Links { get; init; } = [];
     /// <summary>Link kinds that are not drawn, on the canvas and in exports (and get no legend row). Null = all are drawn.</summary>
     public ImmutableList<LinkKind>? HiddenLayers { get; init; }
+    /// <summary>The "status" layer is off: the health colours and marks a monitoring tool set (status, issues) are not drawn, on the
+    /// canvas and in exports. Missing = drawn.</summary>
+    [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)]
+    public bool HideStatus { get; init; }
     /// <summary>Embedded icon SVGs by name: downloaded icons and the user's own images (custom-…), so a project file is self-contained.</summary>
     public ImmutableDictionary<string, string> Icons { get; init; } = ImmutableDictionary<string, string>.Empty;
 
@@ -30,6 +34,8 @@ public sealed record Project
 
     /// <summary>Is this kind of link drawn (not in <see cref="HiddenLayers"/>)?</summary>
     public bool Shows(LinkKind kind) => HiddenLayers is null || !HiddenLayers.Contains(kind);
+    /// <summary>Are the health colours and marks drawn (the "status" layer)?</summary>
+    public bool ShowsStatus => !HideStatus;
 
     public IEnumerable<Node> Children(string? parentId) => Nodes.Where(n => n.Parent == parentId);
     public IEnumerable<Node> TopLevel => Children(null);

@@ -866,6 +866,13 @@ a.btn { text-decoration: none; }
 .inv-pill svg { width: 14px; height: 14px; }
 .inv-problems-anchor { flex: none; margin-left: auto; }
 .inv-problems-btn { gap: var(--s2); color: var(--text); }
+/* netmap: faults and warnings a monitoring tool reported (the status layer) */
+.inv-issues-btn.critical { color: #ff5f5f; }
+.inv-issues-btn.warning { color: #f0883e; }
+.inv-issue-sev { width: 1.2em; display: inline-block; }
+.inv-issue-critical .inv-issue-sev { color: #ff5f5f; }
+.inv-issue-warning .inv-issue-sev { color: #f0883e; }
+.layer-sample.status { background: currentColor; height: 10px; width: 10px; border-radius: 50%; }
 .inv-warn-icon { width: 20px; height: 20px; color: var(--warn); flex: none; }
 .inv-chevron { width: 16px; height: 16px; flex: none; color: var(--text-muted); }
 .inv-problem-menu { left: auto; right: 0; width: min(560px, 70vw); max-height: min(360px, 60vh); overflow-y: auto; }
