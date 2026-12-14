@@ -363,8 +363,8 @@ internal static partial class ChangeTools
 
     // ------------------------------------------------------------------ set_status (netmap FR-D12)
 
-    private static readonly HashSet<string> StatusWords = ["ok", "warning", "critical", "unknown"];
-    private static readonly HashSet<string> ConfidenceWords = ["confirmed", "inferred", "unknown"];
+    private static readonly HashSet<string> StatusWords = new(["ok", "warning", "critical", "unknown"], StringComparer.OrdinalIgnoreCase);
+    private static readonly HashSet<string> ConfidenceWords = new(["confirmed", "inferred", "unknown"], StringComparer.OrdinalIgnoreCase);
 
     /// <summary>The status layer in one call: status, issues, lastSeen and source of cards, status of ports, status, issues and
     /// confidence of links. Every item is checked before anything is built, so a refused call changes nothing.</summary>
@@ -382,7 +382,8 @@ internal static partial class ChangeTools
                     throw new Refused($"'{v}' is not a {key}: {string.Join(", ", words)}.");
             var props = new JsonObject();
             foreach (var k in new[] { "status", "issues", "lastSeen", "source", "confidence" })
-                if (it.TryGetPropertyValue(k, out var v)) props[k] = v?.DeepClone();
+                if (it.TryGetPropertyValue(k, out var v))
+                    props[k] = k is "status" or "confidence" && v is not null ? JsonValue.Create(v.GetValue<string>().ToLowerInvariant()) : v?.DeepClone();
             if (Text(it, "link") is { } linkId)
             {
                 if (p.FindLink(linkId) is null) throw new Refused($"There is no link '{linkId}'.");

@@ -940,6 +940,7 @@
         {
             State.SelectCable(link);
             await OnShow.InvokeAsync(row.Link);
+            if (!Editing) await OnDetails.InvokeAsync(true);
             return;
         }
         if (row.Node is not { } id || State.Project.Find(id) is null) return;
@@ -948,6 +949,7 @@
         {
             State.SelectNode(id);
             await OnShow.InvokeAsync(id);
+            if (!Editing) await OnDetails.InvokeAsync(true);
             return;
         }
         if (!_shown.Any(x => x.Id == r)) _query = "";

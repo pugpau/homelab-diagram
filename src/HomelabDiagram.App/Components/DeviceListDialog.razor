@@ -100,7 +100,7 @@
     /// <summary>The lost candidates among the changing rows, listed apart.</summary>
     private RenderFragment LostGroup() => __builder =>
     {
-        var lines = Changing.Where(l => l.Lost).ToList();
+        var lines = Result!.Lines.Where(l => l.Lost).ToList();
         if (lines.Count == 0) return;
         <section class="devlist-group devlist-lost">
             <h3 class="subhead">@L["Lost candidates"] · @lines.Count</h3>
@@ -108,9 +108,17 @@
                 @foreach (var l in lines)
                 {
                     var line = l;
+                    var changing = line.Outcome is DeviceListOutcome.Updated or DeviceListOutcome.Added;
                     <li>
-                        <label class="devlist-tick"><input type="checkbox" checked="@(!_unticked.Contains(line.Row))" @onchange="e => Tick(line.Row, e.Value is true)" /> <strong>@line.Name</strong></label>
-                        <span class="muted"> · @L[line.Outcome == DeviceListOutcome.Added ? "New" : "Updated"]@(line.Details.Count > 0 ? ": " + string.Join("; ", line.Details.Select(d => L[d.Text, d.Args].Value)) : "")</span>
+                        @if (changing)
+                        {
+                            <label class="devlist-tick"><input type="checkbox" checked="@(!_unticked.Contains(line.Row))" @onchange="e => Tick(line.Row, e.Value is true)" /> <strong>@line.Name</strong></label>
+                        }
+                        else
+                        {
+                            <strong>@line.Name</strong>
+                        }
+                        <span class="muted"> · @L[line.Outcome switch { DeviceListOutcome.Added => "New", DeviceListOutcome.Updated => "Updated", DeviceListOutcome.Skipped => "Skipped", _ => "Already up to date" }]@(line.Details.Count > 0 ? ": " + string.Join("; ", line.Details.Select(d => L[d.Text, d.Args].Value)) : "")</span>
                     </li>
                 }
             </ul>

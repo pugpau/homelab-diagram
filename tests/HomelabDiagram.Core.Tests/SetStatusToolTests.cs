@@ -78,6 +78,16 @@ public class SetStatusToolTests
     }
 
     [Fact]
+    public void Status_words_are_accepted_in_any_case()
+    {
+        var p = TestData.Small();
+        var outcome = Run(p, """{"items":[{"id":"pc","status":"CRITICAL"},{"link":"c1","confidence":"Inferred"}]}""");
+        Assert.Null(outcome.Error);
+        var q = outcome.Command!.Apply(p).Project!;
+        Assert.Equal((NodeStatus.Critical, LinkConfidence.Inferred), (q.Find("pc")!.Status, q.FindLink("c1")!.Confidence));
+    }
+
+    [Fact]
     public void Setting_what_is_already_there_changes_nothing()
     {
         var p = Run(TestData.Small(), Args).Command!.Apply(TestData.Small()).Project!;

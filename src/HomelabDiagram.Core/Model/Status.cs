@@ -77,7 +77,10 @@ public static class StatusInfo
         return worst;
     }
 
+    /// <summary>The rank of an issue's severity word (critical &gt; warning &gt; the rest), the same scale as <see cref="Rank"/>.</summary>
+    public static int SeverityRank(string? severity) => severity switch { "critical" => 3, "warning" => 2, "unknown" => 1, _ => 0 };
+
     /// <summary>The open problems of a node, worst first.</summary>
     public static IEnumerable<Issue> OpenIssues(Node n) =>
-        (n.Issues ?? []).Where(i => i.Open).OrderByDescending(i => i.Severity == "critical" ? 2 : i.Severity == "warning" ? 1 : 0);
+        (n.Issues ?? []).Where(i => i.Open).OrderByDescending(i => SeverityRank(i.Severity));
 }
