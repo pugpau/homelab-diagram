@@ -1,0 +1,3789 @@
+<!-- UI texts in Japanese. The English text is the key (Strings.resx). -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="+1 tagged VLAN on port {0}: {1}" xml:space="preserve">
+    <value>ポート {0} にタグ付き VLAN を 1 つ追加: {1}</value>
+  </data>
+  <data name="+{0} tagged" xml:space="preserve">
+    <value>+{0} タグ付き</value>
+  </data>
+  <data name="+{0} tagged VLANs on port {1}: {2}" xml:space="preserve">
+    <value>ポート {1} にタグ付き VLAN を {0} 個追加: {2}</value>
+  </data>
+  <data name="1 SSID" xml:space="preserve">
+    <value>SSID 1 件</value>
+  </data>
+  <data name="1 card" xml:space="preserve">
+    <value>カード 1 枚</value>
+  </data>
+  <data name="1 device" xml:space="preserve">
+    <value>機器 1 台</value>
+  </data>
+  <data name="1 disk may fail" xml:space="preserve">
+    <value>1 台まで故障しても耐える</value>
+  </data>
+  <data name="1 field" xml:space="preserve">
+    <value>項目 1 件</value>
+  </data>
+  <data name="1 group" xml:space="preserve">
+    <value>グループ 1 件</value>
+  </data>
+  <data name="1 item" xml:space="preserve">
+    <value>アイテム 1 件</value>
+  </data>
+  <data name="1 match" xml:space="preserve">
+    <value>1 件が一致</value>
+  </data>
+  <data name="1 member" xml:space="preserve">
+    <value>メンバー 1 件</value>
+  </data>
+  <data name="1 other" xml:space="preserve">
+    <value>その他 1 件</value>
+  </data>
+  <data name="1 port" xml:space="preserve">
+    <value>ポート 1 個</value>
+  </data>
+  <data name="1 problem" xml:space="preserve">
+    <value>問題 1 件</value>
+  </data>
+  <data name="1 row" xml:space="preserve">
+    <value>1 行</value>
+  </data>
+  <data name="1 selected" xml:space="preserve">
+    <value>1 件を選択中</value>
+  </data>
+  <data name="1 tag" xml:space="preserve">
+    <value>タグ 1 件</value>
+  </data>
+  <data name="1 zone" xml:space="preserve">
+    <value>ゾーン 1 件</value>
+  </data>
+  <data name="1.6× is sharp on most screens." xml:space="preserve">
+    <value>1.6× なら大半の画面で鮮明に見えます。</value>
+  </data>
+  <data name="50 Mbit/s" xml:space="preserve">
+    <value>50 Mbit/s</value>
+  </data>
+  <data name="600 Mbit/s" xml:space="preserve">
+    <value>600 Mbit/s</value>
+  </data>
+  <data name="8 RJ45 + 2 SFP+ ports in a row" xml:space="preserve">
+    <value>RJ45 8 口と SFP+ 2 口のポート列</value>
+  </data>
+  <data name="802.1Q trunk (tagged VLANs)" xml:space="preserve">
+    <value>802.1Q トランク(タグ付き VLAN)</value>
+  </data>
+  <data name="A Kubernetes pod or workload" xml:space="preserve">
+    <value>Kubernetes のポッドやワークロード</value>
+  </data>
+  <data name="A VLAN ID is a number from 1 to 4094." xml:space="preserve">
+    <value>VLAN ID は 1 から 4094 までの数です。</value>
+  </data>
+  <data name="A VPS or an online service (DNS, VPN, backup), next to the internet" xml:space="preserve">
+    <value>VPS やオンラインサービス(DNS、VPN、バックアップ)。インターネットの隣に置く</value>
+  </data>
+  <data name="A WAN or VPS address becomes x.x.x.x. Private, Tailscale and example addresses stay." xml:space="preserve">
+    <value>WAN や VPS のアドレスは x.x.x.x になります。プライベート、Tailscale、例示用のアドレスはそのままです。</value>
+  </data>
+  <data name="A box in a device, such as Docker or Storage: what is in it is drawn as compact chips side by side" xml:space="preserve">
+    <value>Docker やストレージなど、機器の中の箱。中身は小さなチップとして横に並べて描く</value>
+  </data>
+  <data name="A cable needs a port at both ends; power and powerline run between devices; the other kinds can end on any card or chip." xml:space="preserve">
+    <value>ケーブルは両端にポートが要ります。電源と PLC は機器どうしをつなぎ、他の種類はどのカードやチップにも届きます。</value>
+  </data>
+  <data name="A cluster has no cables of its own: its nodes do." xml:space="preserve">
+    <value>クラスターにケーブルはありません。ノード側につなぎます。</value>
+  </data>
+  <data name="A cluster runs on its nodes: pick them in its panel." xml:space="preserve">
+    <value>クラスターはノードの上で動きます。パネルでノードを選んでください。</value>
+  </data>
+  <data name="A field needs a name." xml:space="preserve">
+    <value>項目には名前が要ります。</value>
+  </data>
+  <data name="A flow shows data moving or a dependency: a port forward, a backup job, an app using a database. The arrow points to where it goes." xml:space="preserve">
+    <value>フローはデータの流れや依存関係を表します。ポート転送、バックアップ、アプリからデータベースへの利用など。矢印は行き先を指します。</value>
+  </data>
+  <data name="A group can go into any zone." xml:space="preserve">
+    <value>グループはどのゾーンにも入れられます。</value>
+  </data>
+  <data name="A group goes into a zone. Add a zone to a device first." xml:space="preserve">
+    <value>グループはゾーンの中に入ります。先に機器にゾーンを追加してください。</value>
+  </data>
+  <data name="A link between “{0}” and “{1}”: neither is in the diagram" xml:space="preserve">
+    <value>“{0}” と “{1}” の間のリンク: どちらも図にありません</value>
+  </data>
+  <data name="A link from {0} ends on {1}, which can't take a link" xml:space="preserve">
+    <value>{0} からのリンクが {1} に届いていますが、そこにはリンクをつなげません</value>
+  </data>
+  <data name="A link from {0} goes to “{1}”, which isn't in the diagram" xml:space="preserve">
+    <value>{0} からのリンクの先 “{1}” が図にありません</value>
+  </data>
+  <data name="A name can't be empty." xml:space="preserve">
+    <value>名前は空にできません。</value>
+  </data>
+  <data name="A network can be a VLAN (give it a VLAN ID) or a plain network without tagging." xml:space="preserve">
+    <value>ネットワークは VLAN(VLAN ID を付ける)にも、タグ無しの普通のネットワークにもできます。</value>
+  </data>
+  <data name="A rack or a shelf, inside a room or on its own" xml:space="preserve">
+    <value>ラックや棚。部屋の中にも単独にも置ける</value>
+  </data>
+  <data name="A room or a floor: the cards inside move with it" xml:space="preserve">
+    <value>部屋や階。中のカードは一緒に動く</value>
+  </data>
+  <data name="A table to paste into a wiki or a README." xml:space="preserve">
+    <value>wiki や README に貼り付ける表。</value>
+  </data>
+  <data name="A zone can go into any device." xml:space="preserve">
+    <value>ゾーンはどの機器にも入れられます。</value>
+  </data>
+  <data name="Accent" xml:space="preserve">
+    <value>アクセント</value>
+  </data>
+  <data name="Access cable" xml:space="preserve">
+    <value>アクセスケーブル</value>
+  </data>
+  <data name="Access point" xml:space="preserve">
+    <value>アクセスポイント</value>
+  </data>
+  <data name="Actions for an item" xml:space="preserve">
+    <value>アイテムの操作</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Add LAN and use it here" xml:space="preserve">
+    <value>LAN を追加してここで使う</value>
+  </data>
+  <data name="Add SSID" xml:space="preserve">
+    <value>SSID を追加</value>
+  </data>
+  <data name="Add a cable to the bond" xml:space="preserve">
+    <value>ボンドにケーブルを追加</value>
+  </data>
+  <data name="Add a device" xml:space="preserve">
+    <value>機器を追加</value>
+  </data>
+  <data name="Add a device first: VMs, containers, apps and pools go inside a device." xml:space="preserve">
+    <value>先に機器を追加してください。VM、コンテナ、アプリ、プールは機器の中に入ります。</value>
+  </data>
+  <data name="Add a device first: a zone goes inside a device." xml:space="preserve">
+    <value>先に機器を追加してください。ゾーンは機器の中に入ります。</value>
+  </data>
+  <data name="Add a link first" xml:space="preserve">
+    <value>先にリンクを追加</value>
+  </data>
+  <data name="Add a power, Wi-Fi, tunnel or flow link" xml:space="preserve">
+    <value>電源・Wi-Fi・トンネル・フローのリンクを追加</value>
+  </data>
+  <data name="Add a tag" xml:space="preserve">
+    <value>タグを追加</value>
+  </data>
+  <data name="Add a tag to all, then Enter" xml:space="preserve">
+    <value>全部にタグを追加して Enter</value>
+  </data>
+  <data name="Add a tag, then Enter" xml:space="preserve">
+    <value>タグを入力して Enter</value>
+  </data>
+  <data name="Add a zone to a device first: a group goes inside a zone." xml:space="preserve">
+    <value>先に機器にゾーンを追加してください。グループはゾーンの中に入ります。</value>
+  </data>
+  <data name="Add and outline" xml:space="preserve">
+    <value>追加して枠で囲む</value>
+  </data>
+  <data name="Add app" xml:space="preserve">
+    <value>アプリを追加</value>
+  </data>
+  <data name="Add app item" xml:space="preserve">
+    <value>アプリのアイテムを追加</value>
+  </data>
+  <data name="Add area here" xml:space="preserve">
+    <value>ここにエリアを追加</value>
+  </data>
+  <data name="Add bend here" xml:space="preserve">
+    <value>ここに曲がり角を追加</value>
+  </data>
+  <data name="Add container" xml:space="preserve">
+    <value>コンテナを追加</value>
+  </data>
+  <data name="Add container or app" xml:space="preserve">
+    <value>コンテナまたはアプリを追加</value>
+  </data>
+  <data name="Add device" xml:space="preserve">
+    <value>機器を追加</value>
+  </data>
+  <data name="Add devices" xml:space="preserve">
+    <value>機器を追加</value>
+  </data>
+  <data name="Add field" xml:space="preserve">
+    <value>項目を追加</value>
+  </data>
+  <data name="Add first network" xml:space="preserve">
+    <value>最初のネットワークを追加</value>
+  </data>
+  <data name="Add group" xml:space="preserve">
+    <value>グループを追加</value>
+  </data>
+  <data name="Add icon" xml:space="preserve">
+    <value>アイコンを追加</value>
+  </data>
+  <data name="Add icon…" xml:space="preserve">
+    <value>アイコンを追加…</value>
+  </data>
+  <data name="Add it (Enter in any field)" xml:space="preserve">
+    <value>追加する(どの欄でも Enter)</value>
+  </data>
+  <data name="Add label" xml:space="preserve">
+    <value>ラベルを追加</value>
+  </data>
+  <data name="Add network" xml:space="preserve">
+    <value>ネットワークを追加</value>
+  </data>
+  <data name="Add networks in the Networks tab first." xml:space="preserve">
+    <value>先に「ネットワーク」タブでネットワークを追加してください。</value>
+  </data>
+  <data name="Add note here" xml:space="preserve">
+    <value>ここにメモを追加</value>
+  </data>
+  <data name="Add part" xml:space="preserve">
+    <value>部品を追加</value>
+  </data>
+  <data name="Add pool" xml:space="preserve">
+    <value>プールを追加</value>
+  </data>
+  <data name="Add port" xml:space="preserve">
+    <value>ポートを追加</value>
+  </data>
+  <data name="Add ports" xml:space="preserve">
+    <value>ポートを追加</value>
+  </data>
+  <data name="Add row" xml:space="preserve">
+    <value>行を追加</value>
+  </data>
+  <data name="Add service" xml:space="preserve">
+    <value>サービスを追加</value>
+  </data>
+  <data name="Add share" xml:space="preserve">
+    <value>共有を追加</value>
+  </data>
+  <data name="Add something" xml:space="preserve">
+    <value>何かを追加</value>
+  </data>
+  <data name="Add tag…" xml:space="preserve">
+    <value>タグを追加…</value>
+  </data>
+  <data name="Add the hosts first: a cluster's nodes are devices or VMs in the diagram." xml:space="preserve">
+    <value>先にホストを追加してください。クラスターのノードは図の中の機器か VM です。</value>
+  </data>
+  <data name="Add to the selection" xml:space="preserve">
+    <value>選択に加える</value>
+  </data>
+  <data name="Add to {0} rows" xml:space="preserve">
+    <value>{0} 行に追加</value>
+  </data>
+  <data name="Add vdev" xml:space="preserve">
+    <value>vdev を追加</value>
+  </data>
+  <data name="Add your devices here and arrange them on the canvas afterwards: a name and a type are enough, IP, network and what each one is connected to are quick to add too. Or import a list from a script, your router's DHCP table or a spreadsheet." xml:space="preserve">
+    <value>ここで機器を追加し、あとでキャンバスに並べます。名前と種類だけで十分で、IP・ネットワーク・接続先もすぐ足せます。スクリプトの出力、ルーターの DHCP 一覧、表計算からの取り込みもできます。</value>
+  </data>
+  <data name="Add your first device" xml:space="preserve">
+    <value>最初の機器を追加</value>
+  </data>
+  <data name="Add zone" xml:space="preserve">
+    <value>ゾーンを追加</value>
+  </data>
+  <data name="Add {0} ports" xml:space="preserve">
+    <value>ポートを {0} 個追加</value>
+  </data>
+  <data name="Added &quot;{0}&quot; to the item {1} {2} it describes." xml:space="preserve">
+    <value>“{0}” を、それが表すアイテム {1} {2} に追加しました。</value>
+  </data>
+  <data name="Added the network {0} for row {1}: set its subnet and colour in the Networks tab." xml:space="preserve">
+    <value>行 {1} のためにネットワーク {0} を追加しました。「ネットワーク」タブでサブネットと色を設定してください。</value>
+  </data>
+  <data name="Added the tag “{0}”." xml:space="preserve">
+    <value>タグ “{0}” を追加しました。</value>
+  </data>
+  <data name="Added {0} ({1})." xml:space="preserve">
+    <value>{0}({1})を追加しました。</value>
+  </data>
+  <data name="Added {0} ({1}): {2}." xml:space="preserve">
+    <value>{0}({1})を追加しました: {2}。</value>
+  </data>
+  <data name="Added {0} tags to {1} rows." xml:space="preserve">
+    <value>{1} 行にタグを {0} 件追加しました。</value>
+  </data>
+  <data name="Added {0} tags." xml:space="preserve">
+    <value>タグを {0} 件追加しました。</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>アドレス</value>
+  </data>
+  <data name="Adds the Docker badge" xml:space="preserve">
+    <value>Docker のバッジを付ける</value>
+  </data>
+  <data name="Admin login is in Vaultwarden." xml:space="preserve">
+    <value>管理者ログインは Vaultwarden にあります。</value>
+  </data>
+  <data name="All {0}" xml:space="preserve">
+    <value>すべての{0}</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>許可</value>
+  </data>
+  <data name="Allow an AI assistant?" xml:space="preserve">
+    <value>AI アシスタントを許可しますか?</value>
+  </data>
+  <data name="Already up to date" xml:space="preserve">
+    <value>最新の状態</value>
+  </data>
+  <data name="Also" xml:space="preserve">
+    <value>ほかに</value>
+  </data>
+  <data name="An AI assistant can build and change this diagram with you: it reads it and adds devices, networks and links while you watch. You can undo each change." xml:space="preserve">
+    <value>AI アシスタントはあなたと一緒にこの図を作り、変えられます。図を読み、見ている間に機器・ネットワーク・リンクを追加します。変更は 1 つずつ取り消せます。</value>
+  </data>
+  <data name="An AI assistant can read and change this diagram until you disconnect or close the tab." xml:space="preserve">
+    <value>AI アシスタントは、切断するかタブを閉じるまでこの図を読み書きできます。</value>
+  </data>
+  <data name="An AI assistant wants to read and change this diagram. What it reads is sent to that assistant's provider." xml:space="preserve">
+    <value>AI アシスタントがこの図の読み書きを求めています。読んだ内容はそのアシスタントの提供元に送られます。</value>
+  </data>
+  <data name="An app or package running on the device itself" xml:space="preserve">
+    <value>機器そのものの上で動くアプリやパッケージ</value>
+  </data>
+  <data name="An item on its zone's network keeps none of its own." xml:space="preserve">
+    <value>ゾーンと同じネットワークのアイテムは、自分のネットワークを持ちません。</value>
+  </data>
+  <data name="Another place with its own internet: parents, office, holiday home" xml:space="preserve">
+    <value>自分の回線を持つ別の場所。実家、事務所、別荘など</value>
+  </data>
+  <data name="Any MCP client that connects over HTTP, with the token as Authorization: Bearer: {0}" xml:space="preserve">
+    <value>HTTP で接続する MCP クライアント(トークンは Authorization: Bearer で): {0}</value>
+  </data>
+  <data name="Any MCP client that connects over HTTP: {0}" xml:space="preserve">
+    <value>HTTP で接続する MCP クライアント: {0}</value>
+  </data>
+  <data name="Any device can hold it. Add another device first." xml:space="preserve">
+    <value>どの機器にも入れられます。先に別の機器を追加してください。</value>
+  </data>
+  <data name="App" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="Apps" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="Area" xml:space="preserve">
+    <value>エリア</value>
+  </data>
+  <data name="Arrange" xml:space="preserve">
+    <value>整列</value>
+  </data>
+  <data name="Arrange everything automatically" xml:space="preserve">
+    <value>すべて自動で整列する</value>
+  </data>
+  <data name="Arranged as" xml:space="preserve">
+    <value>配置の扱い</value>
+  </data>
+  <data name="Assistant connected" xml:space="preserve">
+    <value>アシスタント接続中</value>
+  </data>
+  <data name="Assistant working…" xml:space="preserve">
+    <value>アシスタントが作業中…</value>
+  </data>
+  <data name="Assistant: add area {0}" xml:space="preserve">
+    <value>アシスタント: エリア {0} を追加</value>
+  </data>
+  <data name="Assistant: add device {0}" xml:space="preserve">
+    <value>アシスタント: 機器 {0} を追加</value>
+  </data>
+  <data name="Assistant: add group {0}" xml:space="preserve">
+    <value>アシスタント: グループ {0} を追加</value>
+  </data>
+  <data name="Assistant: add item {0}" xml:space="preserve">
+    <value>アシスタント: アイテム {0} を追加</value>
+  </data>
+  <data name="Assistant: add network {0}" xml:space="preserve">
+    <value>アシスタント: ネットワーク {0} を追加</value>
+  </data>
+  <data name="Assistant: add note" xml:space="preserve">
+    <value>アシスタント: メモを追加</value>
+  </data>
+  <data name="Assistant: add or update {0} devices" xml:space="preserve">
+    <value>アシスタント: 機器 {0} 台を追加・更新</value>
+  </data>
+  <data name="Assistant: add zone {0}" xml:space="preserve">
+    <value>アシスタント: ゾーン {0} を追加</value>
+  </data>
+  <data name="Assistant: arrange the diagram" xml:space="preserve">
+    <value>アシスタント: 図を整列</value>
+  </data>
+  <data name="Assistant: arrange {0}" xml:space="preserve">
+    <value>アシスタント: {0} を整列</value>
+  </data>
+  <data name="Assistant: change network {0}" xml:space="preserve">
+    <value>アシスタント: ネットワーク {0} を変更</value>
+  </data>
+  <data name="Assistant: change {0}" xml:space="preserve">
+    <value>アシスタント: {0} を変更</value>
+  </data>
+  <data name="Assistant: connect {0} to {1}" xml:space="preserve">
+    <value>アシスタント: {0} を {1} に接続</value>
+  </data>
+  <data name="Assistant: delete {0}" xml:space="preserve">
+    <value>アシスタント: {0} を削除</value>
+  </data>
+  <data name="Assistant: delete {0} and {1} more" xml:space="preserve">
+    <value>アシスタント: {0} ほか {1} 件を削除</value>
+  </data>
+  <data name="Assistant: move {0} into {1}" xml:space="preserve">
+    <value>アシスタント: {0} を {1} に移動</value>
+  </data>
+  <data name="Assistant: reset the route of {0}" xml:space="preserve">
+    <value>アシスタント: {0} の経路を戻す</value>
+  </data>
+  <data name="Assistant: route {0}" xml:space="preserve">
+    <value>アシスタント: {0} の経路を引く</value>
+  </data>
+  <data name="Assistant: run a command" xml:space="preserve">
+    <value>アシスタント: コマンドを実行</value>
+  </data>
+  <data name="Assistant: run {0} commands" xml:space="preserve">
+    <value>アシスタント: コマンドを {0} 件実行</value>
+  </data>
+  <data name="Assistant: set the status of {0} items" xml:space="preserve">
+    <value>アシスタント: {0} 件の状態を設定</value>
+  </data>
+  <data name="Assistant: {0}" xml:space="preserve">
+    <value>アシスタント: {0}</value>
+  </data>
+  <data name="Autosave on" xml:space="preserve">
+    <value>自動保存オン</value>
+  </data>
+  <data name="Autosaved {0}" xml:space="preserve">
+    <value>{0} に自動保存</value>
+  </data>
+  <data name="Back to the default columns" xml:space="preserve">
+    <value>既定の列に戻す</value>
+  </data>
+  <data name="Back to the diagram's order" xml:space="preserve">
+    <value>図の順番に戻す</value>
+  </data>
+  <data name="Background" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="Battery backup for your gear" xml:space="preserve">
+    <value>機器のバッテリーバックアップ</value>
+  </data>
+  <data name="Below: a name and its type are enough; IP, network and what it is connected to are optional. Enter adds it and starts the next one, so you can type in your whole lab. Afterwards the diagram shows them arranged, with their cables." xml:space="preserve">
+    <value>下の行では名前と種類だけで十分です。IP・ネットワーク・接続先は任意です。Enter で追加して次の行に移るので、ラボ全体を打ち込めます。あとで図に整列され、ケーブルも引かれます。</value>
+  </data>
+  <data name="Bond" xml:space="preserve">
+    <value>ボンド</value>
+  </data>
+  <data name="Bond cables" xml:space="preserve">
+    <value>ケーブルをボンド</value>
+  </data>
+  <data name="Bond name" xml:space="preserve">
+    <value>ボンド名</value>
+  </data>
+  <data name="Bond with another cable" xml:space="preserve">
+    <value>別のケーブルとボンド</value>
+  </data>
+  <data name="Bonded cables (LACP)" xml:space="preserve">
+    <value>ボンドしたケーブル(LACP)</value>
+  </data>
+  <data name="Border" xml:space="preserve">
+    <value>枠線</value>
+  </data>
+  <data name="Bring to front" xml:space="preserve">
+    <value>最前面へ</value>
+  </data>
+  <data name="Broken references, duplicate IPs and IPs outside their subnet" xml:space="preserve">
+    <value>壊れた参照、IP の重複、サブネット外の IP</value>
+  </data>
+  <data name="Built from main ({0}). Things may break; your diagrams here are stored separately from the release version." xml:space="preserve">
+    <value>main から作られたビルド({0})。壊れることがあります。ここの図は公開版とは別に保存されます。</value>
+  </data>
+  <data name="Built from main. Things may break; your diagrams here are stored separately from the release version." xml:space="preserve">
+    <value>main から作られたビルド。壊れることがあります。ここの図は公開版とは別に保存されます。</value>
+  </data>
+  <data name="Built in" xml:space="preserve">
+    <value>内蔵</value>
+  </data>
+  <data name="Cable" xml:space="preserve">
+    <value>ケーブル</value>
+  </data>
+  <data name="Cable deleted." xml:space="preserve">
+    <value>ケーブルを削除しました。</value>
+  </data>
+  <data name="Cabled the hosts the old file marks as wired or connected to a device; check the ports, the file doesn't always name one: {0}." xml:space="preserve">
+    <value>旧ファイルで有線または機器に接続とされたホストにケーブルを引きました。ファイルにポート名が無いことがあるので確かめてください: {0}。</value>
+  </data>
+  <data name="Cables and ports" xml:space="preserve">
+    <value>ケーブルとポート</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Canvas" xml:space="preserve">
+    <value>キャンバス</value>
+  </data>
+  <data name="Card" xml:space="preserve">
+    <value>カード</value>
+  </data>
+  <data name="Card, raised" xml:space="preserve">
+    <value>カード(浮き出し)</value>
+  </data>
+  <data name="Cards" xml:space="preserve">
+    <value>カード</value>
+  </data>
+  <data name="Change cells, add devices, delete rows" xml:space="preserve">
+    <value>セルの変更、機器の追加、行の削除</value>
+  </data>
+  <data name="Change colours" xml:space="preserve">
+    <value>色を変える</value>
+  </data>
+  <data name="Change the nodes of {0}" xml:space="preserve">
+    <value>{0} のノードを変更</value>
+  </data>
+  <data name="Change type" xml:space="preserve">
+    <value>種類を変更</value>
+  </data>
+  <data name="Change type of “{0}”" xml:space="preserve">
+    <value>“{0}” の種類を変更</value>
+  </data>
+  <data name="Change type…" xml:space="preserve">
+    <value>種類を変更…</value>
+  </data>
+  <data name="Changed them to {0}." xml:space="preserve">
+    <value>{0} に変更しました。</value>
+  </data>
+  <data name="Changed “{0}” to {1}." xml:space="preserve">
+    <value>“{0}” を {1} に変更しました。</value>
+  </data>
+  <data name="Changes apply to the canvas and to exports, and are saved in the project file. Network colours are set in the Networks tab." xml:space="preserve">
+    <value>変更はキャンバスと書き出しに反映され、プロジェクトファイルに保存されます。ネットワークの色は「ネットワーク」タブで設定します。</value>
+  </data>
+  <data name="Changes not saved to a file" xml:space="preserve">
+    <value>変更はファイルに保存されていません</value>
+  </data>
+  <data name="Change…" xml:space="preserve">
+    <value>変更…</value>
+  </data>
+  <data name="Chip" xml:space="preserve">
+    <value>チップ</value>
+  </data>
+  <data name="Choose a card or chip" xml:space="preserve">
+    <value>カードかチップを選ぶ</value>
+  </data>
+  <data name="Choose a device" xml:space="preserve">
+    <value>機器を選ぶ</value>
+  </data>
+  <data name="Choose an icon" xml:space="preserve">
+    <value>アイコンを選ぶ</value>
+  </data>
+  <data name="Choose rows automatically" xml:space="preserve">
+    <value>行を自動で選ぶ</value>
+  </data>
+  <data name="Choose the columns to show" xml:space="preserve">
+    <value>表示する列を選ぶ</value>
+  </data>
+  <data name="Claude Code: run this in a terminal" xml:space="preserve">
+    <value>Claude Code: ターミナルでこれを実行</value>
+  </data>
+  <data name="Claude Desktop: add this to claude_desktop_config.json" xml:space="preserve">
+    <value>Claude Desktop: claude_desktop_config.json にこれを追加</value>
+  </data>
+  <data name="Clear the filter" xml:space="preserve">
+    <value>絞り込みを解除</value>
+  </data>
+  <data name="Clear the search" xml:space="preserve">
+    <value>検索を消す</value>
+  </data>
+  <data name="Clear the selection" xml:space="preserve">
+    <value>選択を解除</value>
+  </data>
+  <data name="Clear the ticks, then stop editing" xml:space="preserve">
+    <value>チェックを外して編集を終える</value>
+  </data>
+  <data name="Cleared Reachable from." xml:space="preserve">
+    <value>「到達元」を消しました。</value>
+  </data>
+  <data name="Cleared {0} of {1}." xml:space="preserve">
+    <value>{1} の {0} を消しました。</value>
+  </data>
+  <data name="Click a card, chip or link to edit it. Drag from a free port to another port to add a cable, or drag the dot on a selected card to link it another way." xml:space="preserve">
+    <value>カード・チップ・リンクをクリックして編集します。空きポートから別のポートへドラッグするとケーブルが引けます。選択したカードの点をドラッグすると他の方法でつなげます。</value>
+  </data>
+  <data name="Click a row for its details. Edit to change cells, add devices or delete rows." xml:space="preserve">
+    <value>行をクリックすると詳細が出ます。「編集」でセルの変更、機器の追加、行の削除ができます。</value>
+  </data>
+  <data name="Click a row to edit all of it here, or tick several rows to change them together." xml:space="preserve">
+    <value>行をクリックしてここで丸ごと編集するか、複数の行にチェックを入れてまとめて変えます。</value>
+  </data>
+  <data name="Click a row to see everything about it here: its addresses, ports, what runs on it and its links." xml:space="preserve">
+    <value>行をクリックすると、アドレス・ポート・上で動くもの・リンクなど全部がここに出ます。</value>
+  </data>
+  <data name="Click one to go to its card or link" xml:space="preserve">
+    <value>クリックするとそのカードかリンクへ移動</value>
+  </data>
+  <data name="Click one to go to its row" xml:space="preserve">
+    <value>クリックするとその行へ移動</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Close the details" xml:space="preserve">
+    <value>詳細を閉じる</value>
+  </data>
+  <data name="Cloud host / service" xml:space="preserve">
+    <value>クラウドのホスト / サービス</value>
+  </data>
+  <data name="Cloud outline" xml:space="preserve">
+    <value>クラウドの輪郭</value>
+  </data>
+  <data name="Cloud provider" xml:space="preserve">
+    <value>クラウド事業者</value>
+  </data>
+  <data name="Cluster" xml:space="preserve">
+    <value>クラスター</value>
+  </data>
+  <data name="Cluster node" xml:space="preserve">
+    <value>クラスターノード</value>
+  </data>
+  <data name="Coax" xml:space="preserve">
+    <value>同軸</value>
+  </data>
+  <data name="Collapse the sidebar" xml:space="preserve">
+    <value>サイドバーを畳む</value>
+  </data>
+  <data name="Colour" xml:space="preserve">
+    <value>色</value>
+  </data>
+  <data name="Colours" xml:space="preserve">
+    <value>色</value>
+  </data>
+  <data name="Colours the border and the address" xml:space="preserve">
+    <value>枠線とアドレスの色になる</value>
+  </data>
+  <data name="Colours the dots, e.g. the network of the SSID" xml:space="preserve">
+    <value>点の色になる(SSID のネットワークなど)</value>
+  </data>
+  <data name="Colours the line, e.g. the VPN's network" xml:space="preserve">
+    <value>線の色になる(VPN のネットワークなど)</value>
+  </data>
+  <data name="Colours the line: the network it carries" xml:space="preserve">
+    <value>線の色になる。運ぶネットワーク</value>
+  </data>
+  <data name="Column" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Columns" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="Columns: {0}." xml:space="preserve">
+    <value>列: {0}。</value>
+  </data>
+  <data name="Completed with the network's subnet" xml:space="preserve">
+    <value>ネットワークのサブネットで補完</value>
+  </data>
+  <data name="Compute" xml:space="preserve">
+    <value>計算資源</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>接続</value>
+  </data>
+  <data name="Connect a cable" xml:space="preserve">
+    <value>ケーブルをつなぐ</value>
+  </data>
+  <data name="Connect an assistant" xml:space="preserve">
+    <value>アシスタントを接続</value>
+  </data>
+  <data name="Connect to…" xml:space="preserve">
+    <value>接続先…</value>
+  </data>
+  <data name="Connected to" xml:space="preserve">
+    <value>接続先</value>
+  </data>
+  <data name="Connected {0} to {1}." xml:space="preserve">
+    <value>{0} を {1} に接続しました。</value>
+  </data>
+  <data name="Connected {0}: {1}." xml:space="preserve">
+    <value>{0} を接続しました: {1}。</value>
+  </data>
+  <data name="Connecting…" xml:space="preserve">
+    <value>接続中…</value>
+  </data>
+  <data name="Console" xml:space="preserve">
+    <value>コンソール</value>
+  </data>
+  <data name="Console (HDMI + USB)" xml:space="preserve">
+    <value>コンソール(HDMI + USB)</value>
+  </data>
+  <data name="Console cable" xml:space="preserve">
+    <value>コンソールケーブル</value>
+  </data>
+  <data name="Container" xml:space="preserve">
+    <value>コンテナ</value>
+  </data>
+  <data name="Container (CT)" xml:space="preserve">
+    <value>コンテナ(CT)</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>コピーしました</value>
+  </data>
+  <data name="Copied the table. Paste it into your wiki." xml:space="preserve">
+    <value>表をコピーしました。wiki に貼り付けてください。</value>
+  </data>
+  <data name="Copied {0}." xml:space="preserve">
+    <value>{0} をコピーしました。</value>
+  </data>
+  <data name="Copied. Paste it into a spreadsheet." xml:space="preserve">
+    <value>コピーしました。表計算に貼り付けてください。</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Copy IP" xml:space="preserve">
+    <value>IP をコピー</value>
+  </data>
+  <data name="Copy project as JSON" xml:space="preserve">
+    <value>プロジェクトを JSON としてコピー</value>
+  </data>
+  <data name="Copy {0}" xml:space="preserve">
+    <value>{0} をコピー</value>
+  </data>
+  <data name="Copy, cut, paste" xml:space="preserve">
+    <value>コピー、切り取り、貼り付け</value>
+  </data>
+  <data name="Could not add the image ({0})." xml:space="preserve">
+    <value>画像を追加できませんでした({0})。</value>
+  </data>
+  <data name="Could not download “{0}”. Check your connection and try again." xml:space="preserve">
+    <value>“{0}” をダウンロードできませんでした。接続を確かめてもう一度お試しください。</value>
+  </data>
+  <data name="Could not load the example: {0}" xml:space="preserve">
+    <value>例を読み込めませんでした: {0}</value>
+  </data>
+  <data name="Could not load the icon list ({0}). Built-in icons and your own images still work." xml:space="preserve">
+    <value>アイコン一覧を読み込めませんでした({0})。内蔵アイコンと自分の画像は使えます。</value>
+  </data>
+  <data name="Could not open {0}: {1}" xml:space="preserve">
+    <value>{0} を開けませんでした: {1}</value>
+  </data>
+  <data name="Could not read the &quot;{0}&quot; section: expected a list of networks with key, name and subnet." xml:space="preserve">
+    <value>“{0}” の節を読めませんでした。key・name・subnet を持つネットワークの一覧を想定しています。</value>
+  </data>
+  <data name="Credentials in" xml:space="preserve">
+    <value>認証情報の置き場所</value>
+  </data>
+  <data name="Custom value for {0}" xml:space="preserve">
+    <value>{0} の独自の値</value>
+  </data>
+  <data name="Custom…" xml:space="preserve">
+    <value>独自…</value>
+  </data>
+  <data name="DNS ad blocker" xml:space="preserve">
+    <value>DNS 広告ブロッカー</value>
+  </data>
+  <data name="Dashed border" xml:space="preserve">
+    <value>破線の枠</value>
+  </data>
+  <data name="Datasets and shares" xml:space="preserve">
+    <value>データセットと共有</value>
+  </data>
+  <data name="Default: the connected device" xml:space="preserve">
+    <value>既定: 接続先の機器</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Delete (the selected ports, when a port is selected)" xml:space="preserve">
+    <value>削除(ポートを選んでいるときは選択中のポート)</value>
+  </data>
+  <data name="Delete SSID" xml:space="preserve">
+    <value>SSID を削除</value>
+  </data>
+  <data name="Delete app" xml:space="preserve">
+    <value>アプリを削除</value>
+  </data>
+  <data name="Delete bond" xml:space="preserve">
+    <value>ボンドを削除</value>
+  </data>
+  <data name="Delete cable" xml:space="preserve">
+    <value>ケーブルを削除</value>
+  </data>
+  <data name="Delete link" xml:space="preserve">
+    <value>リンクを削除</value>
+  </data>
+  <data name="Delete network" xml:space="preserve">
+    <value>ネットワークを削除</value>
+  </data>
+  <data name="Delete part" xml:space="preserve">
+    <value>部品を削除</value>
+  </data>
+  <data name="Delete port" xml:space="preserve">
+    <value>ポートを削除</value>
+  </data>
+  <data name="Delete port {0}" xml:space="preserve">
+    <value>ポート {0} を削除</value>
+  </data>
+  <data name="Delete row" xml:space="preserve">
+    <value>行を削除</value>
+  </data>
+  <data name="Delete service" xml:space="preserve">
+    <value>サービスを削除</value>
+  </data>
+  <data name="Delete share" xml:space="preserve">
+    <value>共有を削除</value>
+  </data>
+  <data name="Delete the ticked rows" xml:space="preserve">
+    <value>チェックした行を削除</value>
+  </data>
+  <data name="Delete them (Delete); one undo brings them back" xml:space="preserve">
+    <value>削除する(Delete)。1 回の取り消しで戻ります</value>
+  </data>
+  <data name="Delete vdev" xml:space="preserve">
+    <value>vdev を削除</value>
+  </data>
+  <data name="Delete {0}" xml:space="preserve">
+    <value>{0} を削除</value>
+  </data>
+  <data name="Delete {0} devices" xml:space="preserve">
+    <value>機器 {0} 台を削除</value>
+  </data>
+  <data name="Delete {0} items" xml:space="preserve">
+    <value>{0} 件を削除</value>
+  </data>
+  <data name="Delete {0} ports" xml:space="preserve">
+    <value>ポート {0} 個を削除</value>
+  </data>
+  <data name="Deleted 1 item." xml:space="preserve">
+    <value>1 件を削除しました。</value>
+  </data>
+  <data name="Deleted port {0} and its cable to {1}." xml:space="preserve">
+    <value>ポート {0} と、{1} へのケーブルを削除しました。</value>
+  </data>
+  <data name="Deleted port {0}." xml:space="preserve">
+    <value>ポート {0} を削除しました。</value>
+  </data>
+  <data name="Deleted the bond and its {0} cables." xml:space="preserve">
+    <value>ボンドとそのケーブル {0} 本を削除しました。</value>
+  </data>
+  <data name="Deleted {0} devices." xml:space="preserve">
+    <value>機器 {0} 台を削除しました。</value>
+  </data>
+  <data name="Deleted {0} items." xml:space="preserve">
+    <value>{0} 件を削除しました。</value>
+  </data>
+  <data name="Deleted {0} ports and 1 cable." xml:space="preserve">
+    <value>ポート {0} 個とケーブル 1 本を削除しました。</value>
+  </data>
+  <data name="Deleted {0} ports and {1} cables." xml:space="preserve">
+    <value>ポート {0} 個とケーブル {1} 本を削除しました。</value>
+  </data>
+  <data name="Deleted {0} ports." xml:space="preserve">
+    <value>ポート {0} 個を削除しました。</value>
+  </data>
+  <data name="Deleted {0}." xml:space="preserve">
+    <value>{0} を削除しました。</value>
+  </data>
+  <data name="Deleted “{0}”." xml:space="preserve">
+    <value>“{0}” を削除しました。</value>
+  </data>
+  <data name="Desktop or laptop" xml:space="preserve">
+    <value>デスクトップまたはノート PC</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Details of port {0}" xml:space="preserve">
+    <value>ポート {0} の詳細</value>
+  </data>
+  <data name="Device" xml:space="preserve">
+    <value>機器</value>
+  </data>
+  <data name="Device, zone or group name, IP…" xml:space="preserve">
+    <value>機器・ゾーン・グループの名前、IP…</value>
+  </data>
+  <data name="Device, zone, group or item name, IP…" xml:space="preserve">
+    <value>機器・ゾーン・グループ・アイテムの名前、IP…</value>
+  </data>
+  <data name="Devices" xml:space="preserve">
+    <value>機器</value>
+  </data>
+  <data name="Devices and items join it under Member of in their panel; each member shows a dot in its colour. Unticking removes every member." xml:space="preserve">
+    <value>機器とアイテムは、それぞれのパネルの「メンバー」で参加します。メンバーにはその色の点が付きます。チェックを外すと全メンバーが外れます。</value>
+  </data>
+  <data name="Devices run on their own: Runs on is for VMs, containers and apps." xml:space="preserve">
+    <value>機器は単独で動きます。「動作場所」は VM・コンテナ・アプリ用です。</value>
+  </data>
+  <data name="Diagram" xml:space="preserve">
+    <value>図</value>
+  </data>
+  <data name="Diagram canvas" xml:space="preserve">
+    <value>図のキャンバス</value>
+  </data>
+  <data name="Directly in a device it is a wide card. In a zone it is a compact chip, side by side with others." xml:space="preserve">
+    <value>機器の直下では幅の広いカード、ゾーンの中では他と並ぶ小さなチップになります。</value>
+  </data>
+  <data name="Discard changes" xml:space="preserve">
+    <value>変更を捨てる</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>切断</value>
+  </data>
+  <data name="Disk" xml:space="preserve">
+    <value>ディスク</value>
+  </data>
+  <data name="Disk accent and usage bar" xml:space="preserve">
+    <value>ディスクの強調色と使用量バー</value>
+  </data>
+  <data name="Disk group" xml:space="preserve">
+    <value>ディスクグループ</value>
+  </data>
+  <data name="Disk outline" xml:space="preserve">
+    <value>ディスクの輪郭</value>
+  </data>
+  <data name="Disk type" xml:space="preserve">
+    <value>ディスクの種類</value>
+  </data>
+  <data name="Disks" xml:space="preserve">
+    <value>ディスク</value>
+  </data>
+  <data name="Dismiss" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Docker container" xml:space="preserve">
+    <value>Docker コンテナ</value>
+  </data>
+  <data name="Doesn't match the filter any more" xml:space="preserve">
+    <value>絞り込みに合わなくなりました</value>
+  </data>
+  <data name="Doesn't match the filter any more. It stays here until you change the filter, sort the table or leave the inventory." xml:space="preserve">
+    <value>絞り込みに合わなくなりました。絞り込みを変える、並べ替える、一覧を離れるまではここに残ります。</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="Dot grid" xml:space="preserve">
+    <value>点のグリッド</value>
+  </data>
+  <data name="Double-click a row or press Enter for its details. Edit to change cells, add devices or delete rows." xml:space="preserve">
+    <value>行をダブルクリックか Enter で詳細。「編集」でセルの変更、機器の追加、行の削除。</value>
+  </data>
+  <data name="Double-click or Enter changes a cell, Tab moves on. Tick rows to delete or change them together. Esc stops editing." xml:space="preserve">
+    <value>ダブルクリックか Enter でセルを変更、Tab で次へ。行にチェックを入れるとまとめて削除・変更。Esc で編集を終了。</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="Download the file format (JSON Schema)" xml:space="preserve">
+    <value>ファイル形式(JSON Schema)をダウンロード</value>
+  </data>
+  <data name="Drag a device from the palette onto the canvas, type in a list of your devices (they are arranged and cabled for you), open a project file, or load an example to see how it works: a lab with VLANs and a Proxmox server, or a small one on a single network." xml:space="preserve">
+    <value>パレットから機器をキャンバスにドラッグする、機器の一覧を打ち込む(自動で並べてケーブルも引きます)、プロジェクトファイルを開く、または例を読み込んで動きを見てください。VLAN と Proxmox サーバーのあるラボと、1 つのネットワークだけの小さなラボがあります。</value>
+  </data>
+  <data name="Drag any stretch or corner of the link to route it by hand (hold Alt to drag without snapping); right-click it to add a bend. To remove a corner, double-click it, or click it and press Delete." xml:space="preserve">
+    <value>リンクの区間や角をドラッグすると手で経路を引けます(Alt を押しながらで吸着なし)。右クリックで曲がり角を追加。角を消すにはダブルクリックか、選んで Delete。</value>
+  </data>
+  <data name="Drag any stretch, corner or end of the cable to route it by hand (hold Alt to drag without snapping); right-click it to add a bend. To remove a corner, double-click it, or click it and press Delete. Both ends carry the same networks. Tagged VLANs make it a trunk; otherwise it takes the colour of the port's network." xml:space="preserve">
+    <value>ケーブルの区間・角・端をドラッグすると手で経路を引けます(Alt を押しながらで吸着なし)。右クリックで曲がり角を追加。角を消すにはダブルクリックか、選んで Delete。両端は同じネットワークを持ちます。タグ付き VLAN があればトランク、無ければポートのネットワークの色になります。</value>
+  </data>
+  <data name="Drag icons to change their order." xml:space="preserve">
+    <value>アイコンをドラッグして順番を変えます。</value>
+  </data>
+  <data name="Drag one of them to move them together, or use the arrow keys." xml:space="preserve">
+    <value>どれか 1 つをドラッグするとまとめて動きます。矢印キーでも動かせます。</value>
+  </data>
+  <data name="Drag onto the canvas, or click to add." xml:space="preserve">
+    <value>キャンバスにドラッグするか、クリックして追加。</value>
+  </data>
+  <data name="Drag the label to move it along the line." xml:space="preserve">
+    <value>ラベルをドラッグすると線に沿って動かせます。</value>
+  </data>
+  <data name="Drag to another card or chip to link them (power, Wi-Fi, tunnel, flow)" xml:space="preserve">
+    <value>別のカードやチップにドラッグしてつなぐ(電源、Wi-Fi、トンネル、フロー)</value>
+  </data>
+  <data name="Dragging the area moves the cards inside it. Hold Alt to move the frame alone." xml:space="preserve">
+    <value>エリアをドラッグすると中のカードも動きます。Alt を押しながらで枠だけ動きます。</value>
+  </data>
+  <data name="Drop a group onto a zone." xml:space="preserve">
+    <value>グループはゾーンの上に置いてください。</value>
+  </data>
+  <data name="Drop a zone onto a device." xml:space="preserve">
+    <value>ゾーンは機器の上に置いてください。</value>
+  </data>
+  <data name="Drop it on a device, a zone or a group" xml:space="preserve">
+    <value>機器・ゾーン・グループの上に置く</value>
+  </data>
+  <data name="Drop it onto a device, a zone or a group." xml:space="preserve">
+    <value>機器・ゾーン・グループの上に置いてください。</value>
+  </data>
+  <data name="Duplicate" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="Edge" xml:space="preserve">
+    <value>辺</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Edit label" xml:space="preserve">
+    <value>ラベルを編集</value>
+  </data>
+  <data name="Edit link" xml:space="preserve">
+    <value>リンクを編集</value>
+  </data>
+  <data name="Edit network" xml:space="preserve">
+    <value>ネットワークを編集</value>
+  </data>
+  <data name="Edit port" xml:space="preserve">
+    <value>ポートを編集</value>
+  </data>
+  <data name="Edit project" xml:space="preserve">
+    <value>プロジェクトを編集</value>
+  </data>
+  <data name="Edit properties" xml:space="preserve">
+    <value>プロパティを編集</value>
+  </data>
+  <data name="Edit redaction" xml:space="preserve">
+    <value>伏せ字の設定を編集</value>
+  </data>
+  <data name="Edit selected" xml:space="preserve">
+    <value>選択中を編集</value>
+  </data>
+  <data name="Edit the cell (Enter saves, Esc cancels)" xml:space="preserve">
+    <value>セルを編集(Enter で保存、Esc で取り消し)</value>
+  </data>
+  <data name="Edit the list, starting at this row" xml:space="preserve">
+    <value>この行から一覧を編集</value>
+  </data>
+  <data name="Edit them together" xml:space="preserve">
+    <value>まとめて編集</value>
+  </data>
+  <data name="Edit them together…" xml:space="preserve">
+    <value>まとめて編集…</value>
+  </data>
+  <data name="Editing" xml:space="preserve">
+    <value>編集中</value>
+  </data>
+  <data name="Editor" xml:space="preserve">
+    <value>エディター</value>
+  </data>
+  <data name="Empty: how many disks may fail, told from the layout" xml:space="preserve">
+    <value>空: 何台まで故障に耐えるかを構成から表示</value>
+  </data>
+  <data name="Empty: the chip shows {0} ({1}), the ID as the last part. Type an address to use another one." xml:space="preserve">
+    <value>空: チップには {0}({1})を表示し、末尾は ID になります。別のアドレスを使うなら入力してください。</value>
+  </data>
+  <data name="Empty: the chip shows {0}, the ID as the last part. Type an address to use another one." xml:space="preserve">
+    <value>空: チップには {0} を表示し、末尾は ID になります。別のアドレスを使うなら入力してください。</value>
+  </data>
+  <data name="Ends" xml:space="preserve">
+    <value>両端</value>
+  </data>
+  <data name="Enter adds it and starts the next one; network and “connected to” stay for the next." xml:space="preserve">
+    <value>Enter で追加して次の行へ。ネットワークと「接続先」は次の行にも引き継がれます。</value>
+  </data>
+  <data name="Entry {0} in the list is not a template." xml:space="preserve">
+    <value>一覧の {0} 番目はテンプレートではありません。</value>
+  </data>
+  <data name="Every device and item" xml:space="preserve">
+    <value>すべての機器とアイテム</value>
+  </data>
+  <data name="Every device and item as a list" xml:space="preserve">
+    <value>すべての機器とアイテムの一覧</value>
+  </data>
+  <data name="Every device and item as a list, with {0} problems to check" xml:space="preserve">
+    <value>すべての機器とアイテムの一覧。確認すべき問題 {0} 件</value>
+  </data>
+  <data name="Every item in the diagram" xml:space="preserve">
+    <value>図の中のすべてのアイテム</value>
+  </data>
+  <data name="Everything you add shows up here as a list you can search." xml:space="preserve">
+    <value>追加したものはすべてここに検索できる一覧として出ます。</value>
+  </data>
+  <data name="Expand the sidebar" xml:space="preserve">
+    <value>サイドバーを広げる</value>
+  </data>
+  <data name="Explains line styles and colours" xml:space="preserve">
+    <value>線の種類と色の説明</value>
+  </data>
+  <data name="Export an image" xml:space="preserve">
+    <value>画像を書き出す</value>
+  </data>
+  <data name="Export cancelled." xml:space="preserve">
+    <value>書き出しを中止しました。</value>
+  </data>
+  <data name="Export failed: {0}" xml:space="preserve">
+    <value>書き出しに失敗しました: {0}</value>
+  </data>
+  <data name="Export image" xml:space="preserve">
+    <value>画像を書き出す</value>
+  </data>
+  <data name="Export list" xml:space="preserve">
+    <value>一覧を書き出す</value>
+  </data>
+  <data name="Export the list" xml:space="preserve">
+    <value>一覧を書き出す</value>
+  </data>
+  <data name="Export the list…" xml:space="preserve">
+    <value>一覧を書き出す…</value>
+  </data>
+  <data name="Export {0}" xml:space="preserve">
+    <value>{0} を書き出す</value>
+  </data>
+  <data name="Exposure" xml:space="preserve">
+    <value>公開範囲</value>
+  </data>
+  <data name="Exposure is set on items (apps, containers, VMs), not on devices." xml:space="preserve">
+    <value>公開範囲はアイテム(アプリ・コンテナ・VM)に設定します。機器にはありません。</value>
+  </data>
+  <data name="Extra line" xml:space="preserve">
+    <value>追加の行</value>
+  </data>
+  <data name="Facts" xml:space="preserve">
+    <value>事実</value>
+  </data>
+  <data name="Facts with a name, e.g. a serial number or a purchase date." xml:space="preserve">
+    <value>名前付きの事実。シリアル番号や購入日など。</value>
+  </data>
+  <data name="Facts with a name, e.g. a serial number. Tick On card to draw one under the OS line; redacted exports leave it out." xml:space="preserve">
+    <value>名前付きの事実。シリアル番号など。「カードに表示」にチェックすると OS の行の下に描かれ、伏せ字の書き出しでは省かれます。</value>
+  </data>
+  <data name="Facts with a name, e.g. a serial number. Tick On card to draw one under the OS line; redacted exports show it too (Project tab)." xml:space="preserve">
+    <value>名前付きの事実。シリアル番号など。「カードに表示」にチェックすると OS の行の下に描かれ、伏せ字の書き出しにも出ます(「プロジェクト」タブ)。</value>
+  </data>
+  <data name="Faint text" xml:space="preserve">
+    <value>薄い文字</value>
+  </data>
+  <data name="Faults and warnings" xml:space="preserve">
+    <value>障害と警告</value>
+  </data>
+  <data name="Faults and warnings reported by the monitoring (netmap), worst first" xml:space="preserve">
+    <value>監視(netmap)が報告した障害と警告。重い順</value>
+  </data>
+  <data name="Field {0}" xml:space="preserve">
+    <value>項目 {0}</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>項目</value>
+  </data>
+  <data name="Fields shown on cards, such as serial numbers or warranty dates" xml:space="preserve">
+    <value>カードに表示する項目。シリアル番号や保証期限など</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>絞り込み</value>
+  </data>
+  <data name="Filter the list" xml:space="preserve">
+    <value>一覧を絞り込む</value>
+  </data>
+  <data name="Find" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Find a device or VM" xml:space="preserve">
+    <value>機器や VM を探す</value>
+  </data>
+  <data name="Find a place" xml:space="preserve">
+    <value>場所を探す</value>
+  </data>
+  <data name="Find a type" xml:space="preserve">
+    <value>種類を探す</value>
+  </data>
+  <data name="Firewall" xml:space="preserve">
+    <value>ファイアウォール</value>
+  </data>
+  <data name="Firewall / router" xml:space="preserve">
+    <value>ファイアウォール / ルーター</value>
+  </data>
+  <data name="Fit diagram" xml:space="preserve">
+    <value>図を画面に合わせる</value>
+  </data>
+  <data name="Fit diagram (Ctrl+0)" xml:space="preserve">
+    <value>図を画面に合わせる(Ctrl+0)</value>
+  </data>
+  <data name="Fit the diagram" xml:space="preserve">
+    <value>図を画面に合わせる</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>フロー</value>
+  </data>
+  <data name="Flow / depends on" xml:space="preserve">
+    <value>フロー / 依存</value>
+  </data>
+  <data name="Flow link" xml:space="preserve">
+    <value>フローのリンク</value>
+  </data>
+  <data name="For AI tools" xml:space="preserve">
+    <value>AI ツール向け</value>
+  </data>
+  <data name="For Tailscale, ZeroTier and other mesh VPNs: devices and items are members instead of being cabled to it." xml:space="preserve">
+    <value>Tailscale、ZeroTier などのメッシュ VPN 向け。機器とアイテムはケーブルでつなぐ代わりにメンバーになります。</value>
+  </data>
+  <data name="For every cable of the bond; line width follows the speed" xml:space="preserve">
+    <value>ボンドの全ケーブルに適用。線の太さは速度に従う</value>
+  </data>
+  <data name="For spreadsheets and scripts." xml:space="preserve">
+    <value>表計算やスクリプト向け。</value>
+  </data>
+  <data name="For the devices and items among them." xml:space="preserve">
+    <value>そのうちの機器とアイテムに対して。</value>
+  </data>
+  <data name="For you: saved in the project file, never drawn on the diagram." xml:space="preserve">
+    <value>自分用のメモ。プロジェクトファイルに保存され、図には描かれません。</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>形式</value>
+  </data>
+  <data name="Found {0} SSIDs but no device to put them on." xml:space="preserve">
+    <value>SSID が {0} 件ありましたが、載せる機器がありません。</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>空き</value>
+  </data>
+  <data name="Free port" xml:space="preserve">
+    <value>空きポート</value>
+  </data>
+  <data name="Free text anywhere" xml:space="preserve">
+    <value>どこにでも置ける自由な文章</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>から</value>
+  </data>
+  <data name="From its zone or device ({0})" xml:space="preserve">
+    <value>ゾーンまたは機器から({0})</value>
+  </data>
+  <data name="From port" xml:space="preserve">
+    <value>元のポート</value>
+  </data>
+  <data name="From the zone or device it is in" xml:space="preserve">
+    <value>所属するゾーンまたは機器から</value>
+  </data>
+  <data name="From {0} ({1}). Type the rest, or paste a whole address." xml:space="preserve">
+    <value>{0}({1})から。残りを入力するか、アドレス全体を貼り付けてください。</value>
+  </data>
+  <data name="Generic" xml:space="preserve">
+    <value>汎用</value>
+  </data>
+  <data name="Give it a name first." xml:space="preserve">
+    <value>先に名前を付けてください。</value>
+  </data>
+  <data name="Gives the frame the network's colour" xml:space="preserve">
+    <value>枠にネットワークの色を付ける</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>グループ</value>
+  </data>
+  <data name="Group by" xml:space="preserve">
+    <value>グループ化</value>
+  </data>
+  <data name="Group the rows by network, location, host or type" xml:space="preserve">
+    <value>行をネットワーク・場所・ホスト・種類でまとめる</value>
+  </data>
+  <data name="Groups are optional headings. VMs, containers, apps and pools can sit in the zone directly." xml:space="preserve">
+    <value>グループは任意の見出しです。VM・コンテナ・アプリ・プールはゾーンに直接置けます。</value>
+  </data>
+  <data name="HARDWARE" xml:space="preserve">
+    <value>ハードウェア</value>
+  </data>
+  <data name="HDMI + USB console" xml:space="preserve">
+    <value>HDMI + USB コンソール</value>
+  </data>
+  <data name="Hardware" xml:space="preserve">
+    <value>ハードウェア</value>
+  </data>
+  <data name="Hardware accent" xml:space="preserve">
+    <value>ハードウェアの強調色</value>
+  </data>
+  <data name="Hardware tile" xml:space="preserve">
+    <value>ハードウェアのタイル</value>
+  </data>
+  <data name="Hardware tile border" xml:space="preserve">
+    <value>ハードウェアのタイルの枠</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高さ</value>
+  </data>
+  <data name="Hidden kinds are left out of exports too, and get no legend row." xml:space="preserve">
+    <value>隠した種類は書き出しからも省かれ、凡例にも出ません。</value>
+  </data>
+  <data name="Hide SSID names when redacted" xml:space="preserve">
+    <value>伏せ字のとき SSID 名を隠す</value>
+  </data>
+  <data name="Hide card fields when redacted" xml:space="preserve">
+    <value>伏せ字のときカードの項目を隠す</value>
+  </data>
+  <data name="Hide public IP addresses when redacted" xml:space="preserve">
+    <value>伏せ字のときグローバル IP を隠す</value>
+  </data>
+  <data name="Hide status" xml:space="preserve">
+    <value>状態を隠す</value>
+  </data>
+  <data name="Hide the domain when redacted" xml:space="preserve">
+    <value>伏せ字のときドメインを隠す</value>
+  </data>
+  <data name="Hide the properties panel" xml:space="preserve">
+    <value>プロパティパネルを隠す</value>
+  </data>
+  <data name="Home · 5 GHz" xml:space="preserve">
+    <value>Home · 5 GHz</value>
+  </data>
+  <data name="Homelab Diagram" xml:space="preserve">
+    <value>Homelab Diagram</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>ホスト</value>
+  </data>
+  <data name="Host part" xml:space="preserve">
+    <value>ホスト部</value>
+  </data>
+  <data name="Hostname" xml:space="preserve">
+    <value>ホスト名</value>
+  </data>
+  <data name="Hosts rented from one provider, e.g. Hetzner or AWS" xml:space="preserve">
+    <value>1 つの事業者から借りているホスト。Hetzner や AWS など</value>
+  </data>
+  <data name="How many" xml:space="preserve">
+    <value>個数</value>
+  </data>
+  <data name="Hypervisor host; holds VMs, containers and zones" xml:space="preserve">
+    <value>ハイパーバイザーのホスト。VM・コンテナ・ゾーンを持つ</value>
+  </data>
+  <data name="ID" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="IP address" xml:space="preserve">
+    <value>IP アドレス</value>
+  </data>
+  <data name="IP {0}" xml:space="preserve">
+    <value>IP {0}</value>
+  </data>
+  <data name="IP {0} → {1}" xml:space="preserve">
+    <value>IP {0} → {1}</value>
+  </data>
+  <data name="ISP router" xml:space="preserve">
+    <value>ISP のルーター</value>
+  </data>
+  <data name="ISP router / modem" xml:space="preserve">
+    <value>ISP のルーター / モデム</value>
+  </data>
+  <data name="Icon" xml:space="preserve">
+    <value>アイコン</value>
+  </data>
+  <data name="Icons saved in the project file that no card uses" xml:space="preserve">
+    <value>プロジェクトファイルに保存されているが、どのカードも使っていないアイコン</value>
+  </data>
+  <data name="Import 1 change" xml:space="preserve">
+    <value>1 件の変更を取り込む</value>
+  </data>
+  <data name="Import a device list (CSV or JSON)…" xml:space="preserve">
+    <value>機器の一覧を取り込む(CSV または JSON)…</value>
+  </data>
+  <data name="Import a device list, export the list" xml:space="preserve">
+    <value>機器の一覧の取り込みと書き出し</value>
+  </data>
+  <data name="Import a device list…" xml:space="preserve">
+    <value>機器の一覧を取り込む…</value>
+  </data>
+  <data name="Import device list" xml:space="preserve">
+    <value>機器の一覧を取り込む</value>
+  </data>
+  <data name="Import {0}" xml:space="preserve">
+    <value>{0} を取り込む</value>
+  </data>
+  <data name="Import {0} changes" xml:space="preserve">
+    <value>{0} 件の変更を取り込む</value>
+  </data>
+  <data name="Imported from {0}" xml:space="preserve">
+    <value>{0} から取り込みました</value>
+  </data>
+  <data name="Imported the storage pools as a note: there is no NAS or server to put them in." xml:space="preserve">
+    <value>ストレージプールはメモとして取り込みました。入れる NAS やサーバーが無いためです。</value>
+  </data>
+  <data name="Imported {0}: {1} updated, {2} added." xml:space="preserve">
+    <value>{0} を取り込みました: 更新 {1} 件、追加 {2} 件。</value>
+  </data>
+  <data name="In this diagram" xml:space="preserve">
+    <value>この図の中</value>
+  </data>
+  <data name="Inside" xml:space="preserve">
+    <value>内側</value>
+  </data>
+  <data name="Inside a device" xml:space="preserve">
+    <value>機器の中</value>
+  </data>
+  <data name="Inside a zone, the last part is enough: .49" xml:space="preserve">
+    <value>ゾーンの中では末尾だけで十分です: .49</value>
+  </data>
+  <data name="Inside a zone: only when it differs from the zone's network" xml:space="preserve">
+    <value>ゾーンの中では、ゾーンのネットワークと違うときだけ</value>
+  </data>
+  <data name="Internet" xml:space="preserve">
+    <value>インターネット</value>
+  </data>
+  <data name="Internet (via reverse proxy)" xml:space="preserve">
+    <value>インターネット(リバースプロキシ経由)</value>
+  </data>
+  <data name="Internet cloud" xml:space="preserve">
+    <value>インターネットの雲</value>
+  </data>
+  <data name="Inventory" xml:space="preserve">
+    <value>一覧</value>
+  </data>
+  <data name="Inventory, editing" xml:space="preserve">
+    <value>一覧(編集中)</value>
+  </data>
+  <data name="IoT" xml:space="preserve">
+    <value>IoT</value>
+  </data>
+  <data name="IoT device" xml:space="preserve">
+    <value>IoT 機器</value>
+  </data>
+  <data name="It appears in the diagram too, arranged with the others; drag it from there." xml:space="preserve">
+    <value>図にも出て、他と一緒に整列されます。そこからドラッグしてください。</value>
+  </data>
+  <data name="It can't be moved, resized or box-selected on the canvas. Click its name to select it." xml:space="preserve">
+    <value>キャンバスでは動かす・大きさを変える・範囲選択ができません。名前をクリックすると選べます。</value>
+  </data>
+  <data name="It can't be moved, resized or box-selected on the canvas. Click the lock beside it to select it." xml:space="preserve">
+    <value>キャンバスでは動かす・大きさを変える・範囲選択ができません。横の鍵をクリックすると選べます。</value>
+  </data>
+  <data name="It connects as {0}." xml:space="preserve">
+    <value>{0} として接続します。</value>
+  </data>
+  <data name="It gets Wi-Fi from {0}." xml:space="preserve">
+    <value>{0} から Wi-Fi を受けます。</value>
+  </data>
+  <data name="It gets a cable to a free port of {0}." xml:space="preserve">
+    <value>{0} の空きポートにケーブルでつながります。</value>
+  </data>
+  <data name="It gets a tunnel to {0}." xml:space="preserve">
+    <value>{0} へのトンネルができます。</value>
+  </data>
+  <data name="It goes last into the device, zone or group you pick, or into an item such as a VM." xml:space="preserve">
+    <value>選んだ機器・ゾーン・グループ、または VM などのアイテムの末尾に入ります。</value>
+  </data>
+  <data name="It goes last into the device, zone or group you pick, with what is inside it." xml:space="preserve">
+    <value>中身ごと、選んだ機器・ゾーン・グループの末尾に入ります。</value>
+  </data>
+  <data name="It goes last into the device, zone or group you pick." xml:space="preserve">
+    <value>選んだ機器・ゾーン・グループの末尾に入ります。</value>
+  </data>
+  <data name="It has no IP address" xml:space="preserve">
+    <value>IP アドレスがありません</value>
+  </data>
+  <data name="It is inside {0}: an item inside an item holds nothing, so these aren't drawn. Select each and use Move to… to put it elsewhere." xml:space="preserve">
+    <value>{0} の中にあります。アイテムの中のアイテムは何も持てないので、これらは描かれません。それぞれ選んで「移動…」で別の場所へ移してください。</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>アイテム</value>
+  </data>
+  <data name="KVM" xml:space="preserve">
+    <value>KVM</value>
+  </data>
+  <data name="Kept details the card has no place for as fields (Notes and details): {0}." xml:space="preserve">
+    <value>カードに置き場の無い詳細は項目(メモと詳細)に残しました: {0}。</value>
+  </data>
+  <data name="Kept the backup steps as a note: fewer than two of them name an item or device." xml:space="preserve">
+    <value>バックアップの手順はメモとして残しました。アイテムや機器を指すものが 2 つ未満のためです。</value>
+  </data>
+  <data name="Kept the media pipeline as a note: its steps are not apps the import can put in order (request app, indexer, *arr app, download client, share, player)." xml:space="preserve">
+    <value>メディアパイプラインはメモとして残しました。手順が、取り込みが順に並べられるアプリ(リクエスト、インデクサー、*arr、ダウンローダー、共有、プレーヤー)ではないためです。</value>
+  </data>
+  <data name="Kept the media pipeline as a note: nothing in the file goes by the names of its steps." xml:space="preserve">
+    <value>メディアパイプラインはメモとして残しました。手順の名前に当たるものがファイルに無いためです。</value>
+  </data>
+  <data name="Kept the port forwards as a note: the file has no internet section to draw them from." xml:space="preserve">
+    <value>ポート転送はメモとして残しました。線を引く元になるインターネットの節がファイルに無いためです。</value>
+  </data>
+  <data name="Kept these backup jobs in a note, because their source or target names nothing in the file: {0}." xml:space="preserve">
+    <value>次のバックアップはメモに残しました。元か先がファイルの何も指していないためです: {0}。</value>
+  </data>
+  <data name="Kept these steps of the media pipeline in a note, because the import can't tell where they fit: {0}." xml:space="preserve">
+    <value>メディアパイプラインの次の手順はメモに残しました。どこに入るか取り込みでは判断できないためです: {0}。</value>
+  </data>
+  <data name="Key" xml:space="preserve">
+    <value>キー</value>
+  </data>
+  <data name="Key in the project file: {0}" xml:space="preserve">
+    <value>プロジェクトファイルでのキー: {0}</value>
+  </data>
+  <data name="Keyboard and mouse" xml:space="preserve">
+    <value>キーボードとマウス</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="LAN / VPN" xml:space="preserve">
+    <value>LAN / VPN</value>
+  </data>
+  <data name="LAN / VPN only" xml:space="preserve">
+    <value>LAN / VPN のみ</value>
+  </data>
+  <data name="LAN-only badge" xml:space="preserve">
+    <value>LAN 限定のバッジ</value>
+  </data>
+  <data name="LXC container; drop it on a device, a zone or a group" xml:space="preserve">
+    <value>LXC コンテナ。機器・ゾーン・グループの上に置く</value>
+  </data>
+  <data name="Label" xml:space="preserve">
+    <value>ラベル</value>
+  </data>
+  <data name="Label of port {0}" xml:space="preserve">
+    <value>ポート {0} のラベル</value>
+  </data>
+  <data name="Label prefix" xml:space="preserve">
+    <value>ラベルの接頭語</value>
+  </data>
+  <data name="Label {0}" xml:space="preserve">
+    <value>ラベル {0}</value>
+  </data>
+  <data name="Labelled frame behind cards, e.g. a rack or a room" xml:space="preserve">
+    <value>カードの後ろの名前付きの枠。ラックや部屋など</value>
+  </data>
+  <data name="Labels under the title" xml:space="preserve">
+    <value>題名の下のラベル</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Layers" xml:space="preserve">
+    <value>レイヤー</value>
+  </data>
+  <data name="Layers, {0} hidden" xml:space="preserve">
+    <value>レイヤー({0} 件を非表示)</value>
+  </data>
+  <data name="Layout" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="Leave empty for a network without VLAN tagging" xml:space="preserve">
+    <value>VLAN タグの無いネットワークなら空のまま</value>
+  </data>
+  <data name="Leave empty for a self-built machine" xml:space="preserve">
+    <value>自作機なら空のまま</value>
+  </data>
+  <data name="Leave empty to fit the content" xml:space="preserve">
+    <value>空にすると中身に合わせる</value>
+  </data>
+  <data name="Left empty: up to 3 side by side. 1 puts them one below the other." xml:space="preserve">
+    <value>空: 横に 3 つまで並べる。1 なら縦に並べる。</value>
+  </data>
+  <data name="Left out details the editor can't hold yet: {0}." xml:space="preserve">
+    <value>エディターにまだ置き場の無い詳細は省きました: {0}。</value>
+  </data>
+  <data name="Left out entries that repeat a device: {0}." xml:space="preserve">
+    <value>機器が重複する項目は省きました: {0}。</value>
+  </data>
+  <data name="Left out references to networks that are not in the networks list: {0}." xml:space="preserve">
+    <value>ネットワーク一覧に無いネットワークへの参照は省きました: {0}。</value>
+  </data>
+  <data name="Left out the Wi-Fi bands of the SSIDs: the editor has no place for them yet." xml:space="preserve">
+    <value>SSID の Wi-Fi の帯域は省きました。エディターにまだ置き場がありません。</value>
+  </data>
+  <data name="Legend" xml:space="preserve">
+    <value>凡例</value>
+  </data>
+  <data name="Let an AI assistant such as Claude Code build and change this diagram with you" xml:space="preserve">
+    <value>Claude Code などの AI アシスタントと一緒に図を作り、変える</value>
+  </data>
+  <data name="Let go of the selected ports, then of the card" xml:space="preserve">
+    <value>選択中のポートを放し、次にカードを放す</value>
+  </data>
+  <data name="Like a switch: jacks with network ticks" xml:space="preserve">
+    <value>スイッチのように、ネットワークの印付きの差し込み口</value>
+  </data>
+  <data name="Line at the top of the zone" xml:space="preserve">
+    <value>ゾーンの上端の線</value>
+  </data>
+  <data name="Line width = speed" xml:space="preserve">
+    <value>線の太さ = 速度</value>
+  </data>
+  <data name="Line width follows the speed" xml:space="preserve">
+    <value>線の太さは速度に従う</value>
+  </data>
+  <data name="Line widths per speed come from the theme; each cable's speed is set on the cable." xml:space="preserve">
+    <value>速度ごとの線の太さはテーマで決まります。各ケーブルの速度はケーブル側で設定します。</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="Link aggregation" xml:space="preserve">
+    <value>リンクアグリゲーション</value>
+  </data>
+  <data name="Link deleted." xml:space="preserve">
+    <value>リンクを削除しました。</value>
+  </data>
+  <data name="Link speed" xml:space="preserve">
+    <value>リンク速度</value>
+  </data>
+  <data name="Link {0} to {1} as…" xml:space="preserve">
+    <value>{0} を {1} に…としてつなぐ</value>
+  </data>
+  <data name="Links" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="Links are drawn in the diagram: change them there." xml:space="preserve">
+    <value>リンクは図に描かれます。変更は図で行ってください。</value>
+  </data>
+  <data name="Lists every network with subnet and policy" xml:space="preserve">
+    <value>すべてのネットワークをサブネットと方針付きで一覧</value>
+  </data>
+  <data name="Load example lab" xml:space="preserve">
+    <value>例のラボを読み込む</value>
+  </data>
+  <data name="Load small lab" xml:space="preserve">
+    <value>小さなラボを読み込む</value>
+  </data>
+  <data name="Loading the example" xml:space="preserve">
+    <value>例を読み込み中</value>
+  </data>
+  <data name="Loading the icon list…" xml:space="preserve">
+    <value>アイコン一覧を読み込み中…</value>
+  </data>
+  <data name="Local name" xml:space="preserve">
+    <value>ローカル名</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>場所</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="Lock it in place on the canvas (Ctrl+Shift+L)" xml:space="preserve">
+    <value>キャンバス上で位置を固定する(Ctrl+Shift+L)</value>
+  </data>
+  <data name="Lock or unlock (a locked one stays in place; click its name to select it)" xml:space="preserve">
+    <value>ロック / 解除(ロック中は動かない。名前をクリックすると選べる)</value>
+  </data>
+  <data name="Lock them all in place" xml:space="preserve">
+    <value>全部の位置を固定する</value>
+  </data>
+  <data name="Lock {0}" xml:space="preserve">
+    <value>{0} をロック</value>
+  </data>
+  <data name="Lock {0} items" xml:space="preserve">
+    <value>{0} 件をロック</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>ロック中</value>
+  </data>
+  <data name="Locked ones stay where they are. For the {0} cards, areas, notes and panels among them." xml:space="preserve">
+    <value>ロック中のものは動きません。そのうちカード・エリア・メモ・パネル {0} 件に対して。</value>
+  </data>
+  <data name="Locked ones stay where they are: they can't be dragged, resized or box-selected." xml:space="preserve">
+    <value>ロック中のものは動きません。ドラッグ・大きさの変更・範囲選択ができません。</value>
+  </data>
+  <data name="Locked {0} items: they stay where they are." xml:space="preserve">
+    <value>{0} 件をロックしました。位置は動きません。</value>
+  </data>
+  <data name="Locked “{0}”: it stays where it is. Click its name to select it." xml:space="preserve">
+    <value>“{0}” をロックしました。位置は動きません。名前をクリックすると選べます。</value>
+  </data>
+  <data name="Locked: click to unlock (Ctrl+Shift+L)" xml:space="preserve">
+    <value>ロック中: クリックで解除(Ctrl+Shift+L)</value>
+  </data>
+  <data name="Lost candidates" xml:space="preserve">
+    <value>消失候補</value>
+  </data>
+  <data name="MAC" xml:space="preserve">
+    <value>MAC</value>
+  </data>
+  <data name="MAC {0}" xml:space="preserve">
+    <value>MAC {0}</value>
+  </data>
+  <data name="MAC {0} added" xml:space="preserve">
+    <value>MAC {0} を追加</value>
+  </data>
+  <data name="MAC {0} → {1}" xml:space="preserve">
+    <value>MAC {0} → {1}</value>
+  </data>
+  <data name="Made 1 host a member of the overlay network &quot;{0}&quot;: {1}." xml:space="preserve">
+    <value>ホスト 1 台をオーバーレイネットワーク “{0}” のメンバーにしました: {1}。</value>
+  </data>
+  <data name="Made 1 link besides the cables from what the old file describes:" xml:space="preserve">
+    <value>旧ファイルの記述から、ケーブル以外のリンクを 1 本作りました:</value>
+  </data>
+  <data name="Made them members of {0}." xml:space="preserve">
+    <value>{0} のメンバーにしました。</value>
+  </data>
+  <data name="Made {0} hosts members of the overlay network &quot;{1}&quot;: {2}." xml:space="preserve">
+    <value>ホスト {0} 台をオーバーレイネットワーク “{1}” のメンバーにしました: {2}。</value>
+  </data>
+  <data name="Made {0} links besides the cables from what the old file describes (Layers in the toolbar hides a kind if the diagram gets busy):" xml:space="preserve">
+    <value>旧ファイルの記述から、ケーブル以外のリンクを {0} 本作りました(図が込み合うなら、ツールバーの「レイヤー」で種類ごとに隠せます):</value>
+  </data>
+  <data name="Make them all members of {0}" xml:space="preserve">
+    <value>全部を {0} のメンバーにする</value>
+  </data>
+  <data name="Matches" xml:space="preserve">
+    <value>一致</value>
+  </data>
+  <data name="Member of" xml:space="preserve">
+    <value>メンバー</value>
+  </data>
+  <data name="Member of {0}" xml:space="preserve">
+    <value>{0} のメンバー</value>
+  </data>
+  <data name="Members" xml:space="preserve">
+    <value>メンバー</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>メモリ</value>
+  </data>
+  <data name="Minimum width" xml:space="preserve">
+    <value>最小幅</value>
+  </data>
+  <data name="Mixed" xml:space="preserve">
+    <value>混在</value>
+  </data>
+  <data name="Model" xml:space="preserve">
+    <value>機種</value>
+  </data>
+  <data name="Modem / ONT / ISP router with a port row" xml:space="preserve">
+    <value>モデム / ONT / ISP ルーター(ポート列付き)</value>
+  </data>
+  <data name="More" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="More for the list" xml:space="preserve">
+    <value>一覧のその他の操作</value>
+  </data>
+  <data name="Move" xml:space="preserve">
+    <value>移動</value>
+  </data>
+  <data name="Move between cells; Tab after the last one goes to the add row" xml:space="preserve">
+    <value>セル間を移動。最後のセルで Tab すると追加行へ</value>
+  </data>
+  <data name="Move between rows; the details follow" xml:space="preserve">
+    <value>行間を移動。詳細も追って変わる</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>下へ</value>
+  </data>
+  <data name="Move hardware" xml:space="preserve">
+    <value>ハードウェアを移動</value>
+  </data>
+  <data name="Move into" xml:space="preserve">
+    <value>中へ移動</value>
+  </data>
+  <data name="Move it into another container" xml:space="preserve">
+    <value>別の入れ物へ移す</value>
+  </data>
+  <data name="Move label" xml:space="preserve">
+    <value>ラベルを移動</value>
+  </data>
+  <data name="Move service" xml:space="preserve">
+    <value>サービスを移動</value>
+  </data>
+  <data name="Move the choice; Enter takes it" xml:space="preserve">
+    <value>選択肢を移動。Enter で決定</value>
+  </data>
+  <data name="Move through the tree, fold and unfold" xml:space="preserve">
+    <value>ツリーを移動し、折りたたみ・展開する</value>
+  </data>
+  <data name="Move to…" xml:space="preserve">
+    <value>移動…</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>上へ</value>
+  </data>
+  <data name="Move without snapping" xml:space="preserve">
+    <value>吸着なしで移動</value>
+  </data>
+  <data name="Move “{0}” to…" xml:space="preserve">
+    <value>“{0}” を移動…</value>
+  </data>
+  <data name="Moved {0} to {1}." xml:space="preserve">
+    <value>{0} を {1} に移動しました。</value>
+  </data>
+  <data name="Moved “{0}” to {1}." xml:space="preserve">
+    <value>“{0}” を {1} に移動しました。</value>
+  </data>
+  <data name="NAS" xml:space="preserve">
+    <value>NAS</value>
+  </data>
+  <data name="NAS, switch, single-board…" xml:space="preserve">
+    <value>NAS、スイッチ、シングルボード…</value>
+  </data>
+  <data name="NODES" xml:space="preserve">
+    <value>ノード</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="Name of field {0}" xml:space="preserve">
+    <value>項目 {0} の名前</value>
+  </data>
+  <data name="Name when redacted" xml:space="preserve">
+    <value>伏せ字のときの名前</value>
+  </data>
+  <data name="Name, IP, network, tag…" xml:space="preserve">
+    <value>名前、IP、ネットワーク、タグ…</value>
+  </data>
+  <data name="Name, IP, tag…" xml:space="preserve">
+    <value>名前、IP、タグ…</value>
+  </data>
+  <data name="Name, IP, type…" xml:space="preserve">
+    <value>名前、IP、種類…</value>
+  </data>
+  <data name="Name, addresses, ports, links and what they hold stay." xml:space="preserve">
+    <value>名前・アドレス・ポート・リンク・中身はそのまま残ります。</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="Network cable" xml:space="preserve">
+    <value>ネットワークケーブル</value>
+  </data>
+  <data name="Network of port {0}" xml:space="preserve">
+    <value>ポート {0} のネットワーク</value>
+  </data>
+  <data name="Network over the mains wiring, between two powerline (PLC) adapters or the devices behind them. Drag any stretch or corner of the link to route it by hand; right-click it to add a bend." xml:space="preserve">
+    <value>電源線を使うネットワーク。PLC アダプター 2 台の間、またはその先の機器の間。リンクの区間や角をドラッグすると手で経路を引けます。右クリックで曲がり角を追加。</value>
+  </data>
+  <data name="Network part" xml:space="preserve">
+    <value>ネットワーク部</value>
+  </data>
+  <data name="Network table" xml:space="preserve">
+    <value>ネットワーク表</value>
+  </data>
+  <data name="Network {0}" xml:space="preserve">
+    <value>ネットワーク {0}</value>
+  </data>
+  <data name="Network, overlay networks, tags, a field or the type, in the properties panel" xml:space="preserve">
+    <value>プロパティパネルで、ネットワーク・オーバーレイネットワーク・タグ・項目・種類を変える</value>
+  </data>
+  <data name="Networks" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="Networks colour cables, ports and cards. Add your LAN, and any VLANs, guest or VPN networks." xml:space="preserve">
+    <value>ネットワークはケーブル・ポート・カードの色になります。LAN と、VLAN・ゲスト・VPN のネットワークを追加してください。</value>
+  </data>
+  <data name="Networks on these ports" xml:space="preserve">
+    <value>これらのポートのネットワーク</value>
+  </data>
+  <data name="Networks on this port" xml:space="preserve">
+    <value>このポートのネットワーク</value>
+  </data>
+  <data name="Neutral border: the device carries several networks (tagged VLANs)" xml:space="preserve">
+    <value>中立の枠線: 機器が複数のネットワーク(タグ付き VLAN)を運ぶ</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>新規</value>
+  </data>
+  <data name="New diagram" xml:space="preserve">
+    <value>新しい図</value>
+  </data>
+  <data name="New label" xml:space="preserve">
+    <value>新しいラベル</value>
+  </data>
+  <data name="New network “{0}”" xml:space="preserve">
+    <value>新しいネットワーク “{0}”</value>
+  </data>
+  <data name="New port" xml:space="preserve">
+    <value>新しいポート</value>
+  </data>
+  <data name="No device found for these ports, kept the text under the jack: {0}" xml:space="preserve">
+    <value>これらのポートの機器が見つからないので、差し込み口の下の文字として残しました: {0}</value>
+  </data>
+  <data name="No devices to pick yet" xml:space="preserve">
+    <value>まだ選べる機器がありません</value>
+  </data>
+  <data name="No devices yet" xml:space="preserve">
+    <value>まだ機器がありません</value>
+  </data>
+  <data name="No icon matches “{0}”." xml:space="preserve">
+    <value>“{0}” に合うアイコンがありません。</value>
+  </data>
+  <data name="No links yet. Cables, power, Wi-Fi, tunnels and flows you add can be shown or hidden here." xml:space="preserve">
+    <value>まだリンクがありません。追加したケーブル・電源・Wi-Fi・トンネル・フローをここで表示 / 非表示にできます。</value>
+  </data>
+  <data name="No links yet. Use Connect to…, drag from a port to another device's port, or drag the dot on the selected card to another card or chip." xml:space="preserve">
+    <value>まだリンクがありません。「接続先…」を使う、ポートから別の機器のポートへドラッグする、選択したカードの点を別のカードやチップへドラッグする、のどれかで作れます。</value>
+  </data>
+  <data name="No links yet. Use Connect to…, or drag the dot on the selected card or chip to another one." xml:space="preserve">
+    <value>まだリンクがありません。「接続先…」を使うか、選択したカードやチップの点を別のものへドラッグしてください。</value>
+  </data>
+  <data name="No location" xml:space="preserve">
+    <value>場所なし</value>
+  </data>
+  <data name="No network" xml:space="preserve">
+    <value>ネットワークなし</value>
+  </data>
+  <data name="No network yet: {0}." xml:space="preserve">
+    <value>まだネットワークがありません: {0}。</value>
+  </data>
+  <data name="No networks yet" xml:space="preserve">
+    <value>まだネットワークがありません</value>
+  </data>
+  <data name="No networks yet. Add your LAN to colour these ports and their cables; more networks go in the Networks tab." xml:space="preserve">
+    <value>まだネットワークがありません。LAN を追加するとこれらのポートとケーブルに色が付きます。他のネットワークは「ネットワーク」タブで。</value>
+  </data>
+  <data name="No networks yet. Add your LAN to colour this port and its cable; more networks go in the Networks tab." xml:space="preserve">
+    <value>まだネットワークがありません。LAN を追加するとこのポートとケーブルに色が付きます。他のネットワークは「ネットワーク」タブで。</value>
+  </data>
+  <data name="No port: the card" xml:space="preserve">
+    <value>ポートなし: カードに</value>
+  </data>
+  <data name="No ports yet. Add one to plug a cable in." xml:space="preserve">
+    <value>まだポートがありません。ケーブルを挿すには追加してください。</value>
+  </data>
+  <data name="Nodes" xml:space="preserve">
+    <value>ノード</value>
+  </data>
+  <data name="Nodes of {0}" xml:space="preserve">
+    <value>{0} のノード</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="Not now" xml:space="preserve">
+    <value>今はしない</value>
+  </data>
+  <data name="Not set" xml:space="preserve">
+    <value>未設定</value>
+  </data>
+  <data name="Not used yet" xml:space="preserve">
+    <value>まだ未使用</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>メモ</value>
+  </data>
+  <data name="Notes" xml:space="preserve">
+    <value>メモ</value>
+  </data>
+  <data name="Notes and details" xml:space="preserve">
+    <value>メモと詳細</value>
+  </data>
+  <data name="Notes can have several lines: edit them in the panel." xml:space="preserve">
+    <value>メモは複数行にできます。パネルで編集してください。</value>
+  </data>
+  <data name="Nothing" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="Nothing in this diagram yet" xml:space="preserve">
+    <value>この図にはまだ何もありません</value>
+  </data>
+  <data name="Nothing inside yet. Drag cards onto the area, or make it bigger around them: a card is inside when its middle is." xml:space="preserve">
+    <value>まだ中身がありません。カードをエリアにドラッグするか、カードを囲むようにエリアを広げてください。カードの中心が入っていれば中にあるとみなします。</value>
+  </data>
+  <data name="Nothing matches “{0}”" xml:space="preserve">
+    <value>“{0}” に合うものがありません</value>
+  </data>
+  <data name="Nothing selected" xml:space="preserve">
+    <value>何も選択されていません</value>
+  </data>
+  <data name="Nothing to change: every row matches a card that already has these details, or was skipped." xml:space="preserve">
+    <value>変更はありません。すべての行が同じ内容のカードに一致するか、スキップされました。</value>
+  </data>
+  <data name="Nothing to paste here." xml:space="preserve">
+    <value>ここに貼り付けるものがありません。</value>
+  </data>
+  <data name="Now in {0}, outside {1} ({2})." xml:space="preserve">
+    <value>いまは {0} の中、{1}({2})の外にあります。</value>
+  </data>
+  <data name="Nudge (Shift: bigger steps)" xml:space="preserve">
+    <value>少しずつ動かす(Shift で大きく)</value>
+  </data>
+  <data name="OS" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="OS {0}" xml:space="preserve">
+    <value>OS {0}</value>
+  </data>
+  <data name="On a trunk" xml:space="preserve">
+    <value>トランク上</value>
+  </data>
+  <data name="On card" xml:space="preserve">
+    <value>カードに表示</value>
+  </data>
+  <data name="On the canvas" xml:space="preserve">
+    <value>キャンバス上</value>
+  </data>
+  <data name="One adapter of a powerline (PLC) pair: cable it to a device and link it to its partner" xml:space="preserve">
+    <value>PLC アダプターの片方。機器にケーブルでつなぎ、相方とリンクする</value>
+  </data>
+  <data name="One container: a compact chip in a zone, a wide card directly in a device" xml:space="preserve">
+    <value>コンテナ 1 つ。ゾーンの中では小さなチップ、機器の直下では幅の広いカード</value>
+  </data>
+  <data name="One end" xml:space="preserve">
+    <value>一端</value>
+  </data>
+  <data name="One entry per vdev or disk group (data, special, log, cache…): its layout, its disks and their model. Each disk is drawn on the pool." xml:space="preserve">
+    <value>vdev またはディスクグループ(data、special、log、cache…)ごとに 1 行。構成、ディスク、機種。各ディスクはプールに描かれます。</value>
+  </data>
+  <data name="One line on what this network may reach, e.g. internet only" xml:space="preserve">
+    <value>このネットワークが届く範囲の 1 行。例: インターネットのみ</value>
+  </data>
+  <data name="One row per app in a container (e.g. Docker), or per dataset or share in a storage pool." xml:space="preserve">
+    <value>コンテナ(Docker など)の中のアプリごと、またはストレージプールのデータセット・共有ごとに 1 行。</value>
+  </data>
+  <data name="One row per dataset or share, with SMB, NFS or its size as the note." xml:space="preserve">
+    <value>データセットや共有ごとに 1 行。メモに SMB、NFS、容量など。</value>
+  </data>
+  <data name="Only networks with a VLAN ID can be tagged. Give one an ID in the Networks tab." xml:space="preserve">
+    <value>VLAN ID のあるネットワークだけタグ付けできます。「ネットワーク」タブで ID を付けてください。</value>
+  </data>
+  <data name="Only this device" xml:space="preserve">
+    <value>この機器だけ</value>
+  </data>
+  <data name="Only this item" xml:space="preserve">
+    <value>このアイテムだけ</value>
+  </data>
+  <data name="Only when it differs from the network of the item it is in" xml:space="preserve">
+    <value>入っているアイテムのネットワークと違うときだけ</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Open a .homelab.json file (Ctrl+O)" xml:space="preserve">
+    <value>.homelab.json ファイルを開く(Ctrl+O)</value>
+  </data>
+  <data name="Open a copy of your diagram from the release version" xml:space="preserve">
+    <value>公開版の図のコピーを開く</value>
+  </data>
+  <data name="Open a project file" xml:space="preserve">
+    <value>プロジェクトファイルを開く</value>
+  </data>
+  <data name="Open file…" xml:space="preserve">
+    <value>ファイルを開く…</value>
+  </data>
+  <data name="Open project from clipboard" xml:space="preserve">
+    <value>クリップボードからプロジェクトを開く</value>
+  </data>
+  <data name="Open project…" xml:space="preserve">
+    <value>プロジェクトを開く…</value>
+  </data>
+  <data name="Open the link" xml:space="preserve">
+    <value>リンクを開く</value>
+  </data>
+  <data name="Open the release version" xml:space="preserve">
+    <value>公開版を開く</value>
+  </data>
+  <data name="Open {0} in a new tab" xml:space="preserve">
+    <value>{0} を新しいタブで開く</value>
+  </data>
+  <data name="Opened a copy of “{0}” from the release version. Changes here stay in the preview." xml:space="preserve">
+    <value>公開版から “{0}” のコピーを開きました。ここでの変更はプレビューに留まります。</value>
+  </data>
+  <data name="Opening a project from the clipboard" xml:space="preserve">
+    <value>クリップボードからプロジェクトを開いています</value>
+  </data>
+  <data name="Opening another file" xml:space="preserve">
+    <value>別のファイルを開いています</value>
+  </data>
+  <data name="Opening the copy from the release version" xml:space="preserve">
+    <value>公開版のコピーを開いています</value>
+  </data>
+  <data name="Operating system" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="Optional heading for chips inside a zone" xml:space="preserve">
+    <value>ゾーン内のチップの任意の見出し</value>
+  </data>
+  <data name="Optional short texts under the title, e.g. a location or a version." xml:space="preserve">
+    <value>題名の下の短い任意の文。場所や版など。</value>
+  </data>
+  <data name="Optional, shown before the name in the network table" xml:space="preserve">
+    <value>任意。ネットワーク表で名前の前に表示</value>
+  </data>
+  <data name="Options this type doesn't need are under Show all options, at the end." xml:space="preserve">
+    <value>この種類に不要な項目は、末尾の「すべての項目を表示」にあります。</value>
+  </data>
+  <data name="Or drag an end of the selected link onto another port, card or chip." xml:space="preserve">
+    <value>または選択中のリンクの端を別のポート・カード・チップへドラッグ。</value>
+  </data>
+  <data name="Or drag the chip to another column" xml:space="preserve">
+    <value>またはチップを別の列へドラッグ</value>
+  </data>
+  <data name="Or drag the group to another column" xml:space="preserve">
+    <value>またはグループを別の列へドラッグ</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="Other (USB, serial, fiber…)" xml:space="preserve">
+    <value>その他(USB、シリアル、光…)</value>
+  </data>
+  <data name="Other assistants" xml:space="preserve">
+    <value>他のアシスタント</value>
+  </data>
+  <data name="Other device" xml:space="preserve">
+    <value>その他の機器</value>
+  </data>
+  <data name="Other device ({0})" xml:space="preserve">
+    <value>その他の機器({0})</value>
+  </data>
+  <data name="Other end" xml:space="preserve">
+    <value>反対側</value>
+  </data>
+  <data name="Other links" xml:space="preserve">
+    <value>他のリンク</value>
+  </data>
+  <data name="Outline" xml:space="preserve">
+    <value>アウトライン</value>
+  </data>
+  <data name="Outline and search (Ctrl+F)" xml:space="preserve">
+    <value>アウトラインと検索(Ctrl+F)</value>
+  </data>
+  <data name="Outside {0} ({1})." xml:space="preserve">
+    <value>{0}({1})の外です。</value>
+  </data>
+  <data name="Over plain http the browser doesn't let the editor read the clipboard. Save the JSON as a file and open it." xml:space="preserve">
+    <value>http では、ブラウザがエディターにクリップボードを読ませません。JSON をファイルに保存して開いてください。</value>
+  </data>
+  <data name="Overlay dots" xml:space="preserve">
+    <value>オーバーレイの点</value>
+  </data>
+  <data name="Overlay network" xml:space="preserve">
+    <value>オーバーレイネットワーク</value>
+  </data>
+  <data name="Overlay networks" xml:space="preserve">
+    <value>オーバーレイネットワーク</value>
+  </data>
+  <data name="Overlay networks such as Tailscale: a member shows a dot in the network's colour." xml:space="preserve">
+    <value>Tailscale などのオーバーレイネットワーク。メンバーにはネットワークの色の点が付きます。</value>
+  </data>
+  <data name="Own type ({0})" xml:space="preserve">
+    <value>独自の種類({0})</value>
+  </data>
+  <data name="PDU" xml:space="preserve">
+    <value>PDU</value>
+  </data>
+  <data name="Pan" xml:space="preserve">
+    <value>表示位置の移動</value>
+  </data>
+  <data name="Panels" xml:space="preserve">
+    <value>パネル</value>
+  </data>
+  <data name="Part" xml:space="preserve">
+    <value>部品</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>貼り付け</value>
+  </data>
+  <data name="Paste here" xml:space="preserve">
+    <value>ここに貼り付け</value>
+  </data>
+  <data name="Phone / client" xml:space="preserve">
+    <value>スマートフォン / クライアント</value>
+  </data>
+  <data name="Phone, tablet, TV or another end device" xml:space="preserve">
+    <value>スマートフォン、タブレット、テレビ、その他の端末</value>
+  </data>
+  <data name="PiKVM and the like: a server's screen and keyboard over the network" xml:space="preserve">
+    <value>PiKVM の類。サーバーの画面とキーボードをネットワーク越しに</value>
+  </data>
+  <data name="Pick a cluster's nodes in the cluster's panel." xml:space="preserve">
+    <value>クラスターのノードはクラスターのパネルで選びます。</value>
+  </data>
+  <data name="Places" xml:space="preserve">
+    <value>場所</value>
+  </data>
+  <data name="Plug it into another port, card or chip" xml:space="preserve">
+    <value>別のポート・カード・チップに挿し替える</value>
+  </data>
+  <data name="Plugged into another card: the cable left the bond." xml:space="preserve">
+    <value>別のカードに挿したので、ケーブルはボンドから外れました。</value>
+  </data>
+  <data name="Plugged into {0} {1}." xml:space="preserve">
+    <value>{0} {1} に挿しました。</value>
+  </data>
+  <data name="Plugged into {0}." xml:space="preserve">
+    <value>{0} に挿しました。</value>
+  </data>
+  <data name="PoE+" xml:space="preserve">
+    <value>PoE+</value>
+  </data>
+  <data name="Pod" xml:space="preserve">
+    <value>ポッド</value>
+  </data>
+  <data name="Policy" xml:space="preserve">
+    <value>方針</value>
+  </data>
+  <data name="Pool or volume: its disks, how full it is, its datasets and shares" xml:space="preserve">
+    <value>プールまたはボリューム。ディスク、使用量、データセットと共有</value>
+  </data>
+  <data name="Pools, containers or apps with an address of their own that run in it, such as a TrueNAS VM's pools or a Docker VM's containers. They are drawn inside its card." xml:space="preserve">
+    <value>その中で動く、独自のアドレスを持つプール・コンテナ・アプリ。TrueNAS VM のプール、Docker VM のコンテナなど。カードの中に描かれます。</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>ポート</value>
+  </data>
+  <data name="Port forwards kept in the note &quot;Open to the internet&quot;, because nothing in the file goes by the name they point to: {0}." xml:space="preserve">
+    <value>ポート転送はメモ「インターネットに公開」に残しました。指している名前に当たるものがファイルに無いためです: {0}。</value>
+  </data>
+  <data name="Port forwards kept in the note &quot;Open to the internet&quot;, because the name they point to fits several items: {0}." xml:space="preserve">
+    <value>ポート転送はメモ「インターネットに公開」に残しました。指している名前に複数のアイテムが当たるためです: {0}。</value>
+  </data>
+  <data name="Port network ticks" xml:space="preserve">
+    <value>ポートのネットワークの印</value>
+  </data>
+  <data name="Port opening" xml:space="preserve">
+    <value>ポートの穴</value>
+  </data>
+  <data name="Port {0} of {1}" xml:space="preserve">
+    <value>{1} のポート {0}</value>
+  </data>
+  <data name="Port {1} on {0} has more than one link" xml:space="preserve">
+    <value>{0} のポート {1} に複数のリンクがあります</value>
+  </data>
+  <data name="Port {1} on {0} uses the network “{2}”, which doesn't exist" xml:space="preserve">
+    <value>{0} のポート {1} が、存在しないネットワーク “{2}” を使っています</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>ポート</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>電源</value>
+  </data>
+  <data name="Power from {0} goes to {1}; power runs between devices" xml:space="preserve">
+    <value>{0} からの電源が {1} に届いていますが、電源は機器どうしをつなぎます</value>
+  </data>
+  <data name="Power link" xml:space="preserve">
+    <value>電源のリンク</value>
+  </data>
+  <data name="Power runs from the UPS or PDU to what it feeds; the plug marks the powered end." xml:space="preserve">
+    <value>電源は UPS や PDU から給電先へ流れます。プラグの印が給電先です。</value>
+  </data>
+  <data name="Power strip with switched or metered outlets" xml:space="preserve">
+    <value>スイッチ付きや計測付きのコンセントを持つ電源タップ</value>
+  </data>
+  <data name="Powered by" xml:space="preserve">
+    <value>電源元</value>
+  </data>
+  <data name="Powerline" xml:space="preserve">
+    <value>PLC</value>
+  </data>
+  <data name="Powerline adapter" xml:space="preserve">
+    <value>PLC アダプター</value>
+  </data>
+  <data name="Powerline from {0} goes to {1}; powerline runs between devices" xml:space="preserve">
+    <value>{0} からの PLC が {1} に届いていますが、PLC は機器どうしをつなぎます</value>
+  </data>
+  <data name="Powerline link" xml:space="preserve">
+    <value>PLC のリンク</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="Preview of the next version" xml:space="preserve">
+    <value>次の版のプレビュー</value>
+  </data>
+  <data name="Printer, camera or any other box with a network port" xml:space="preserve">
+    <value>プリンター、カメラ、その他ネットワークポートのある機器</value>
+  </data>
+  <data name="Privacy" xml:space="preserve">
+    <value>プライバシー</value>
+  </data>
+  <data name="Problems" xml:space="preserve">
+    <value>問題</value>
+  </data>
+  <data name="Project" xml:space="preserve">
+    <value>プロジェクト</value>
+  </data>
+  <data name="Project copied. Paste it into your AI chat." xml:space="preserve">
+    <value>プロジェクトをコピーしました。AI のチャットに貼り付けてください。</value>
+  </data>
+  <data name="Project title, author and date" xml:space="preserve">
+    <value>プロジェクトの題名、作者、日付</value>
+  </data>
+  <data name="Properties" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="Proxmox VMID, pod or container name; shown after the type" xml:space="preserve">
+    <value>Proxmox の VMID、ポッドやコンテナの名前。種類の後に表示</value>
+  </data>
+  <data name="Proxmox, k3s or Swarm cluster: pick its nodes, put its workloads inside" xml:space="preserve">
+    <value>Proxmox、k3s、Swarm のクラスター。ノードを選び、ワークロードを中に置く</value>
+  </data>
+  <data name="Public" xml:space="preserve">
+    <value>公開</value>
+  </data>
+  <data name="Public host" xml:space="preserve">
+    <value>公開ホスト</value>
+  </data>
+  <data name="Public hostname" xml:space="preserve">
+    <value>公開ホスト名</value>
+  </data>
+  <data name="Public hosts are shown as host.domain. Hidden in redacted exports." xml:space="preserve">
+    <value>公開ホストは host.domain の形で表示します。伏せ字の書き出しでは隠します。</value>
+  </data>
+  <data name="Purchased" xml:space="preserve">
+    <value>購入日</value>
+  </data>
+  <data name="Put in a zone" xml:space="preserve">
+    <value>ゾーンに入れる</value>
+  </data>
+  <data name="Put in the full path to HomelabDiagram.Server in your download (HomelabDiagram.Server.exe on Windows): Claude Desktop starts it, and it passes Claude's calls on to this editor." xml:space="preserve">
+    <value>ダウンロードした HomelabDiagram.Server(Windows では HomelabDiagram.Server.exe)の完全なパスを入れてください。Claude Desktop がそれを起動し、Claude の呼び出しをこのエディターに渡します。</value>
+  </data>
+  <data name="Put in the token that is set as HOMELAB_MCP_TOKEN on the server." xml:space="preserve">
+    <value>サーバーで HOMELAB_MCP_TOKEN に設定したトークンを入れてください。</value>
+  </data>
+  <data name="Put them on" xml:space="preserve">
+    <value>載せる先</value>
+  </data>
+  <data name="Put them on {0}." xml:space="preserve">
+    <value>{0} に載せました。</value>
+  </data>
+  <data name="Put {0} on the new network {1}: set its subnet in the Networks tab." xml:space="preserve">
+    <value>{0} を新しいネットワーク {1} に載せました。「ネットワーク」タブでサブネットを設定してください。</value>
+  </data>
+  <data name="Put {0} rows on {1}." xml:space="preserve">
+    <value>{0} 行を {1} に載せました。</value>
+  </data>
+  <data name="Rack" xml:space="preserve">
+    <value>ラック</value>
+  </data>
+  <data name="Rack 1" xml:space="preserve">
+    <value>ラック 1</value>
+  </data>
+  <data name="Rack position" xml:space="preserve">
+    <value>ラック内の位置</value>
+  </data>
+  <data name="Raspberry Pi and the like; holds apps and containers" xml:space="preserve">
+    <value>Raspberry Pi の類。アプリとコンテナを持つ</value>
+  </data>
+  <data name="Re-plug" xml:space="preserve">
+    <value>挿し替え</value>
+  </data>
+  <data name="Re-plug link" xml:space="preserve">
+    <value>リンクを挿し替える</value>
+  </data>
+  <data name="Reachable from" xml:space="preserve">
+    <value>到達元</value>
+  </data>
+  <data name="Read &quot;{0}&quot; as devices; check their role and type: {1}." xml:space="preserve">
+    <value>“{0}” を機器として読みました。役割と種類を確かめてください: {1}。</value>
+  </data>
+  <data name="Read &quot;{0}&quot; as the cluster {1} with {2} nodes: {3}." xml:space="preserve">
+    <value>“{0}” を、ノード {2} 台のクラスター {1} として読みました: {3}。</value>
+  </data>
+  <data name="Read &quot;{0}&quot; as {1} items in {2}: check that they run there." xml:space="preserve">
+    <value>“{0}” を {2} の中の {1} 件のアイテムとして読みました。そこで動いているか確かめてください。</value>
+  </data>
+  <data name="Redact private details" xml:space="preserve">
+    <value>個人的な情報を伏せる</value>
+  </data>
+  <data name="Redacted preview" xml:space="preserve">
+    <value>伏せ字のプレビュー</value>
+  </data>
+  <data name="Redacted preview: the diagram with your domain, SSID names and public IP addresses hidden" xml:space="preserve">
+    <value>伏せ字のプレビュー: ドメイン、SSID 名、グローバル IP を隠した図</value>
+  </data>
+  <data name="Redo" xml:space="preserve">
+    <value>やり直し</value>
+  </data>
+  <data name="Redo (Ctrl+Shift+Z)" xml:space="preserve">
+    <value>やり直し(Ctrl+Shift+Z)</value>
+  </data>
+  <data name="Redo {0} (Ctrl+Shift+Z)" xml:space="preserve">
+    <value>{0} をやり直し(Ctrl+Shift+Z)</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>除く</value>
+  </data>
+  <data name="Remove corner" xml:space="preserve">
+    <value>角を除く</value>
+  </data>
+  <data name="Remove field {0}" xml:space="preserve">
+    <value>項目 {0} を除く</value>
+  </data>
+  <data name="Remove from all" xml:space="preserve">
+    <value>全部から除く</value>
+  </data>
+  <data name="Remove from bond" xml:space="preserve">
+    <value>ボンドから外す</value>
+  </data>
+  <data name="Remove from the diagram (no card uses it)" xml:space="preserve">
+    <value>図から除く(どのカードも使っていない)</value>
+  </data>
+  <data name="Remove from the diagram and from the cards that use it ({0})" xml:space="preserve">
+    <value>図と、使っているカード({0})から除く</value>
+  </data>
+  <data name="Remove icon" xml:space="preserve">
+    <value>アイコンを除く</value>
+  </data>
+  <data name="Remove icon {0}" xml:space="preserve">
+    <value>アイコン {0} を除く</value>
+  </data>
+  <data name="Remove label {0}" xml:space="preserve">
+    <value>ラベル {0} を除く</value>
+  </data>
+  <data name="Remove tag {0}" xml:space="preserve">
+    <value>タグ {0} を除く</value>
+  </data>
+  <data name="Remove tag {0} from all" xml:space="preserve">
+    <value>タグ {0} を全部から除く</value>
+  </data>
+  <data name="Remove {0} unused" xml:space="preserve">
+    <value>未使用の {0} 件を除く</value>
+  </data>
+  <data name="Removed the field {0}." xml:space="preserve">
+    <value>項目 {0} を除きました。</value>
+  </data>
+  <data name="Removed the tag “{0}”." xml:space="preserve">
+    <value>タグ “{0}” を除きました。</value>
+  </data>
+  <data name="Removed “{0}” from the diagram and from the card that used it." xml:space="preserve">
+    <value>“{0}” を図と、使っていたカードから除きました。</value>
+  </data>
+  <data name="Removed “{0}” from the diagram and from {1} cards." xml:space="preserve">
+    <value>“{0}” を図と {1} 枚のカードから除きました。</value>
+  </data>
+  <data name="Removed “{0}” from the diagram." xml:space="preserve">
+    <value>“{0}” を図から除きました。</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="Rename bond" xml:space="preserve">
+    <value>ボンド名を変更</value>
+  </data>
+  <data name="Renamed “{0}” to “{1}”." xml:space="preserve">
+    <value>“{0}” を “{1}” に改名しました。</value>
+  </data>
+  <data name="Renumber {0}" xml:space="preserve">
+    <value>{0} を再割り当て</value>
+  </data>
+  <data name="Renumber {0} (1 address)" xml:space="preserve">
+    <value>{0} を再割り当て(1 アドレス)</value>
+  </data>
+  <data name="Renumber {0} ({1} addresses)" xml:space="preserve">
+    <value>{0} を再割り当て({1} アドレス)</value>
+  </data>
+  <data name="Renumbering sets the network's subnet and moves every address in it. One undo reverts it all." xml:space="preserve">
+    <value>再割り当てはネットワークのサブネットを設定し、中の全アドレスを移します。1 回の取り消しで全部戻ります。</value>
+  </data>
+  <data name="Reorder" xml:space="preserve">
+    <value>並べ替え</value>
+  </data>
+  <data name="Replacement domain" xml:space="preserve">
+    <value>置き換えるドメイン</value>
+  </data>
+  <data name="Replaces your domain and public IP addresses and leaves out notes, links and fields, as set in the Project tab. Keep this on for anything you share." xml:space="preserve">
+    <value>「プロジェクト」タブの設定どおり、ドメインとグローバル IP を置き換え、メモ・リンク・項目を省きます。人に渡すものでは入れたままにしてください。</value>
+  </data>
+  <data name="Replaces your domain, SSID names and public IP addresses and leaves out the fields shown on cards, as set in the Project tab. Keep this on for public posts." xml:space="preserve">
+    <value>「プロジェクト」タブの設定どおり、ドメイン・SSID 名・グローバル IP を置き換え、カードに表示する項目を省きます。公開投稿では入れたままにしてください。</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>リセット</value>
+  </data>
+  <data name="Reset all colours" xml:space="preserve">
+    <value>すべての色をリセット</value>
+  </data>
+  <data name="Reset all link routes" xml:space="preserve">
+    <value>すべてのリンクの経路をリセット</value>
+  </data>
+  <data name="Reset colours" xml:space="preserve">
+    <value>色をリセット</value>
+  </data>
+  <data name="Reset label position" xml:space="preserve">
+    <value>ラベルの位置をリセット</value>
+  </data>
+  <data name="Reset route" xml:space="preserve">
+    <value>経路をリセット</value>
+  </data>
+  <data name="Reset {0} to the theme colour" xml:space="preserve">
+    <value>{0} をテーマの色に戻す</value>
+  </data>
+  <data name="Resize" xml:space="preserve">
+    <value>大きさを変える</value>
+  </data>
+  <data name="Resize the properties panel" xml:space="preserve">
+    <value>プロパティパネルの幅を変える</value>
+  </data>
+  <data name="Resize the sidebar" xml:space="preserve">
+    <value>サイドバーの幅を変える</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>解像度</value>
+  </data>
+  <data name="Restoring your last diagram…" xml:space="preserve">
+    <value>前回の図を復元中…</value>
+  </data>
+  <data name="Reverse direction" xml:space="preserve">
+    <value>向きを反転</value>
+  </data>
+  <data name="Reverse link" xml:space="preserve">
+    <value>リンクを反転</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>役割</value>
+  </data>
+  <data name="Room" xml:space="preserve">
+    <value>部屋</value>
+  </data>
+  <data name="Room, rack, site…" xml:space="preserve">
+    <value>部屋、ラック、拠点…</value>
+  </data>
+  <data name="Route link" xml:space="preserve">
+    <value>リンクの経路を引く</value>
+  </data>
+  <data name="Router / firewall with WAN and LAN ports" xml:space="preserve">
+    <value>WAN と LAN ポートのあるルーター / ファイアウォール</value>
+  </data>
+  <data name="Rows" xml:space="preserve">
+    <value>行</value>
+  </data>
+  <data name="Rows come from the Networks tab." xml:space="preserve">
+    <value>行は「ネットワーク」タブから来ます。</value>
+  </data>
+  <data name="Rows find their card by name, then IP, then MAC. Nothing changes until you import; one undo takes it all back." xml:space="preserve">
+    <value>行は名前、次に IP、次に MAC でカードを探します。取り込むまで何も変わらず、1 回の取り消しで全部戻ります。</value>
+  </data>
+  <data name="Rows the collector marks as lost candidates (not seen for a while) are listed apart and unticked: tick the ones to import anyway." xml:space="preserve">
+    <value>収集ツールが消失候補(しばらく見えていない)と印を付けた行は別に並べ、チェックを外してあります。取り込みたいものにチェックを入れてください。</value>
+  </data>
+  <data name="Runs Docker" xml:space="preserve">
+    <value>Docker を実行</value>
+  </data>
+  <data name="Runs here" xml:space="preserve">
+    <value>ここで動く</value>
+  </data>
+  <data name="Runs on" xml:space="preserve">
+    <value>動作場所</value>
+  </data>
+  <data name="SERVICES" xml:space="preserve">
+    <value>サービス</value>
+  </data>
+  <data name="SSIDs" xml:space="preserve">
+    <value>SSID</value>
+  </data>
+  <data name="Save changes first?" xml:space="preserve">
+    <value>先に変更を保存しますか?</value>
+  </data>
+  <data name="Save file" xml:space="preserve">
+    <value>ファイルを保存</value>
+  </data>
+  <data name="Save project" xml:space="preserve">
+    <value>プロジェクトを保存</value>
+  </data>
+  <data name="Save the list as CSV or Markdown (Ctrl+E)" xml:space="preserve">
+    <value>一覧を CSV か Markdown で保存(Ctrl+E)</value>
+  </data>
+  <data name="Save the project file" xml:space="preserve">
+    <value>プロジェクトファイルを保存</value>
+  </data>
+  <data name="Save the project file (Ctrl+S)" xml:space="preserve">
+    <value>プロジェクトファイルを保存(Ctrl+S)</value>
+  </data>
+  <data name="Save {0}" xml:space="preserve">
+    <value>{0} を保存</value>
+  </data>
+  <data name="Saved {0} ({1} px)." xml:space="preserve">
+    <value>{0} を保存しました({1} px)。</value>
+  </data>
+  <data name="Saved {0}." xml:space="preserve">
+    <value>{0} を保存しました。</value>
+  </data>
+  <data name="Search icons" xml:space="preserve">
+    <value>アイコンを検索</value>
+  </data>
+  <data name="Search looks at names, IP addresses and types." xml:space="preserve">
+    <value>検索は名前・IP アドレス・種類を見ます。</value>
+  </data>
+  <data name="Search looks at names, IP addresses, hostnames, types, tags, field values and app names." xml:space="preserve">
+    <value>検索は名前・IP アドレス・ホスト名・種類・タグ・項目の値・アプリ名を見ます。</value>
+  </data>
+  <data name="Search looks at names, IP addresses, types and the device a zone or group is in." xml:space="preserve">
+    <value>検索は名前・IP アドレス・種類と、ゾーンやグループの入っている機器を見ます。</value>
+  </data>
+  <data name="Search looks at the names and descriptions of the types." xml:space="preserve">
+    <value>検索は種類の名前と説明を見ます。</value>
+  </data>
+  <data name="Search the outline" xml:space="preserve">
+    <value>アウトラインを検索</value>
+  </data>
+  <data name="Secondary text" xml:space="preserve">
+    <value>補助の文字</value>
+  </data>
+  <data name="Select a device first, or drag the zone onto one." xml:space="preserve">
+    <value>先に機器を選ぶか、ゾーンを機器の上にドラッグしてください。</value>
+  </data>
+  <data name="Select a device, zone or group first, or drag it onto one." xml:space="preserve">
+    <value>先に機器・ゾーン・グループを選ぶか、その上にドラッグしてください。</value>
+  </data>
+  <data name="Select a port / add another port of the card" xml:space="preserve">
+    <value>ポートを選ぶ / カードの別のポートを追加</value>
+  </data>
+  <data name="Select a zone first, or drag the group onto one." xml:space="preserve">
+    <value>先にゾーンを選ぶか、グループをゾーンの上にドラッグしてください。</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="Select all shown rows" xml:space="preserve">
+    <value>表示中の行をすべて選択</value>
+  </data>
+  <data name="Select all shown rows (Ctrl+A)" xml:space="preserve">
+    <value>表示中の行をすべて選択(Ctrl+A)</value>
+  </data>
+  <data name="Select the first match and show it" xml:space="preserve">
+    <value>最初の一致を選んで表示</value>
+  </data>
+  <data name="Select with a box" xml:space="preserve">
+    <value>範囲で選択</value>
+  </data>
+  <data name="Select {0}" xml:space="preserve">
+    <value>{0} を選択</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Send to back" xml:space="preserve">
+    <value>最背面へ</value>
+  </data>
+  <data name="Serial" xml:space="preserve">
+    <value>シリアル</value>
+  </data>
+  <data name="Server" xml:space="preserve">
+    <value>サーバー</value>
+  </data>
+  <data name="Server / hypervisor" xml:space="preserve">
+    <value>サーバー / ハイパーバイザー</value>
+  </data>
+  <data name="Server stopped" xml:space="preserve">
+    <value>サーバーが停止しました</value>
+  </data>
+  <data name="Servers and storage" xml:space="preserve">
+    <value>サーバーとストレージ</value>
+  </data>
+  <data name="Service icons come from the dashboard-icons collection. Your own images work too (SVG, PNG, JPG, WebP, ICO). A chosen icon is saved in the project file." xml:space="preserve">
+    <value>サービスのアイコンは dashboard-icons のコレクションから取ります。自分の画像(SVG、PNG、JPG、WebP、ICO)も使えます。選んだアイコンはプロジェクトファイルに保存されます。</value>
+  </data>
+  <data name="Services" xml:space="preserve">
+    <value>サービス</value>
+  </data>
+  <data name="Set Reachable from to {0}." xml:space="preserve">
+    <value>「到達元」を {0} にしました。</value>
+  </data>
+  <data name="Set a field" xml:space="preserve">
+    <value>項目を設定</value>
+  </data>
+  <data name="Set bond speed" xml:space="preserve">
+    <value>ボンドの速度を設定</value>
+  </data>
+  <data name="Set network…" xml:space="preserve">
+    <value>ネットワークを設定…</value>
+  </data>
+  <data name="Set on all {0}" xml:space="preserve">
+    <value>{0} の全部に設定</value>
+  </data>
+  <data name="Set {0} of {1} to {2}." xml:space="preserve">
+    <value>{1} の {0} を {2} にしました。</value>
+  </data>
+  <data name="Set {0} to {1}." xml:space="preserve">
+    <value>{0} を {1} にしました。</value>
+  </data>
+  <data name="Sets it for the {0} devices, items, zones and areas among them." xml:space="preserve">
+    <value>そのうちの機器・アイテム・ゾーン・エリア {0} 件に設定します。</value>
+  </data>
+  <data name="Sets it for the {0} items among them." xml:space="preserve">
+    <value>そのうちのアイテム {0} 件に設定します。</value>
+  </data>
+  <data name="Sets the text in the tab, the port row, the icon (an icon you picked yourself stays) and the options the panel shows. Name, addresses, ports, cables and everything inside stay." xml:space="preserve">
+    <value>タブの文字、ポート列、アイコン(自分で選んだアイコンは残る)、パネルに出る項目を変えます。名前・アドレス・ポート・ケーブル・中身はそのまま残ります。</value>
+  </data>
+  <data name="Sets the type and the icon (an icon you picked yourself stays). Name, addresses, rows and notes stay." xml:space="preserve">
+    <value>種類とアイコン(自分で選んだアイコンは残る)を変えます。名前・アドレス・行・メモはそのまま残ります。</value>
+  </data>
+  <data name="Sets what the place is called and its border (solid for a rack). Name, size and what is inside stay." xml:space="preserve">
+    <value>場所の呼び方と枠線(ラックは実線)を変えます。名前・大きさ・中身はそのまま残ります。</value>
+  </data>
+  <data name="Several apps in one container or VM (e.g. Docker) get one row each." xml:space="preserve">
+    <value>1 つのコンテナや VM(Docker など)の複数のアプリは、1 行ずつになります。</value>
+  </data>
+  <data name="Several at once with commas." xml:space="preserve">
+    <value>コンマで区切って複数指定できます。</value>
+  </data>
+  <data name="Several changes" xml:space="preserve">
+    <value>複数の変更</value>
+  </data>
+  <data name="Share" xml:space="preserve">
+    <value>共有</value>
+  </data>
+  <data name="Show a card behind the text" xml:space="preserve">
+    <value>文字の後ろにカードを表示</value>
+  </data>
+  <data name="Show all options" xml:space="preserve">
+    <value>すべての項目を表示</value>
+  </data>
+  <data name="Show columns" xml:space="preserve">
+    <value>列を表示</value>
+  </data>
+  <data name="Show fewer options" xml:space="preserve">
+    <value>項目を減らす</value>
+  </data>
+  <data name="Show in diagram" xml:space="preserve">
+    <value>図で表示</value>
+  </data>
+  <data name="Show on the diagram" xml:space="preserve">
+    <value>図に表示</value>
+  </data>
+  <data name="Show or hide kinds of links: cables, power, Wi-Fi, tunnels, flows" xml:space="preserve">
+    <value>リンクの種類ごとに表示 / 非表示: ケーブル、電源、Wi-Fi、トンネル、フロー</value>
+  </data>
+  <data name="Show or hide layers" xml:space="preserve">
+    <value>レイヤーの表示 / 非表示</value>
+  </data>
+  <data name="Show ports as a row" xml:space="preserve">
+    <value>ポートを列として表示</value>
+  </data>
+  <data name="Show status" xml:space="preserve">
+    <value>状態を表示</value>
+  </data>
+  <data name="Show the diagram" xml:space="preserve">
+    <value>図を表示</value>
+  </data>
+  <data name="Show the field on the card" xml:space="preserve">
+    <value>項目をカードに表示</value>
+  </data>
+  <data name="Show the properties panel" xml:space="preserve">
+    <value>プロパティパネルを表示</value>
+  </data>
+  <data name="Show the row's details" xml:space="preserve">
+    <value>行の詳細を表示</value>
+  </data>
+  <data name="Show {0} in the diagram" xml:space="preserve">
+    <value>{0} を図で表示</value>
+  </data>
+  <data name="Show {0} on the card" xml:space="preserve">
+    <value>{0} をカードに表示</value>
+  </data>
+  <data name="Shown after the name. Empty: the disks counted by kind." xml:space="preserve">
+    <value>名前の後に表示。空なら種類別のディスク数。</value>
+  </data>
+  <data name="Shown as host.your-domain" xml:space="preserve">
+    <value>host.your-domain の形で表示</value>
+  </data>
+  <data name="Shown as host.your-domain in blue" xml:space="preserve">
+    <value>host.your-domain の形で青く表示</value>
+  </data>
+  <data name="Shown as name.internal" xml:space="preserve">
+    <value>name.internal の形で表示</value>
+  </data>
+  <data name="Shown as name.internal when there is no public host" xml:space="preserve">
+    <value>公開ホストが無いとき name.internal の形で表示</value>
+  </data>
+  <data name="Shown before the ID, e.g. CT 149. A type from the list also brings its icon, unless you picked one." xml:space="preserve">
+    <value>ID の前に表示。例: CT 149。一覧から選んだ種類は、自分で選んでいなければアイコンも付きます。</value>
+  </data>
+  <data name="Shown in redacted exports instead of the real name" xml:space="preserve">
+    <value>伏せ字の書き出しで本当の名前の代わりに表示</value>
+  </data>
+  <data name="Shown in the tab, e.g. Proxmox cluster, k3s" xml:space="preserve">
+    <value>タブに表示。例: Proxmox cluster、k3s</value>
+  </data>
+  <data name="Shown in the tab, e.g. switch, server" xml:space="preserve">
+    <value>タブに表示。例: switch、server</value>
+  </data>
+  <data name="Shown when there is no public host" xml:space="preserve">
+    <value>公開ホストが無いとき表示</value>
+  </data>
+  <data name="Shown with the count, e.g. 7× Seagate Exos 16 TB" xml:space="preserve">
+    <value>個数と一緒に表示。例: 7× Seagate Exos 16 TB</value>
+  </data>
+  <data name="Shown with the number of cables and their speed: {0}" xml:space="preserve">
+    <value>ケーブルの本数と速度と一緒に表示: {0}</value>
+  </data>
+  <data name="Shows a row for every line style, speed and label the diagram uses" xml:space="preserve">
+    <value>図で使っている線の種類・速度・ラベルごとに 1 行表示</value>
+  </data>
+  <data name="Single-board PC" xml:space="preserve">
+    <value>シングルボード PC</value>
+  </data>
+  <data name="Site" xml:space="preserve">
+    <value>拠点</value>
+  </data>
+  <data name="Skipped" xml:space="preserve">
+    <value>スキップ</value>
+  </data>
+  <data name="Skipped &quot;{0}&quot;: groups of items, but no server to put them in." xml:space="preserve">
+    <value>“{0}” をスキップしました。アイテムのグループですが、入れるサーバーがありません。</value>
+  </data>
+  <data name="Skipped the unknown section &quot;{0}&quot;." xml:space="preserve">
+    <value>不明な節 “{0}” をスキップしました。</value>
+  </data>
+  <data name="Skipped {0} entries in &quot;{1}&quot; that are not devices (a device needs a name and an IP, model, OS or type)." xml:space="preserve">
+    <value>“{1}” の機器でない項目 {0} 件をスキップしました(機器には名前と、IP・機種・OS・種類のどれかが要ります)。</value>
+  </data>
+  <data name="Skipped {0} entries under &quot;devices&quot; that are not devices (a device needs at least a name)." xml:space="preserve">
+    <value>“devices” の下の機器でない項目 {0} 件をスキップしました(機器には少なくとも名前が要ります)。</value>
+  </data>
+  <data name="Skipped {0} networks without a key, id or name." xml:space="preserve">
+    <value>key・id・name の無いネットワーク {0} 件をスキップしました。</value>
+  </data>
+  <data name="Sort by {0}" xml:space="preserve">
+    <value>{0} で並べ替え</value>
+  </data>
+  <data name="Sort by {0}, descending" xml:space="preserve">
+    <value>{0} で降順に並べ替え</value>
+  </data>
+  <data name="Split bond" xml:space="preserve">
+    <value>ボンドを分割</value>
+  </data>
+  <data name="Split into {0} cables." xml:space="preserve">
+    <value>ケーブル {0} 本に分割しました。</value>
+  </data>
+  <data name="Start a new, empty diagram" xml:space="preserve">
+    <value>新しい空の図を始める</value>
+  </data>
+  <data name="Start the link with http:// or https://" xml:space="preserve">
+    <value>リンクは http:// か https:// で始めてください</value>
+  </data>
+  <data name="Start with a list of your devices" xml:space="preserve">
+    <value>機器の一覧から始める</value>
+  </data>
+  <data name="Start your homelab diagram" xml:space="preserve">
+    <value>ホームラボの図を始める</value>
+  </data>
+  <data name="Starting a new diagram" xml:space="preserve">
+    <value>新しい図を始めています</value>
+  </data>
+  <data name="Status (monitoring)" xml:space="preserve">
+    <value>状態(監視)</value>
+  </data>
+  <data name="Stop editing (Esc)" xml:space="preserve">
+    <value>編集を終える(Esc)</value>
+  </data>
+  <data name="Storage box; holds pools, shares and containers" xml:space="preserve">
+    <value>ストレージ機器。プール・共有・コンテナを持つ</value>
+  </data>
+  <data name="Storage pool" xml:space="preserve">
+    <value>ストレージプール</value>
+  </data>
+  <data name="Storage pools" xml:space="preserve">
+    <value>ストレージプール</value>
+  </data>
+  <data name="Subnet" xml:space="preserve">
+    <value>サブネット</value>
+  </data>
+  <data name="Summary" xml:space="preserve">
+    <value>概要</value>
+  </data>
+  <data name="Switch" xml:space="preserve">
+    <value>スイッチ</value>
+  </data>
+  <data name="Switch card" xml:space="preserve">
+    <value>スイッチのカード</value>
+  </data>
+  <data name="Switch to the diagram with it selected and in view" xml:space="preserve">
+    <value>それを選んで表示した状態で図に切り替える</value>
+  </data>
+  <data name="Tab text" xml:space="preserve">
+    <value>タブの文字</value>
+  </data>
+  <data name="Tag" xml:space="preserve">
+    <value>タグ</value>
+  </data>
+  <data name="Tagged VLANs" xml:space="preserve">
+    <value>タグ付き VLAN</value>
+  </data>
+  <data name="Tagged VLANs (trunk)" xml:space="preserve">
+    <value>タグ付き VLAN(トランク)</value>
+  </data>
+  <data name="Tagged VLANs: {0}" xml:space="preserve">
+    <value>タグ付き VLAN: {0}</value>
+  </data>
+  <data name="Tagged {0} rows “{1}”." xml:space="preserve">
+    <value>{0} 行に “{1}” のタグを付けました。</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>タグ</value>
+  </data>
+  <data name="Tags on the selected" xml:space="preserve">
+    <value>選択中のタグ</value>
+  </data>
+  <data name="Take them out of {0}" xml:space="preserve">
+    <value>{0} から出す</value>
+  </data>
+  <data name="Template “{0}” can't be read: {1}" xml:space="preserve">
+    <value>テンプレート “{0}” を読めません: {1}</value>
+  </data>
+  <data name="Template “{0}” has contents (children), which need a newer version of the editor." xml:space="preserve">
+    <value>テンプレート “{0}” に中身(children)があり、新しい版のエディターが要ります。</value>
+  </data>
+  <data name="Template “{0}” has no name." xml:space="preserve">
+    <value>テンプレート “{0}” に名前がありません。</value>
+  </data>
+  <data name="Template “{0}” has no node (the card it makes)." xml:space="preserve">
+    <value>テンプレート “{0}” にノード(作るカード)がありません。</value>
+  </data>
+  <data name="Template “{0}” has the id “{1}” of a template before it; kept the first." xml:space="preserve">
+    <value>テンプレート “{0}” の id “{1}” は前のテンプレートと重複しています。最初のものを残しました。</value>
+  </data>
+  <data name="Template “{0}” is not valid: {1}" xml:space="preserve">
+    <value>テンプレート “{0}” が正しくありません: {1}</value>
+  </data>
+  <data name="Template “{0}” makes a “{1}”; a template makes a device, an item or an area." xml:space="preserve">
+    <value>テンプレート “{0}” は “{1}” を作りますが、テンプレートが作れるのは機器・アイテム・エリアです。</value>
+  </data>
+  <data name="Template “{0}” needs an id of letters, digits, - _ and . (at most 64)." xml:space="preserve">
+    <value>テンプレート “{0}” の id は英数字と - _ .(64 文字まで)にしてください。</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>文字</value>
+  </data>
+  <data name="Text size" xml:space="preserve">
+    <value>文字の大きさ</value>
+  </data>
+  <data name="Text under the jack" xml:space="preserve">
+    <value>差し込み口の下の文字</value>
+  </data>
+  <data name="That file is larger than 5 MB. Use a smaller image." xml:space="preserve">
+    <value>そのファイルは 5 MB を超えています。小さい画像を使ってください。</value>
+  </data>
+  <data name="That file is not an image the editor can read. Use an SVG, PNG, JPG, WebP or ICO file." xml:space="preserve">
+    <value>そのファイルはエディターが読める画像ではありません。SVG、PNG、JPG、WebP、ICO を使ってください。</value>
+  </data>
+  <data name="The DMZ groups were spread over {0} columns; drag them where you had them." xml:space="preserve">
+    <value>DMZ のグループは {0} 列に分かれて置かれました。元の位置へドラッグしてください。</value>
+  </data>
+  <data name="The SSID {1} on {0} uses the network “{2}”, which doesn't exist" xml:space="preserve">
+    <value>{0} の SSID {1} が、存在しないネットワーク “{2}” を使っています</value>
+  </data>
+  <data name="The Wi-Fi names (SSIDs) this device broadcasts, each with its network. Shown on the card; redacted exports hide the names." xml:space="preserve">
+    <value>この機器が出している Wi-Fi 名(SSID)とそのネットワーク。カードに表示され、伏せ字の書き出しでは名前を隠します。</value>
+  </data>
+  <data name="The bar turns orange from 85 %" xml:space="preserve">
+    <value>バーは 85 % からオレンジになります</value>
+  </data>
+  <data name="The bond has one route: drag a stretch or corner of any of its cables to move them all, or right-click it to add a bend. Drag the ring or its label to move them along the bundle. Where a card shows its port row, drag a cable's end to another port (onto another card it leaves the bond); elsewhere the bond meets the card at one point, which you drag along the card." xml:space="preserve">
+    <value>ボンドの経路は 1 本です。どのケーブルの区間や角をドラッグしても全部が動き、右クリックで曲がり角を追加できます。輪やラベルをドラッグすると束に沿って動きます。ポート列のあるカードではケーブルの端を別のポートへドラッグできます(別のカードに挿すとボンドから外れます)。それ以外ではボンドはカードの 1 点に届き、その点をカードに沿ってドラッグします。</value>
+  </data>
+  <data name="The browser blocked the clipboard." xml:space="preserve">
+    <value>ブラウザがクリップボードを使わせませんでした。</value>
+  </data>
+  <data name="The cable between {0} and {1} is in the bond “{2}”, but no other cable between them is" xml:space="preserve">
+    <value>{0} と {1} の間のケーブルはボンド “{2}” に入っていますが、同じ 2 台の間の他のケーブルは入っていません</value>
+  </data>
+  <data name="The cable from {0} has no port on {1}" xml:space="preserve">
+    <value>{0} からのケーブルに {1} 側のポートがありません</value>
+  </data>
+  <data name="The clipboard does not hold a project: {0}" xml:space="preserve">
+    <value>クリップボードにプロジェクトがありません: {0}</value>
+  </data>
+  <data name="The clipboard is empty, or the browser blocked it." xml:space="preserve">
+    <value>クリップボードが空か、ブラウザが使わせませんでした。</value>
+  </data>
+  <data name="The cloud your ISP connects you to" xml:space="preserve">
+    <value>ISP がつないでくれる雲</value>
+  </data>
+  <data name="The diagram" xml:space="preserve">
+    <value>図</value>
+  </data>
+  <data name="The editor reloads; your diagram is kept. Texts you typed are not translated." xml:space="preserve">
+    <value>エディターを読み直します。図は保たれます。自分で入力した文字は翻訳されません。</value>
+  </data>
+  <data name="The file has no access point, so its SSIDs are on {0}: move them if another device sends them." xml:space="preserve">
+    <value>ファイルにアクセスポイントが無いため、SSID は {0} に載せました。別の機器が出しているなら移してください。</value>
+  </data>
+  <data name="The file has no network called DMZ, so the DMZ zone has none: pick its network in the editor." xml:space="preserve">
+    <value>ファイルに DMZ というネットワークが無いため、DMZ ゾーンにネットワークがありません。エディターで選んでください。</value>
+  </data>
+  <data name="The file is from a newer version of the editor (template format {0}; this version reads format {1}). Update the editor to use it." xml:space="preserve">
+    <value>ファイルは新しい版のエディターのものです(テンプレート形式 {0}。この版は形式 {1} を読みます)。使うにはエディターを更新してください。</value>
+  </data>
+  <data name="The file is in ~/Library/Application Support/Claude on macOS, %APPDATA%\Claude on Windows and ~/.config/Claude on Linux; Claude Desktop opens it under Settings → Developer → Edit Config. Keep the servers listed there already, then quit Claude Desktop completely and start it again." xml:space="preserve">
+    <value>ファイルは macOS では ~/Library/Application Support/Claude、Windows では %APPDATA%\Claude、Linux では ~/.config/Claude にあります。Claude Desktop では Settings → Developer → Edit Config で開けます。既に書かれているサーバーは残し、Claude Desktop を完全に終了してから起動し直してください。</value>
+  </data>
+  <data name="The file is not valid JSON (line {0})." xml:space="preserve">
+    <value>ファイルが正しい JSON ではありません({0} 行目)。</value>
+  </data>
+  <data name="The file is too big for a template file (more than {0} MB)." xml:space="preserve">
+    <value>テンプレートファイルとしては大きすぎます({0} MB 超)。</value>
+  </data>
+  <data name="The filter looks at names, IP addresses, hostnames, networks, types, exposure (public, LAN, VPN), tags, field values and app names." xml:space="preserve">
+    <value>絞り込みは名前・IP アドレス・ホスト名・ネットワーク・種類・公開範囲(公開、LAN、VPN)・タグ・項目の値・アプリ名を見ます。</value>
+  </data>
+  <data name="The first time the assistant uses the diagram, this tab asks you to allow it. What it reads is sent to that assistant's provider." xml:space="preserve">
+    <value>アシスタントが初めて図を使うとき、このタブが許可を求めます。読んだ内容はそのアシスタントの提供元に送られます。</value>
+  </data>
+  <data name="The health colours and marks a monitoring tool set (netmap): on the diagram and in exports" xml:space="preserve">
+    <value>監視ツール(netmap)が付けた状態の色と印。図と書き出しの両方に</value>
+  </data>
+  <data name="The hostname comes from Public host and Local name: show those columns to change it." xml:space="preserve">
+    <value>ホスト名は「公開ホスト」と「ローカル名」から決まります。変えるにはその列を表示してください。</value>
+  </data>
+  <data name="The internet side (ISP box, WAN ports) is left out." xml:space="preserve">
+    <value>インターネット側(ISP の機器、WAN ポート)は省きます。</value>
+  </data>
+  <data name="The inventory, ready to add devices by name, type, IP and what each one is connected to" xml:space="preserve">
+    <value>一覧。名前・種類・IP・接続先で機器を追加できます</value>
+  </data>
+  <data name="The items inside it side by side. In a zone they are one below the other." xml:space="preserve">
+    <value>中のアイテムを横に並べます。ゾーンの中では縦に並びます。</value>
+  </data>
+  <data name="The link between {0} and {1} uses the network “{2}”, which doesn't exist" xml:space="preserve">
+    <value>{0} と {1} の間のリンクが、存在しないネットワーク “{2}” を使っています</value>
+  </data>
+  <data name="The link from {0} goes to port “{2}” on {1}, which doesn't exist" xml:space="preserve">
+    <value>{0} からのリンクが {1} の存在しないポート “{2}” に届いています</value>
+  </data>
+  <data name="The list is for reading: click Edit to delete rows." xml:space="preserve">
+    <value>一覧は読み取り用です。行を削除するには「編集」をクリックしてください。</value>
+  </data>
+  <data name="The local server stopped. The editor keeps working; saving and exporting still work." xml:space="preserve">
+    <value>ローカルのサーバーが止まりました。エディターは動き続け、保存と書き出しもできます。</value>
+  </data>
+  <data name="The location is the area the card is drawn in: drag the card into another area in the diagram." xml:space="preserve">
+    <value>場所はカードが描かれているエリアです。図でカードを別のエリアにドラッグしてください。</value>
+  </data>
+  <data name="The network devices on this port are in (untagged / access)." xml:space="preserve">
+    <value>このポートの機器が属するネットワーク(タグ無し / アクセス)。</value>
+  </data>
+  <data name="The old file was converted. Check these points, then save it as a project file:" xml:space="preserve">
+    <value>旧ファイルを変換しました。次の点を確かめてから、プロジェクトファイルとして保存してください:</value>
+  </data>
+  <data name="The same as Layers in the toolbar: a hidden kind is hidden on the canvas too." xml:space="preserve">
+    <value>ツールバーの「レイヤー」と同じです。隠した種類はキャンバスでも隠れます。</value>
+  </data>
+  <data name="The same name and value on every selected one; an empty value removes the field." xml:space="preserve">
+    <value>選択中の全部に同じ名前と値を設定します。値を空にすると項目を除きます。</value>
+  </data>
+  <data name="The server didn't accept the token. Enter the one set as HOMELAB_MCP_TOKEN on the server." xml:space="preserve">
+    <value>サーバーがトークンを受け付けませんでした。サーバーの HOMELAB_MCP_TOKEN に設定したものを入れてください。</value>
+  </data>
+  <data name="The storage pools of {0} are items in a Storage zone on {1}: move them if you like." xml:space="preserve">
+    <value>{0} のストレージプールは {1} の Storage ゾーンのアイテムにしました。必要なら移してください。</value>
+  </data>
+  <data name="The storage pools under &quot;{0}&quot; are items in a Storage zone on {1}: move them if they belong elsewhere." xml:space="preserve">
+    <value>“{0}” の下のストレージプールは {1} の Storage ゾーンのアイテムにしました。別の場所のものなら移してください。</value>
+  </data>
+  <data name="The token set as HOMELAB_MCP_TOKEN on the server. This browser keeps it, so you enter it once." xml:space="preserve">
+    <value>サーバーの HOMELAB_MCP_TOKEN に設定したトークン。このブラウザが覚えるので、入力は 1 回です。</value>
+  </data>
+  <data name="The {0} shown" xml:space="preserve">
+    <value>表示中の {0}</value>
+  </data>
+  <data name="Theme colours" xml:space="preserve">
+    <value>テーマの色</value>
+  </data>
+  <data name="There is nowhere else to put it yet" xml:space="preserve">
+    <value>まだ他に置ける場所がありません</value>
+  </data>
+  <data name="They all have that tag already." xml:space="preserve">
+    <value>全部にそのタグが既に付いています。</value>
+  </data>
+  <data name="They are all on that network already." xml:space="preserve">
+    <value>全部が既にそのネットワークにあります。</value>
+  </data>
+  <data name="This corner has to stay: the cable needs it to get from one port to the other." xml:space="preserve">
+    <value>この角は消せません。ケーブルがポート間を通るのに要ります。</value>
+  </data>
+  <data name="This diagram has changes that are not saved to a file. {0} replaces it. Your browser keeps only the latest diagram." xml:space="preserve">
+    <value>この図にはファイルに保存していない変更があります。{0} で置き換わります。ブラウザは最新の図だけを覚えます。</value>
+  </data>
+  <data name="This is not a template file: it needs a schemaVersion and a list of templates." xml:space="preserve">
+    <value>テンプレートファイルではありません。schemaVersion と templates の一覧が要ります。</value>
+  </data>
+  <data name="This item needs a container." xml:space="preserve">
+    <value>このアイテムには入れ物が要ります。</value>
+  </data>
+  <data name="This server needs its MCP token" xml:space="preserve">
+    <value>このサーバーには MCP トークンが要ります</value>
+  </data>
+  <data name="This tab is connected with the server's token." xml:space="preserve">
+    <value>このタブはサーバーのトークンで接続しています。</value>
+  </data>
+  <data name="This tab lets the assistant in until you click Disconnect in the status bar or close the tab." xml:space="preserve">
+    <value>このタブは、ステータスバーの「切断」を押すかタブを閉じるまでアシスタントを受け入れます。</value>
+  </data>
+  <data name="Tick a range of rows" xml:space="preserve">
+    <value>行を範囲でチェック</value>
+  </data>
+  <data name="Tick every shown row" xml:space="preserve">
+    <value>表示中の行を全部チェック</value>
+  </data>
+  <data name="Tick the hosts or VMs the cluster runs on: they show as its NODES line. Enter adds the first match." xml:space="preserve">
+    <value>クラスターが動くホストや VM にチェックを入れます。NODES の行に表示されます。Enter で最初の一致を追加。</value>
+  </data>
+  <data name="Tick the row" xml:space="preserve">
+    <value>行にチェック</value>
+  </data>
+  <data name="Tick the rows to delete, or click one, then press Delete." xml:space="preserve">
+    <value>削除する行にチェックを入れるか、1 行をクリックして Delete を押します。</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>題名</value>
+  </data>
+  <data name="Title, author and date are project settings. Edit them in the Project tab." xml:space="preserve">
+    <value>題名・作者・日付はプロジェクトの設定です。「プロジェクト」タブで編集してください。</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>へ</value>
+  </data>
+  <data name="To change the type, select only devices, only items or only places." xml:space="preserve">
+    <value>種類を変えるには、機器だけ・アイテムだけ・場所だけを選んでください。</value>
+  </data>
+  <data name="To device" xml:space="preserve">
+    <value>先の機器</value>
+  </data>
+  <data name="To port" xml:space="preserve">
+    <value>先のポート</value>
+  </data>
+  <data name="Took them off their network." xml:space="preserve">
+    <value>ネットワークから外しました。</value>
+  </data>
+  <data name="Took them out of {0}." xml:space="preserve">
+    <value>{0} から出しました。</value>
+  </data>
+  <data name="Took {0} rows off their network." xml:space="preserve">
+    <value>{0} 行をネットワークから外しました。</value>
+  </data>
+  <data name="Trunk cable" xml:space="preserve">
+    <value>トランクケーブル</value>
+  </data>
+  <data name="Trunk device border" xml:space="preserve">
+    <value>トランク機器の枠線</value>
+  </data>
+  <data name="Trunk port" xml:space="preserve">
+    <value>トランクポート</value>
+  </data>
+  <data name="Try the preview of the next version" xml:space="preserve">
+    <value>次の版のプレビューを試す</value>
+  </data>
+  <data name="Tunnel" xml:space="preserve">
+    <value>トンネル</value>
+  </data>
+  <data name="Tunnel / VPN" xml:space="preserve">
+    <value>トンネル / VPN</value>
+  </data>
+  <data name="Two cards share the key “{0}”" xml:space="preserve">
+    <value>2 枚のカードがキー “{0}” を共有しています</value>
+  </data>
+  <data name="Two or more cables between the same devices used as one link (LACP, a LAG): drawn side by side with a ring and one label." xml:space="preserve">
+    <value>同じ 2 台の間の複数のケーブルを 1 本のリンクとして使う(LACP、LAG)。横に並べて輪と 1 つのラベルで描きます。</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="UPS" xml:space="preserve">
+    <value>UPS</value>
+  </data>
+  <data name="Undo" xml:space="preserve">
+    <value>取り消し</value>
+  </data>
+  <data name="Undo (Ctrl+Z)" xml:space="preserve">
+    <value>取り消し(Ctrl+Z)</value>
+  </data>
+  <data name="Undo {0} (Ctrl+Z)" xml:space="preserve">
+    <value>{0} を取り消し(Ctrl+Z)</value>
+  </data>
+  <data name="Undone: {0}" xml:space="preserve">
+    <value>取り消しました: {0}</value>
+  </data>
+  <data name="Unknown network" xml:space="preserve">
+    <value>不明なネットワーク</value>
+  </data>
+  <data name="Unlock" xml:space="preserve">
+    <value>ロック解除</value>
+  </data>
+  <data name="Unlock it, so it can be moved on the canvas again (Ctrl+Shift+L)" xml:space="preserve">
+    <value>ロックを解除して、キャンバスで再び動かせるようにする(Ctrl+Shift+L)</value>
+  </data>
+  <data name="Unlock them all" xml:space="preserve">
+    <value>全部のロックを解除</value>
+  </data>
+  <data name="Unlock {0}" xml:space="preserve">
+    <value>{0} のロックを解除</value>
+  </data>
+  <data name="Unlock {0} items" xml:space="preserve">
+    <value>{0} 件のロックを解除</value>
+  </data>
+  <data name="Unlock “{0}”" xml:space="preserve">
+    <value>“{0}” のロックを解除</value>
+  </data>
+  <data name="Unlocked {0} items." xml:space="preserve">
+    <value>{0} 件のロックを解除しました。</value>
+  </data>
+  <data name="Unlocked “{0}”." xml:space="preserve">
+    <value>“{0}” のロックを解除しました。</value>
+  </data>
+  <data name="Update and add devices from a CSV or JSON list (name, ip, mac, parent, medium, network, kind)" xml:space="preserve">
+    <value>CSV か JSON の一覧(name、ip、mac、parent、medium、network、kind)から機器を更新・追加</value>
+  </data>
+  <data name="Updated" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>アップロード</value>
+  </data>
+  <data name="Upload an image…" xml:space="preserve">
+    <value>画像をアップロード…</value>
+  </data>
+  <data name="Usable" xml:space="preserve">
+    <value>使用可能</value>
+  </data>
+  <data name="Usage" xml:space="preserve">
+    <value>使用量</value>
+  </data>
+  <data name="Usage bar, empty part" xml:space="preserve">
+    <value>使用量バー(空き部分)</value>
+  </data>
+  <data name="Usage bar, nearly full" xml:space="preserve">
+    <value>使用量バー(ほぼ満杯)</value>
+  </data>
+  <data name="Use CIDR notation, e.g. 192.168.1.0/24" xml:space="preserve">
+    <value>CIDR 表記で。例: 192.168.1.0/24</value>
+  </data>
+  <data name="Use network" xml:space="preserve">
+    <value>ネットワークを使う</value>
+  </data>
+  <data name="Use {0} for all of them" xml:space="preserve">
+    <value>全部に {0} を使う</value>
+  </data>
+  <data name="Used (%)" xml:space="preserve">
+    <value>使用率(%)</value>
+  </data>
+  <data name="Used by 1 port, card or link" xml:space="preserve">
+    <value>ポート・カード・リンク 1 件が使用</value>
+  </data>
+  <data name="Used by {0} ports, cards and links" xml:space="preserve">
+    <value>ポート・カード・リンク {0} 件が使用</value>
+  </data>
+  <data name="Uses each SSID's redacted name" xml:space="preserve">
+    <value>各 SSID の伏せ字の名前を使う</value>
+  </data>
+  <data name="VLAN ID" xml:space="preserve">
+    <value>VLAN ID</value>
+  </data>
+  <data name="VM" xml:space="preserve">
+    <value>VM</value>
+  </data>
+  <data name="VM, Docker, pool…" xml:space="preserve">
+    <value>VM、Docker、プール…</value>
+  </data>
+  <data name="VMs, containers, apps and storage pools that run on it. In a zone (e.g. Docker or Storage) they are compact chips side by side." xml:space="preserve">
+    <value>その上で動く VM・コンテナ・アプリ・ストレージプール。ゾーン(Docker や Storage など)の中では小さなチップとして横に並びます。</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="Value of {0}" xml:space="preserve">
+    <value>{0} の値</value>
+  </data>
+  <data name="Version {0}" xml:space="preserve">
+    <value>版 {0}</value>
+  </data>
+  <data name="Version {0} ({1})" xml:space="preserve">
+    <value>版 {0}({1})</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="Virtual machine (VM)" xml:space="preserve">
+    <value>仮想マシン(VM)</value>
+  </data>
+  <data name="Warranty until" xml:space="preserve">
+    <value>保証期限</value>
+  </data>
+  <data name="Web interface or documentation. Not drawn." xml:space="preserve">
+    <value>Web 画面や文書へのリンク。描かれません。</value>
+  </data>
+  <data name="Which row new files and Arrange put it in, and which links it suggests: power from a UPS, Wi-Fi from an access point. Type sets it; a text of your own is arranged as Other." xml:space="preserve">
+    <value>新しいファイルや「整列」でどの段に置かれ、どのリンクを提案するか(UPS からの電源、アクセスポイントからの Wi-Fi)。種類で決まり、独自の文字は「その他」として並べられます。</value>
+  </data>
+  <data name="Wi-Fi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Wi-Fi access point with SSIDs" xml:space="preserve">
+    <value>SSID 付きの Wi-Fi アクセスポイント</value>
+  </data>
+  <data name="Wi-Fi from {0}" xml:space="preserve">
+    <value>{0} からの Wi-Fi</value>
+  </data>
+  <data name="Wi-Fi from {0} ({1})" xml:space="preserve">
+    <value>{0} からの Wi-Fi({1})</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>幅</value>
+  </data>
+  <data name="WireGuard" xml:space="preserve">
+    <value>WireGuard</value>
+  </data>
+  <data name="With a parent: {0} linked from it (cable, Wi-Fi…) · {1} inside it (items)" xml:space="preserve">
+    <value>親あり: {0} 件が親からリンク(ケーブル、Wi-Fi…)· {1} 件が親の中(アイテム)</value>
+  </data>
+  <data name="Without a host" xml:space="preserve">
+    <value>ホストなし</value>
+  </data>
+  <data name="Words to find it by in the outline, e.g. backup, critical. Not drawn." xml:space="preserve">
+    <value>アウトラインで探すための語。例: backup、critical。描かれません。</value>
+  </data>
+  <data name="Workstation" xml:space="preserve">
+    <value>ワークステーション</value>
+  </data>
+  <data name="Write the network part like {0}" xml:space="preserve">
+    <value>ネットワーク部は {0} のように書く</value>
+  </data>
+  <data name="Your diagram “{0}” is in the release version. The preview keeps its diagrams separately, so the original stays as it is." xml:space="preserve">
+    <value>図 “{0}” は公開版にあります。プレビューは図を別に保つので、元はそのまま残ります。</value>
+  </data>
+  <data name="Your domain" xml:space="preserve">
+    <value>自分のドメイン</value>
+  </data>
+  <data name="Zigbee device" xml:space="preserve">
+    <value>Zigbee 機器</value>
+  </data>
+  <data name="Zigbee or Thread coordinator, hub or sensor with its own address" xml:space="preserve">
+    <value>自分のアドレスを持つ Zigbee / Thread のコーディネーター、ハブ、センサー</value>
+  </data>
+  <data name="Zone" xml:space="preserve">
+    <value>ゾーン</value>
+  </data>
+  <data name="Zoom" xml:space="preserve">
+    <value>ズーム</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>拡大</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="a cable needs a port at both ends, and {0} has none: draw the link in the diagram" xml:space="preserve">
+    <value>ケーブルは両端にポートが要りますが、{0} にはありません。図でリンクを引いてください</value>
+  </data>
+  <data name="a device keeps its place: the parent “{0}” is left out" xml:space="preserve">
+    <value>機器は自分の場所を保つので、親 “{0}” は無視します</value>
+  </data>
+  <data name="access link, coloured by network" xml:space="preserve">
+    <value>アクセスのリンク(ネットワークの色)</value>
+  </data>
+  <data name="all from the theme" xml:space="preserve">
+    <value>すべてテーマの色</value>
+  </data>
+  <data name="bridge mode" xml:space="preserve">
+    <value>ブリッジモード</value>
+  </data>
+  <data name="by IP {0}" xml:space="preserve">
+    <value>IP {0} で</value>
+  </data>
+  <data name="by MAC {0}" xml:space="preserve">
+    <value>MAC {0} で</value>
+  </data>
+  <data name="by name" xml:space="preserve">
+    <value>名前で</value>
+  </data>
+  <data name="cable from {0}, port {1}" xml:space="preserve">
+    <value>{0} のポート {1} からのケーブル</value>
+  </data>
+  <data name="configured as pure L2 switch" xml:space="preserve">
+    <value>L2 スイッチとして設定</value>
+  </data>
+  <data name="console (HDMI + USB)" xml:space="preserve">
+    <value>コンソール(HDMI + USB)</value>
+  </data>
+  <data name="data flow or dependency" xml:space="preserve">
+    <value>データの流れや依存</value>
+  </data>
+  <data name="default" xml:space="preserve">
+    <value>既定</value>
+  </data>
+  <data name="drop VMs, containers or apps here" xml:space="preserve">
+    <value>VM・コンテナ・アプリをここに置く</value>
+  </data>
+  <data name="drop VMs, containers, apps or groups here" xml:space="preserve">
+    <value>VM・コンテナ・アプリ・グループをここに置く</value>
+  </data>
+  <data name="drop workloads or zones here" xml:space="preserve">
+    <value>ワークロードやゾーンをここに置く</value>
+  </data>
+  <data name="e.g. 25G, 40G, 500M" xml:space="preserve">
+    <value>例: 25G、40G、500M</value>
+  </data>
+  <data name="e.g. LXC, Jail, VOLUME" xml:space="preserve">
+    <value>例: LXC、Jail、VOLUME</value>
+  </data>
+  <data name="e.g. PSU, UPS, TPU" xml:space="preserve">
+    <value>例: PSU、UPS、TPU</value>
+  </data>
+  <data name="e.g. SFP+ gives SFP+1, SFP+2…" xml:space="preserve">
+    <value>例: SFP+ なら SFP+1、SFP+2…</value>
+  </data>
+  <data name="e.g. printer, camera" xml:space="preserve">
+    <value>例: printer、camera</value>
+  </data>
+  <data name="e.g. {0}" xml:space="preserve">
+    <value>例: {0}</value>
+  </data>
+  <data name="free" xml:space="preserve">
+    <value>空き</value>
+  </data>
+  <data name="from the ID: {0}" xml:space="preserve">
+    <value>ID から: {0}</value>
+  </data>
+  <data name="here now" xml:space="preserve">
+    <value>ここに移動済み</value>
+  </data>
+  <data name="hourly snapshots" xml:space="preserve">
+    <value>毎時のスナップショット</value>
+  </data>
+  <data name="in {0}" xml:space="preserve">
+    <value>{0} の中</value>
+  </data>
+  <data name="its parent “{0}” is the row itself" xml:space="preserve">
+    <value>親 “{0}” がその行自身です</value>
+  </data>
+  <data name="jellyfin, proxmox, unifi…" xml:space="preserve">
+    <value>jellyfin、proxmox、unifi…</value>
+  </data>
+  <data name="line width = speed" xml:space="preserve">
+    <value>線の太さ = 速度</value>
+  </data>
+  <data name="link aggregation (LACP): cables bonded into one link" xml:space="preserve">
+    <value>リンクアグリゲーション(LACP): ケーブルを 1 本のリンクに束ねる</value>
+  </data>
+  <data name="link {0}" xml:space="preserve">
+    <value>リンク {0}</value>
+  </data>
+  <data name="local DNS only" xml:space="preserve">
+    <value>ローカル DNS のみ</value>
+  </data>
+  <data name="member of an overlay network (Tailscale…)" xml:space="preserve">
+    <value>オーバーレイネットワーク(Tailscale…)のメンバー</value>
+  </data>
+  <data name="member of {0}" xml:space="preserve">
+    <value>{0} のメンバー</value>
+  </data>
+  <data name="metadata · 22 / 118 GiB used" xml:space="preserve">
+    <value>metadata · 22 / 118 GiB 使用</value>
+  </data>
+  <data name="model {0}" xml:space="preserve">
+    <value>機種 {0}</value>
+  </data>
+  <data name="moves to {0}" xml:space="preserve">
+    <value>{0} へ移動</value>
+  </data>
+  <data name="network {0}" xml:space="preserve">
+    <value>ネットワーク {0}</value>
+  </data>
+  <data name="nightly backup" xml:space="preserve">
+    <value>夜間バックアップ</value>
+  </data>
+  <data name="no name, IP or MAC" xml:space="preserve">
+    <value>名前・IP・MAC が無い</value>
+  </data>
+  <data name="no nodes yet: pick them in the panel" xml:space="preserve">
+    <value>ノードがまだありません。パネルで選んでください</value>
+  </data>
+  <data name="no redundancy" xml:space="preserve">
+    <value>冗長性なし</value>
+  </data>
+  <data name="none (1, 2, 3…)" xml:space="preserve">
+    <value>なし(1、2、3…)</value>
+  </data>
+  <data name="none yet" xml:space="preserve">
+    <value>まだなし</value>
+  </data>
+  <data name="not used in this diagram" xml:space="preserve">
+    <value>この図では未使用</value>
+  </data>
+  <data name="notes" xml:space="preserve">
+    <value>メモ</value>
+  </data>
+  <data name="nothing new" xml:space="preserve">
+    <value>新しいものなし</value>
+  </data>
+  <data name="now" xml:space="preserve">
+    <value>今</value>
+  </data>
+  <data name="on Wi-Fi, but there is no single access point to link it to: draw the Wi-Fi link in the diagram" xml:space="preserve">
+    <value>Wi-Fi ですが、つなぐアクセスポイントが 1 つに決まりません。図で Wi-Fi のリンクを引いてください</value>
+  </data>
+  <data name="on {0}" xml:space="preserve">
+    <value>{0} 上</value>
+  </data>
+  <data name="only from LAN / VPN" xml:space="preserve">
+    <value>LAN / VPN からのみ</value>
+  </data>
+  <data name="optional" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="outlet 2" xml:space="preserve">
+    <value>コンセント 2</value>
+  </data>
+  <data name="over the internet (not a cable)" xml:space="preserve">
+    <value>インターネット越し(ケーブルではない)</value>
+  </data>
+  <data name="overlay · {0} member" xml:space="preserve">
+    <value>オーバーレイ · メンバー {0} 件</value>
+  </data>
+  <data name="overlay · {0} members" xml:space="preserve">
+    <value>オーバーレイ · メンバー {0} 件</value>
+  </data>
+  <data name="passthrough → TrueNAS" xml:space="preserve">
+    <value>パススルー → TrueNAS</value>
+  </data>
+  <data name="port networks (tall = untagged)" xml:space="preserve">
+    <value>ポートのネットワーク(高い印 = タグ無し)</value>
+  </data>
+  <data name="power (plug at the powered device)" xml:space="preserve">
+    <value>電源(プラグは給電先)</value>
+  </data>
+  <data name="powerline (network over the mains wiring)" xml:space="preserve">
+    <value>PLC(電源線を使うネットワーク)</value>
+  </data>
+  <data name="powerline from {0}" xml:space="preserve">
+    <value>{0} からの PLC</value>
+  </data>
+  <data name="powerline runs between devices, and {0} isn't one: draw the link in the diagram" xml:space="preserve">
+    <value>PLC は機器どうしをつなぎますが、{0} は機器ではありません。図でリンクを引いてください</value>
+  </data>
+  <data name="public via reverse proxy" xml:space="preserve">
+    <value>リバースプロキシ経由で公開</value>
+  </data>
+  <data name="refused: {0}" xml:space="preserve">
+    <value>拒否: {0}</value>
+  </data>
+  <data name="reverse proxy · SSO" xml:space="preserve">
+    <value>リバースプロキシ · SSO</value>
+  </data>
+  <data name="semi-static public IPv4" xml:space="preserve">
+    <value>準固定のグローバル IPv4</value>
+  </data>
+  <data name="tags {0}" xml:space="preserve">
+    <value>タグ {0}</value>
+  </data>
+  <data name="the internet" xml:space="preserve">
+    <value>インターネット</value>
+  </data>
+  <data name="the same card as row {0} ({1})" xml:space="preserve">
+    <value>行 {0}({1})と同じカード</value>
+  </data>
+  <data name="there is no device called “{0}” to link it to" xml:space="preserve">
+    <value>つなぐ先の機器 “{0}” がありません</value>
+  </data>
+  <data name="there is no device called “{0}”, so it is added as a device" xml:space="preserve">
+    <value>機器 “{0}” が無いので、機器として追加します</value>
+  </data>
+  <data name="there is no device called “{0}”, so it stays where it is" xml:space="preserve">
+    <value>機器 “{0}” が無いので、そのままの場所に残します</value>
+  </data>
+  <data name="trusted, full access" xml:space="preserve">
+    <value>信頼済み、全アクセス可</value>
+  </data>
+  <data name="tunnel from {0}" xml:space="preserve">
+    <value>{0} からのトンネル</value>
+  </data>
+  <data name="used in this diagram" xml:space="preserve">
+    <value>この図で使用中</value>
+  </data>
+  <data name="used: {0}" xml:space="preserve">
+    <value>使用: {0}</value>
+  </data>
+  <data name="{0} % used" xml:space="preserve">
+    <value>{0} % 使用</value>
+  </data>
+  <data name="{0} (from the name)" xml:space="preserve">
+    <value>{0}(名前から)</value>
+  </data>
+  <data name="{0} SSIDs" xml:space="preserve">
+    <value>SSID {0} 件</value>
+  </data>
+  <data name="{0} and {1} both use {2}" xml:space="preserve">
+    <value>{0} と {1} が共に {2} を使っています</value>
+  </data>
+  <data name="{0} and {1} more use {2}" xml:space="preserve">
+    <value>{0} ほか {1} 件が {2} を使っています</value>
+  </data>
+  <data name="{0} cables have no link speed because the old file gives none: set it on each cable in the editor." xml:space="preserve">
+    <value>旧ファイルに速度が無いため、ケーブル {0} 本にリンク速度がありません。エディターで各ケーブルに設定してください。</value>
+  </data>
+  <data name="{0} can't hold items, so it is added as a device" xml:space="preserve">
+    <value>{0} はアイテムを持てないので、機器として追加します</value>
+  </data>
+  <data name="{0} can't hold items, so it stays where it is" xml:space="preserve">
+    <value>{0} はアイテムを持てないので、そのままの場所に残します</value>
+  </data>
+  <data name="{0} cards" xml:space="preserve">
+    <value>カード {0} 枚</value>
+  </data>
+  <data name="{0} cards are called “{1}”: give the row a parent, an IP or a MAC that tells them apart" xml:space="preserve">
+    <value>“{1}” という名前のカードが {0} 枚あります。行に、区別できる親・IP・MAC を付けてください</value>
+  </data>
+  <data name="{0} cards have the IP {1}" xml:space="preserve">
+    <value>カード {0} 枚が IP {1} を持っています</value>
+  </data>
+  <data name="{0} cards have the MAC {1}" xml:space="preserve">
+    <value>カード {0} 枚が MAC {1} を持っています</value>
+  </data>
+  <data name="{0} changed" xml:space="preserve">
+    <value>{0} 件を変更</value>
+  </data>
+  <data name="{0} couldn't be added." xml:space="preserve">
+    <value>{0} を追加できませんでした。</value>
+  </data>
+  <data name="{0} devices" xml:space="preserve">
+    <value>機器 {0} 台</value>
+  </data>
+  <data name="{0} devices · {1} items · {2} links · {3} networks" xml:space="preserve">
+    <value>機器 {0} · アイテム {1} · リンク {2} · ネットワーク {3}</value>
+  </data>
+  <data name="{0} disks may fail" xml:space="preserve">
+    <value>{0} 台まで故障しても耐える</value>
+  </data>
+  <data name="{0} doesn't apply to {1}." xml:space="preserve">
+    <value>{0} は {1} には当てはまりません。</value>
+  </data>
+  <data name="{0} faults, {1} warnings" xml:space="preserve">
+    <value>障害 {0} 件、警告 {1} 件</value>
+  </data>
+  <data name="{0} fields" xml:space="preserve">
+    <value>項目 {0} 件</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>空き {0}</value>
+  </data>
+  <data name="{0} from {1}" xml:space="preserve">
+    <value>{1} からの {0}</value>
+  </data>
+  <data name="{0} groups" xml:space="preserve">
+    <value>グループ {0} 件</value>
+  </data>
+  <data name="{0} has {1}, outside {2} ({3})" xml:space="preserve">
+    <value>{0} は {1} で、{2}({3})の外にあります</value>
+  </data>
+  <data name="{0} is a member of the overlay network “{1}”, which doesn't exist" xml:space="preserve">
+    <value>{0} は、存在しないオーバーレイネットワーク “{1}” のメンバーになっています</value>
+  </data>
+  <data name="{0} is a member of {1}, which is not an overlay network" xml:space="preserve">
+    <value>{0} は {1} のメンバーですが、それはオーバーレイネットワークではありません</value>
+  </data>
+  <data name="{0} is a {1} now." xml:space="preserve">
+    <value>{0} は {1} になりました。</value>
+  </data>
+  <data name="{0} is inside {1}, which can't hold it, so it isn't drawn" xml:space="preserve">
+    <value>{0} は {1} の中にありますが、そこには入れられないので描かれません</value>
+  </data>
+  <data name="{0} is inside {1}, which is inside {2}: items hold items one level deep, so it isn't drawn" xml:space="preserve">
+    <value>{0} は {1} の中にあり、それは {2} の中にあります。アイテムの入れ子は 1 段までなので描かれません</value>
+  </data>
+  <data name="{0} is inside “{1}”, which isn't in the diagram" xml:space="preserve">
+    <value>{0} は図に無い “{1}” の中にあります</value>
+  </data>
+  <data name="{0} is linked to {1} already." xml:space="preserve">
+    <value>{0} は既に {1} につながっています。</value>
+  </data>
+  <data name="{0} is not a device list ({1}), so nothing was imported." xml:space="preserve">
+    <value>{0} は機器の一覧ではありません({1})。何も取り込みませんでした。</value>
+  </data>
+  <data name="{0} is not a homelab-diagram project file, so nothing was opened." xml:space="preserve">
+    <value>{0} は homelab-diagram のプロジェクトファイルではありません。何も開きませんでした。</value>
+  </data>
+  <data name="{0} is not an IP address" xml:space="preserve">
+    <value>{0} は IP アドレスではありません</value>
+  </data>
+  <data name="{0} is not an inventory.yaml of the old tool, so nothing was opened. Open a .homelab.json project or an old inventory.yaml." xml:space="preserve">
+    <value>{0} は旧ツールの inventory.yaml ではありません。何も開きませんでした。.homelab.json のプロジェクトか旧 inventory.yaml を開いてください。</value>
+  </data>
+  <data name="{0} is on the network “{1}”, which doesn't exist" xml:space="preserve">
+    <value>{0} は、存在しないネットワーク “{1}” にあります</value>
+  </data>
+  <data name="{0} items" xml:space="preserve">
+    <value>{0} 件</value>
+  </data>
+  <data name="{0} lists {1} as a node; a cluster's nodes are devices or items" xml:space="preserve">
+    <value>{0} は {1} をノードにしていますが、クラスターのノードは機器かアイテムです</value>
+  </data>
+  <data name="{0} lists “{1}” as a node, which isn't in the diagram" xml:space="preserve">
+    <value>{0} は図に無い “{1}” をノードにしています</value>
+  </data>
+  <data name="{0} matches" xml:space="preserve">
+    <value>{0} 件が一致</value>
+  </data>
+  <data name="{0} members" xml:space="preserve">
+    <value>メンバー {0} 件</value>
+  </data>
+  <data name="{0} of {1}" xml:space="preserve">
+    <value>{1} の {0}</value>
+  </data>
+  <data name="{0} of {1} rows" xml:space="preserve">
+    <value>{1} 行のうち {0} 行</value>
+  </data>
+  <data name="{0} of {1} rows · {2} kept while you edit" xml:space="preserve">
+    <value>{1} 行のうち {0} 行 · 編集中は {2} 行を保持</value>
+  </data>
+  <data name="{0} others" xml:space="preserve">
+    <value>その他 {0} 件</value>
+  </data>
+  <data name="{0} ports" xml:space="preserve">
+    <value>ポート {0} 個</value>
+  </data>
+  <data name="{0} ports of {1}" xml:space="preserve">
+    <value>{1} のポート {0} 個</value>
+  </data>
+  <data name="{0} problems" xml:space="preserve">
+    <value>問題 {0} 件</value>
+  </data>
+  <data name="{0} rows" xml:space="preserve">
+    <value>{0} 行</value>
+  </data>
+  <data name="{0} runs on {1} already." xml:space="preserve">
+    <value>{0} は既に {1} の上で動いています。</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} 件を選択中</value>
+  </data>
+  <data name="{0} tags" xml:space="preserve">
+    <value>タグ {0} 件</value>
+  </data>
+  <data name="{0} usable" xml:space="preserve">
+    <value>使用可能 {0}</value>
+  </data>
+  <data name="{0} warnings" xml:space="preserve">
+    <value>警告 {0} 件</value>
+  </data>
+  <data name="{0} zones" xml:space="preserve">
+    <value>ゾーン {0} 件</value>
+  </data>
+  <data name="{0} · not saved to a file yet" xml:space="preserve">
+    <value>{0} · まだファイルに保存していません</value>
+  </data>
+  <data name="{0} · port {1}" xml:space="preserve">
+    <value>{0} · ポート {1}</value>
+  </data>
+  <data name="{0} · ports {1}" xml:space="preserve">
+    <value>{0} · ポート {1}</value>
+  </data>
+  <data name="{0}: unknown exposure &quot;{1}&quot;, left out." xml:space="preserve">
+    <value>{0}: 公開範囲 “{1}” は不明なので省きました。</value>
+  </data>
+  <data name="{0}: {1}" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="“{0}” has changes that are not saved to a file. {1} replaces it. Your browser keeps only the latest diagram." xml:space="preserve">
+    <value>“{0}” にはファイルに保存していない変更があります。{1} で置き換わります。ブラウザは最新の図だけを覚えます。</value>
+  </data>
+  <data name="“{0}” is locked. Unlock it to move it (Ctrl+Shift+L)." xml:space="preserve">
+    <value>“{0}” はロック中です。動かすにはロックを解除してください(Ctrl+Shift+L)。</value>
+  </data>
+  <data name="“{0}” isn't an IP address." xml:space="preserve">
+    <value>“{0}” は IP アドレスではありません。</value>
+  </data>
+  <data name="…" xml:space="preserve">
+    <value>…</value>
+  </data>
+</root>

@@ -12,6 +12,7 @@ public static class Languages
     public static readonly IReadOnlyList<(string Code, string Name)> Available =
     [
         ("en", "English"),
+        ("ja", "日本語"),
         ("vi", "Tiếng Việt"),
     ];
 

@@ -79,4 +79,19 @@ public class StatusRenderTests
         Assert.Contains("lost-candidate", Svg(p));
         Assert.DoesNotContain("lost-candidate", Svg(TestData.Small()));
     }
+
+    /// <summary>The netmap sample as an SVG, for the record of what the status layer looks like (set HOMELAB_EXPORT_DIR).</summary>
+    [Fact]
+    public void Netmap_sample_exports_with_the_status_layer()
+    {
+        var p = ProjectJson.Deserialize(File.ReadAllText(Repo.Path_("tests", "HomelabDiagram.Core.Tests", "Data", "netmap-status.homelab.json")));
+        var svg = Svg(p);
+        Assert.Contains("status-critical", svg);
+        var dir = Environment.GetEnvironmentVariable("HOMELAB_EXPORT_DIR");
+        if (dir is not null)
+        {
+            File.WriteAllText(Path.Combine(dir, "netmap-status.svg"), svg);
+            File.WriteAllText(Path.Combine(dir, "netmap-status-hidden.svg"), Svg(p.Run(new SetStatusLayer { Hidden = true })));
+        }
+    }
 }
