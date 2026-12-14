@@ -1075,3 +1075,6 @@ button.inv-box:active { transform: scale(.94); }
     font-size: var(--fs-small); transition: border-color .12s, box-shadow .12s;
 }
 .command-row input { flex: 1; min-width: 0; }
+/* netmap: the import summary's tick boxes and lost candidates */
+.devlist-tick { display: inline-flex; gap: var(--s2); align-items: center; }
+.devlist-lost .subhead { color: #8d9aab; }

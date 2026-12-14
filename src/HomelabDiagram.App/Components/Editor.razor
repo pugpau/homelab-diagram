@@ -223,6 +223,7 @@
     private LeftSidebar? _sidebar;
     private bool _deviceList;
     private HomelabDiagram.Core.Import.DeviceListResult? _deviceListResult;
+    private IReadOnlyList<HomelabDiagram.Core.Import.DeviceListRow>? _deviceListRows;
     private string? _deviceListFile;
     /// <summary>Left sidebar tab: "add" (palette) or "outline".</summary>
     private string _leftTab = "add";
@@ -673,6 +674,7 @@
         try
         {
             var rows = HomelabDiagram.Core.Import.DeviceList.Parse(file.Text);
+            _deviceListRows = rows;
             _deviceListResult = HomelabDiagram.Core.Import.DeviceList.Plan(State.Project, rows);
             _deviceListFile = file.Name;
             _deviceList = true;
@@ -683,13 +685,20 @@
         }
     }
 
-    private async Task ApplyDeviceList()
+    private async Task ApplyDeviceList(IReadOnlySet<int> chosen)
     {
-        if (_deviceListResult?.Command is not { } cmd) return;
+        if (_deviceListResult is null || _deviceListRows is null) return;
+        // the rows the user left ticked (netmap FR-D24: lost candidates start unticked); planned again on the current project
+        var result = _deviceListResult;
+        var changing = result.Lines.Where(l => l.Outcome is HomelabDiagram.Core.Import.DeviceListOutcome.Updated or HomelabDiagram.Core.Import.DeviceListOutcome.Added).Select(l => l.Row).ToHashSet();
+        if (!chosen.SetEquals(changing))
+            result = HomelabDiagram.Core.Import.DeviceList.Plan(State.Project, _deviceListRows.Where(r => chosen.Contains(r.Line) || !changing.Contains(r.Line)).ToList());
+        if (result.Command is not { } cmd) return;
         var before = State.Project.Nodes.Select(n => n.Id).ToHashSet();
         if (!State.Dispatch(cmd).Ok) return;
-        State.Notify(L["Imported {0}: {1} updated, {2} added.", _deviceListFile ?? "", _deviceListResult.Updated, _deviceListResult.Added], undoable: true);
+        State.Notify(L["Imported {0}: {1} updated, {2} added.", _deviceListFile ?? "", result.Updated, result.Added], undoable: true);
         _deviceListResult = null;
+        _deviceListRows = null;
         // the result in sight: when an added card is outside the view, the diagram is fitted
         var added = State.Project.Nodes.Where(n => !before.Contains(n.Id)).Select(n => n.Id).ToList();
         if (added.Count == 0 || _canvas is null) return;

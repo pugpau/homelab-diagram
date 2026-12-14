@@ -22,8 +22,13 @@
                 {
                     <p class="muted">@L["With a parent: {0} linked from it (cable, Wi-Fi…) · {1} inside it (items)", r.Connected, r.Inside]</p>
                 }
+                @if (r.LostCandidates > 0)
+                {
+                    <p class="muted">@L["Rows the collector marks as lost candidates (not seen for a while) are listed apart and unticked: tick the ones to import anyway."]</p>
+                }
                 @Group(DeviceListOutcome.Updated, N("Updated"))
                 @Group(DeviceListOutcome.Added, N("New"))
+                @LostGroup()
                 @Group(DeviceListOutcome.Skipped, N("Skipped"))
                 @Group(DeviceListOutcome.Unchanged, N("Already up to date"))
                 @if (r.Warnings.Count > 0)
@@ -47,7 +52,7 @@
                 else
                 {
                     <button type="button" class="btn ghost" @onclick="Close">@L["Cancel"]</button>
-                    <button type="button" class="btn primary" @onclick="Apply">@(r.Updated + r.Added == 1 ? L["Import 1 change"] : L["Import {0} changes", r.Updated + r.Added])</button>
+                    <button type="button" class="btn primary" disabled="@(Chosen == 0)" @onclick="Apply">@(Chosen == 1 ? L["Import 1 change"] : L["Import {0} changes", Chosen])</button>
                 }
             </footer>
         </div>
@@ -59,30 +64,81 @@
     [Parameter] public EventCallback<bool> OpenChanged { get; set; }
     [Parameter] public DeviceListResult? Result { get; set; }
     [Parameter] public string FileName { get; set; } = "";
-    /// <summary>Apply the result's command.</summary>
-    [Parameter] public EventCallback OnApply { get; set; }
+    /// <summary>Apply the chosen rows (their line numbers; every changing row when the user left the ticks alone).</summary>
+    [Parameter] public EventCallback<IReadOnlySet<int>> OnApply { get; set; }
+
+    /// <summary>Rows the user unticked (line numbers). Lost candidates start unticked (netmap FR-D24).</summary>
+    private readonly HashSet<int> _unticked = [];
+    private DeviceListResult? _tickedFor;
+
+    private IEnumerable<DeviceListLine> Changing => Result?.Lines.Where(l => l.Outcome is DeviceListOutcome.Updated or DeviceListOutcome.Added) ?? [];
+    private int Chosen => Changing.Count(l => !_unticked.Contains(l.Row));
+
+    protected override void OnParametersSet()
+    {
+        if (ReferenceEquals(_tickedFor, Result)) return;
+        _tickedFor = Result;
+        _unticked.Clear();
+        foreach (var l in Changing.Where(l => l.Lost)) _unticked.Add(l.Row);
+    }
 
     private Task Close() => OpenChanged.InvokeAsync(false);
 
     private async Task Apply()
     {
+        var chosen = Changing.Where(l => !_unticked.Contains(l.Row)).Select(l => l.Row).ToHashSet();
         await OpenChanged.InvokeAsync(false);
-        await OnApply.InvokeAsync();
+        await OnApply.InvokeAsync(chosen);
     }
+
+    private void Tick(int row, bool on)
+    {
+        if (on) _unticked.Remove(row);
+        else _unticked.Add(row);
+    }
+
+    /// <summary>The lost candidates among the changing rows, listed apart.</summary>
+    private RenderFragment LostGroup() => __builder =>
+    {
+        var lines = Changing.Where(l => l.Lost).ToList();
+        if (lines.Count == 0) return;
+        <section class="devlist-group devlist-lost">
+            <h3 class="subhead">@L["Lost candidates"] · @lines.Count</h3>
+            <ul class="devlist-lines">
+                @foreach (var l in lines)
+                {
+                    var line = l;
+                    <li>
+                        <label class="devlist-tick"><input type="checkbox" checked="@(!_unticked.Contains(line.Row))" @onchange="e => Tick(line.Row, e.Value is true)" /> <strong>@line.Name</strong></label>
+                        <span class="muted"> · @L[line.Outcome == DeviceListOutcome.Added ? "New" : "Updated"]@(line.Details.Count > 0 ? ": " + string.Join("; ", line.Details.Select(d => L[d.Text, d.Args].Value)) : "")</span>
+                    </li>
+                }
+            </ul>
+        </section>
+    };
 
     /// <summary>One group of rows: "pi (by name): MAC dc:a6:… added", "paperless · Docker container in nas › Docker",
     /// "ap · Access point · cable from switch, port 3: IP 10.0.0.3".</summary>
     private RenderFragment Group(DeviceListOutcome outcome, string title) => __builder =>
     {
-        var lines = Result!.Lines.Where(l => l.Outcome == outcome).ToList();
+        var lines = Result!.Lines.Where(l => l.Outcome == outcome && !l.Lost).ToList();
         if (lines.Count == 0) return;
+        var changing = outcome is DeviceListOutcome.Updated or DeviceListOutcome.Added;
         <section class="devlist-group">
             <h3 class="subhead">@L[title] · @lines.Count</h3>
             <ul class="devlist-lines">
                 @foreach (var l in lines)
                 {
+                    var line = l;
                     <li>
-                        <strong>@l.Name</strong>
+                        @if (changing)
+                        {
+                            <label class="devlist-tick"><input type="checkbox" checked="@(!_unticked.Contains(line.Row))" @onchange="e => Tick(line.Row, e.Value is true)" /> <strong>@l.Name</strong></label>
+                        }
+                        else
+                        {
+                            <strong>@l.Name</strong>
+                        }
                         @if (l.Match is { } m)
                         {
                             <span class="muted"> (@L[m.Text, m.Args])</span>

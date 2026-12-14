@@ -1701,6 +1701,9 @@
   <data name="Locked: click to unlock (Ctrl+Shift+L)" xml:space="preserve">
     <value>Locked: click to unlock (Ctrl+Shift+L)</value>
   </data>
+  <data name="Lost candidates" xml:space="preserve">
+    <value>Lost candidates</value>
+  </data>
   <data name="MAC" xml:space="preserve">
     <value>MAC</value>
   </data>
@@ -2549,6 +2552,9 @@
   </data>
   <data name="Rows find their card by name, then IP, then MAC. Nothing changes until you import; one undo takes it all back." xml:space="preserve">
     <value>Rows find their card by name, then IP, then MAC. Nothing changes until you import; one undo takes it all back.</value>
+  </data>
+  <data name="Rows the collector marks as lost candidates (not seen for a while) are listed apart and unticked: tick the ones to import anyway." xml:space="preserve">
+    <value>Rows the collector marks as lost candidates (not seen for a while) are listed apart and unticked: tick the ones to import anyway.</value>
   </data>
   <data name="Runs Docker" xml:space="preserve">
     <value>Runs Docker</value>

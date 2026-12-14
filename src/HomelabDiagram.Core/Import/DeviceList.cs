@@ -70,6 +70,9 @@ public sealed record DeviceListLine(int Row, string Name, DeviceListOutcome Outc
     public bool Inside { get; init; }
     /// <summary>What changes, what a new card gets, or why the row was skipped.</summary>
     public ImmutableList<ImportWarning> Details { get; init; } = [];
+    /// <summary>The collector marked the row as a lost candidate or not seen lately (tags netmap:lost-candidate, netmap:unseen):
+    /// the import summary lists it apart, unticked, so the user decides (netmap FR-D24).</summary>
+    public bool Lost { get; init; }
 }
 
 /// <summary>What importing a device list would do: one command (one undo step), a line per row, and notes for the whole list.</summary>
@@ -85,6 +88,8 @@ public sealed record DeviceListResult(Batch? Command, ImmutableList<DeviceListLi
     public int Connected => Lines.Count(l => l.Via is not null);
     /// <summary>Rows that run inside their parent (items).</summary>
     public int Inside => Lines.Count(l => l.Inside);
+    /// <summary>Rows the collector marked as lost candidates or not seen lately.</summary>
+    public int LostCandidates => Lines.Count(l => l.Lost);
 }
 
 /// <summary>
@@ -530,7 +535,9 @@ public static class DeviceList
                 _cmds.Add(move);
             }
             var batch = _cmds.Count == 0 ? null : new Batch { Commands = [.. _cmds], Name = "Import device list" };
-            return new DeviceListResult(batch, [.. _lines], [.. _warn]);
+            var lostRows = rows.Where(r => r.Tags.Any(t => t is "netmap:lost-candidate" or "netmap:unseen")).Select(r => r.Line).ToHashSet();
+            var lines = _lines.Select(l => lostRows.Contains(l.Row) ? l with { Lost = true } : l).ToList();
+            return new DeviceListResult(batch, [.. lines], [.. _warn]);
         }
 
         private void Skip(DeviceListRow row, string name, string? text = null, params string[] args)

@@ -364,3 +364,28 @@ public class DeviceListTests
         Assert.True(DeviceList.Looks(Fixture("devices.csv")));
     }
 }
+
+public class DeviceListLostCandidateTests
+{
+    /// <summary>netmap FR-D24: rows the collector marks as lost candidates (tag netmap:lost-candidate) or not seen (netmap:unseen)
+    /// are told apart in the import summary, so the user can leave them out.</summary>
+    [Fact]
+    public void Rows_tagged_as_lost_candidates_are_marked_in_the_plan()
+    {
+        var p = TestData.Small();
+        var rows = DeviceList.Parse("""
+            name,ip,kind,tags
+            PC,10.0.10.5,workstation,"netmap:lost-candidate,status:unknown"
+            printer,10.0.10.9,printer,status:ok
+            """);
+        var r = DeviceList.Plan(p, rows);
+        var pc = Assert.Single(r.Lines, l => l.Name == "PC");
+        Assert.True(pc.Lost);
+        Assert.False(Assert.Single(r.Lines, l => l.Name == "printer").Lost);
+        Assert.Equal(1, r.LostCandidates);
+        // planning only the chosen rows is the same call with fewer rows (what the dialog does after the user unticks some)
+        var chosen = DeviceList.Plan(p, rows.Where(x => x.Line != pc.Row).ToList());
+        Assert.DoesNotContain(chosen.Lines, l => l.Name == "PC");
+        Assert.Contains(chosen.Lines, l => l.Name == "printer");
+    }
+}
