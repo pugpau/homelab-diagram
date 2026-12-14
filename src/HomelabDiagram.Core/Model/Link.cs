@@ -90,6 +90,12 @@ public sealed record Link
     public double? LabelAt { get; init; }
     /// <summary>Manual route corners. Empty = routed automatically.</summary>
     public ImmutableList<Pt> Waypoints { get; init; } = [];
+    /// <summary>Health of the link set by a monitoring tool. Optional.</summary>
+    public NodeStatus? Status { get; init; }
+    /// <summary>The problems a monitoring tool found on this link. Optional.</summary>
+    public ImmutableList<Issue>? Issues { get; init; }
+    /// <summary>How the link was found: confirmed (LLDP, CDP, by hand), inferred (MAC table; drawn dashed), unknown. Optional.</summary>
+    public LinkConfidence? Confidence { get; init; }
 
     /// <summary>The route was edited by hand (waypoints or end placement): the router keeps it.</summary>
     [JsonIgnore] public bool Manual => !Waypoints.IsEmpty || A.Placed || B.Placed;

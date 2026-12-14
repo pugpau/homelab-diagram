@@ -203,6 +203,16 @@
                       "items": {
                         "type": "string"
                       }
+                    },
+                    "status": {
+                      "description": "Health of the port set by a monitoring tool (down, errors, flapping…). Optional.",
+                      "enum": [
+                        "ok",
+                        "warning",
+                        "critical",
+                        "unknown",
+                        null
+                      ]
                     }
                   },
                   "required": [
@@ -289,6 +299,121 @@
                     }
                   }
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "type": {
+                      "description": "The kind of problem, as the tool names it: ping_loss, port_down, in_errors, utilization…",
+                      "type": "string"
+                    },
+                    "severity": {
+                      "description": "ok, warning or critical.",
+                      "type": "string"
+                    },
+                    "targetKind": {
+                      "description": "device, interface, link or network.",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "targetId": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "firstDetected": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "lastSeen": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "value": {
+                      "description": "The measured value, as text (\"loss 25 %\", \"0.1 %\").",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "threshold": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "source": {
+                      "description": "The tool that found it (librenms, zabbix, ledger…).",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "resolvedAt": {
+                      "description": "When it was no longer seen; null while it is open.",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "causedBy": {
+                      "description": "The id of the upstream problem this one is a consequence of (the switch above went down).",
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "rootCandidate": {
+                      "description": "The topmost problem of an outage: the one to look at first.",
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "type"
+                  ]
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -569,6 +694,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -666,6 +826,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -752,6 +947,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1039,6 +1269,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1117,6 +1382,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1198,6 +1498,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1296,6 +1631,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1386,6 +1756,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1494,6 +1899,41 @@
                   "description": "A named value on a node: \"Serial: 2130QWR123\", \"Warranty until: 2027-03\".",
                   "$ref": "#/properties/nodes/items/anyOf/0/properties/fields/items"
                 }
+              },
+              "status": {
+                "description": "Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.",
+                "enum": [
+                  "ok",
+                  "warning",
+                  "critical",
+                  "unknown",
+                  null
+                ]
+              },
+              "issues": {
+                "description": "The problems a monitoring tool found on this card (open and recently resolved). Optional.",
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+                  "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+                }
+              },
+              "lastSeen": {
+                "description": "When a monitoring tool last saw this card (ISO 8601 text). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source": {
+                "description": "Which tools the card's data came from (\"nmap;snmp\"). Optional.",
+                "type": [
+                  "string",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -1642,6 +2082,36 @@
                 }
               }
             }
+          },
+          "status": {
+            "description": "Health of the link set by a monitoring tool. Optional.",
+            "enum": [
+              "ok",
+              "warning",
+              "critical",
+              "unknown",
+              null
+            ]
+          },
+          "issues": {
+            "description": "The problems a monitoring tool found on this link. Optional.",
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "description": "One problem a monitoring tool found on a card, a port or a link: what, how bad, since when, last seen, the measured value and the threshold, which tool, and when it went away. Times are ISO 8601 texts as the tool wrote them.",
+              "$ref": "#/properties/nodes/items/anyOf/0/properties/issues/items"
+            }
+          },
+          "confidence": {
+            "description": "How the link was found: confirmed (LLDP, CDP, by hand), inferred (MAC table; drawn dashed), unknown. Optional.",
+            "enum": [
+              "confirmed",
+              "inferred",
+              "unknown",
+              null
+            ]
           }
         },
         "required": [

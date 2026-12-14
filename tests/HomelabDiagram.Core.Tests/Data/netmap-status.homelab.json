@@ -1,0 +1,990 @@
+{
+ "schemaVersion": 3,
+ "meta": {
+  "title": "社内ネットワーク",
+  "labels": [
+   "netmap 2026-12-14T09:16:00"
+  ]
+ },
+ "redaction": {
+  "domain": true,
+  "domainPlaceholder": "redacted.example",
+  "ssidNames": true,
+  "fields": true,
+  "publicIps": true
+ },
+ "vlans": [
+  {
+   "id": "10-20-1-0-24",
+   "name": "10.20.1.0/24",
+   "color": "#58a6ff",
+   "subnet": "10.20.1.0/24"
+  },
+  {
+   "id": "10-20-5-0-24",
+   "name": "10.20.5.0/24",
+   "color": "#f0883e",
+   "subnet": "10.20.5.0/24"
+  },
+  {
+   "id": "203-0-113-0-24",
+   "name": "203.0.113.0/24",
+   "color": "#39c5cf",
+   "subnet": "203.0.113.0/24",
+   "note": "ゲートウェイ 203.0.113.1"
+  },
+  {
+   "id": "office",
+   "name": "office",
+   "color": "#a371f7",
+   "tag": "VLAN 10"
+  },
+  {
+   "id": "printers",
+   "name": "printers",
+   "color": "#3fb950",
+   "tag": "VLAN 20"
+  }
+ ],
+ "nodes": [
+  {
+   "kind": "device",
+   "id": "dev-00000a654321",
+   "role": "other",
+   "name": "OMRON-5-11",
+   "status": "unknown",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "nmap;oui",
+   "ip": "10.20.5.11",
+   "vlan": "10-20-5-0-24",
+   "tags": [
+    "ot:OMRON",
+    "status:unknown"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "00:00:0a:65:43:21"
+    },
+    {
+     "name": "vendor",
+     "value": "OMRON Corporation"
+    },
+    {
+     "name": "status",
+     "value": "unknown"
+    },
+    {
+     "name": "source",
+     "value": "nmap, oui"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-00000c112201",
+   "role": "switch",
+   "name": "本社コアSW",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-14T09:00:00",
+   "source": "arp;fdb;lldp;manual;nmap;oui;snmp;survey",
+   "type": "switch",
+   "ip": "10.20.1.1",
+   "vlan": "10-20-1-0-24",
+   "model": "Cisco C1000-24T",
+   "os": "ios",
+   "notes": "保守業者管理",
+   "tags": [
+    "kind:manual",
+    "role:router",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "00:00:0c:11:22:01, 00:00:0c:11:22:07, 00:00:0c:11:22:08, 00:00:0c:11:22:24"
+    },
+    {
+     "name": "vendor",
+     "value": "Cisco"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "arp, fdb, lldp, manual, nmap, oui, snmp, survey"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "switch"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "manual"
+    },
+    {
+     "name": "otherIps",
+     "value": "203.0.113.1"
+    },
+    {
+     "name": "site",
+     "value": "本社"
+    },
+    {
+     "name": "location",
+     "value": "2F サーバー室 ラック1"
+    },
+    {
+     "name": "owner",
+     "value": "情シス"
+    },
+    {
+     "name": "purpose",
+     "value": "コア"
+    },
+    {
+     "name": "observedFrom",
+     "value": "Gi1/0/7: netmap-agent 2026-12-13 10:00 from 203.0.113.0/24"
+    }
+   ],
+   "ports": [
+    {
+     "id": "Gi1/0/1",
+     "label": "Gi1/0/1",
+     "untagged": "office",
+     "tagged": [
+      "printers"
+     ]
+    },
+    {
+     "id": "Gi1/0/8",
+     "label": "Gi1/0/8",
+     "untagged": "office"
+    },
+    {
+     "id": "Gi1/0/7",
+     "label": "Gi1/0/7 (netmap-agent 2026-12-13 10:00)"
+    }
+   ],
+   "showPortRow": true
+  },
+  {
+   "kind": "device",
+   "id": "dev-00000c112205",
+   "role": "switch",
+   "name": "Cisco-5-1",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "nmap;oui",
+   "type": "switch",
+   "ip": "10.20.5.1",
+   "vlan": "10-20-5-0-24",
+   "tags": [
+    "kind:vendor:Cisco",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "00:00:0c:11:22:05"
+    },
+    {
+     "name": "vendor",
+     "value": "Cisco Systems, Inc"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "nmap, oui"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "switch"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "vendor:Cisco"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-001d73aabb01",
+   "role": "switch",
+   "name": "edge-sw",
+   "status": "critical",
+   "issues": [
+    {
+     "id": "ping_loss:dev-001d73aabb01",
+     "type": "ping_loss",
+     "severity": "critical",
+     "targetKind": "device",
+     "targetId": "dev-001d73aabb01",
+     "firstDetected": "2026-12-14T09:10:00",
+     "lastSeen": "2026-12-14T09:10:00",
+     "value": "3 回連続で応答なし",
+     "threshold": "3 回連続",
+     "source": "librenms",
+     "resolvedAt": null,
+     "causedBy": null,
+     "rootCandidate": false
+    }
+   ],
+   "lastSeen": "2026-12-14T09:00:00",
+   "source": "fdb;snmp;survey",
+   "type": "switch",
+   "ip": "203.0.113.2",
+   "vlan": "203-0-113-0-24",
+   "model": "GS1900-24",
+   "os": "zyxel",
+   "notes": "[critical] ping_loss: 3 回連続で応答なし(2026-12-14T09:10)",
+   "tags": [
+    "issue:ping_loss",
+    "kind:lldp:Bridge",
+    "role:dhcp",
+    "role:dns",
+    "status:critical"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "00:1d:73:aa:bb:01, 00:1d:73:aa:bb:05, 00:1d:73:aa:bb:08"
+    },
+    {
+     "name": "status",
+     "value": "critical"
+    },
+    {
+     "name": "source",
+     "value": "fdb, snmp, survey"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "switch"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "lldp:Bridge"
+    }
+   ],
+   "ports": [
+    {
+     "id": "1",
+     "label": "1"
+    },
+    {
+     "id": "5",
+     "label": "5"
+    },
+    {
+     "id": "8",
+     "label": "8"
+    }
+   ],
+   "showPortRow": true
+  },
+  {
+   "kind": "device",
+   "id": "dev-001d73aabb21",
+   "role": "ap",
+   "name": "2F無線AP",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "arp;manual;nmap;oui",
+   "type": "access point",
+   "ip": "10.20.1.21",
+   "vlan": "10-20-1-0-24",
+   "model": "Buffalo Inc. WAPM-AX4R",
+   "tags": [
+    "kind:manual",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "00:1d:73:aa:bb:21"
+    },
+    {
+     "name": "vendor",
+     "value": "Buffalo Inc."
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "arp, manual, nmap, oui"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "ap"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "manual"
+    },
+    {
+     "name": "otherIps",
+     "value": "203.0.113.21"
+    },
+    {
+     "name": "site",
+     "value": "本社"
+    },
+    {
+     "name": "location",
+     "value": "2F 天井"
+    },
+    {
+     "name": "owner",
+     "value": "情シス"
+    },
+    {
+     "name": "purpose",
+     "value": "事務所Wi-Fi"
+    }
+   ],
+   "ports": [
+    {
+     "id": "nic",
+     "label": "LAN"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-001d73aabb40",
+   "role": "other",
+   "name": "dev-001d73aabb40",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-14T09:00:00",
+   "source": "fdb",
+   "tags": [
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "00:1d:73:aa:bb:40"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "fdb"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ],
+   "ports": [
+    {
+     "id": "nic",
+     "label": "LAN"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-080070123456",
+   "role": "other",
+   "name": "Mitsubishi-5-10",
+   "status": "unknown",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "nmap;oui",
+   "ip": "10.20.5.10",
+   "vlan": "10-20-5-0-24",
+   "tags": [
+    "ot:Mitsubishi Electric",
+    "status:unknown"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "08:00:70:12:34:56"
+    },
+    {
+     "name": "vendor",
+     "value": "Mitsubishi Electric Corporation"
+    },
+    {
+     "name": "status",
+     "value": "unknown"
+    },
+    {
+     "name": "source",
+     "value": "nmap, oui"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-a8bbcc000001",
+   "role": "other",
+   "name": "dev-a8bbcc000001",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-14T09:00:00",
+   "source": "fdb",
+   "tags": [
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "a8:bb:cc:00:00:01"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "fdb"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ],
+   "ports": [
+    {
+     "id": "nic",
+     "label": "LAN"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-a8bbcc000002",
+   "role": "other",
+   "name": "dev-a8bbcc000002",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-14T09:00:00",
+   "source": "fdb",
+   "tags": [
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "a8:bb:cc:00:00:02"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "fdb"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ],
+   "ports": [
+    {
+     "id": "nic",
+     "label": "LAN"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-f8b156000023",
+   "role": "ap",
+   "name": "netmap-agent(自機)",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "survey",
+   "type": "access point",
+   "ip": "203.0.113.23",
+   "vlan": "203-0-113-0-24",
+   "tags": [
+    "kind:hostname:ap-",
+    "netmap:self",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "f8:b1:56:00:00:23"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "survey"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "ap"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "hostname:ap-"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "dev-f8b156ddee53",
+   "role": "workstation",
+   "name": "営業03",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-14T09:00:00",
+   "source": "arp;fdb;manual;nmap;oui",
+   "ip": "10.20.1.53",
+   "vlan": "10-20-1-0-24",
+   "notes": "持ち出しあり",
+   "tags": [
+    "kind:manual",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "f8:b1:56:dd:ee:53"
+    },
+    {
+     "name": "vendor",
+     "value": "Dell Inc."
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "arp, fdb, manual, nmap, oui"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "pc"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "manual"
+    },
+    {
+     "name": "otherIps",
+     "value": "203.0.113.53"
+    },
+    {
+     "name": "site",
+     "value": "本社"
+    },
+    {
+     "name": "location",
+     "value": "2F 営業"
+    },
+    {
+     "name": "owner",
+     "value": "営業部"
+    }
+   ],
+   "ports": [
+    {
+     "id": "nic",
+     "label": "LAN"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "ip-10-20-1-77",
+   "role": "other",
+   "name": "host-1-77",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "nmap",
+   "ip": "10.20.1.77",
+   "vlan": "10-20-1-0-24",
+   "tags": [
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "MAC",
+     "value": "a6:12:34:56:78:9a"
+    },
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "nmap"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "ip-10-20-1-90",
+   "role": "other",
+   "name": "host-1-90",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "nmap",
+   "ip": "10.20.1.90",
+   "vlan": "10-20-1-0-24",
+   "tags": [
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "nmap"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "unknown"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "ip-203-0-113-3",
+   "role": "server",
+   "name": "host-113-3",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-13T10:00:00",
+   "source": "survey",
+   "ip": "203.0.113.3",
+   "vlan": "203-0-113-0-24",
+   "tags": [
+    "kind:survey:dns",
+    "role:dns",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "survey"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-13T10:00:00"
+    },
+    {
+     "name": "kind",
+     "value": "server"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "survey:dns"
+    }
+   ]
+  },
+  {
+   "kind": "device",
+   "id": "relay-dev-001d73aabb01-8",
+   "role": "switch",
+   "name": "不明な中継機器",
+   "status": "ok",
+   "issues": [],
+   "lastSeen": "2026-12-14T09:16:00",
+   "source": "fdb",
+   "type": "switch",
+   "notes": "edge-sw の 8 の先に MAC が 2 個見える(未管理ハブ・AP・仮想化ホストのいずれか)",
+   "tags": [
+    "kind:fdb:multiple-macs",
+    "netmap:unknown-relay",
+    "status:ok"
+   ],
+   "fields": [
+    {
+     "name": "status",
+     "value": "ok"
+    },
+    {
+     "name": "source",
+     "value": "fdb"
+    },
+    {
+     "name": "firstSeen",
+     "value": "2026-12-14T09:16:00"
+    },
+    {
+     "name": "lastSeen",
+     "value": "2026-12-14T09:16:00"
+    },
+    {
+     "name": "kind",
+     "value": "switch"
+    },
+    {
+     "name": "kindEvidence",
+     "value": "fdb:multiple-macs"
+    }
+   ],
+   "ports": [
+    {
+     "id": "uplink",
+     "label": "上り"
+    },
+    {
+     "id": "p1",
+     "label": "?"
+    },
+    {
+     "id": "p2",
+     "label": "?"
+    }
+   ],
+   "showPortRow": true
+  }
+ ],
+ "links": [
+  {
+   "id": "link-2",
+   "kind": "cable",
+   "a": {
+    "node": "dev-00000c112201",
+    "port": "Gi1/0/1"
+   },
+   "b": {
+    "node": "dev-001d73aabb01",
+    "port": "1"
+   },
+   "label": "確定(LLDP)",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "link-3",
+   "kind": "cable",
+   "a": {
+    "node": "dev-00000c112201",
+    "port": "Gi1/0/7"
+   },
+   "b": {
+    "node": "dev-001d73aabb21",
+    "port": "nic"
+   },
+   "label": "確定(手入力)",
+   "confidence": "confirmed"
+  },
+  {
+   "id": "link-4",
+   "kind": "cable",
+   "a": {
+    "node": "dev-00000c112201",
+    "port": "Gi1/0/8"
+   },
+   "b": {
+    "node": "dev-001d73aabb40",
+    "port": "nic"
+   },
+   "label": "推定(FDB)",
+   "confidence": "inferred"
+  },
+  {
+   "id": "link-5",
+   "kind": "cable",
+   "a": {
+    "node": "dev-001d73aabb01",
+    "port": "5"
+   },
+   "b": {
+    "node": "dev-f8b156ddee53",
+    "port": "nic"
+   },
+   "label": "推定(FDB)",
+   "confidence": "inferred"
+  },
+  {
+   "id": "link-6",
+   "kind": "cable",
+   "a": {
+    "node": "dev-001d73aabb01",
+    "port": "8"
+   },
+   "b": {
+    "node": "relay-dev-001d73aabb01-8",
+    "port": "uplink"
+   },
+   "label": "推定(FDB)",
+   "confidence": "inferred"
+  },
+  {
+   "id": "link-7",
+   "kind": "cable",
+   "a": {
+    "node": "relay-dev-001d73aabb01-8",
+    "port": "p1"
+   },
+   "b": {
+    "node": "dev-a8bbcc000001",
+    "port": "nic"
+   },
+   "label": "推定(FDB)",
+   "confidence": "inferred"
+  },
+  {
+   "id": "link-8",
+   "kind": "cable",
+   "a": {
+    "node": "relay-dev-001d73aabb01-8",
+    "port": "p2"
+   },
+   "b": {
+    "node": "dev-a8bbcc000002",
+    "port": "nic"
+   },
+   "label": "推定(FDB)",
+   "confidence": "inferred"
+  }
+ ]
+}

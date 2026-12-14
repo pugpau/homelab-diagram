@@ -47,6 +47,18 @@ public abstract record Node
     /// <summary>Named values such as Serial, MAC, Warranty until (at most 30). A device card draws the fields marked show.</summary>
     [JsonPropertyOrder(103)]
     public ImmutableList<NodeField>? Fields { get; init; }
+    /// <summary>Health set by a monitoring tool: ok, warning, critical or unknown. Colours the card; optional.</summary>
+    [JsonPropertyOrder(104)]
+    public NodeStatus? Status { get; init; }
+    /// <summary>The problems a monitoring tool found on this card (open and recently resolved). Optional.</summary>
+    [JsonPropertyOrder(105)]
+    public ImmutableList<Issue>? Issues { get; init; }
+    /// <summary>When a monitoring tool last saw this card (ISO 8601 text). Optional.</summary>
+    [JsonPropertyOrder(106)]
+    public string? LastSeen { get; init; }
+    /// <summary>Which tools the card's data came from ("nmap;snmp"). Optional.</summary>
+    [JsonPropertyOrder(107)]
+    public string? Source { get; init; }
 
     [JsonIgnore]
     public string Kind => this switch
@@ -295,6 +307,8 @@ public sealed record Port
     public PortType Type { get; init; } = PortType.Rj45;
     public string? Untagged { get; init; }
     public ImmutableList<string> Tagged { get; init; } = [];
+    /// <summary>Health of the port set by a monitoring tool (down, errors, flapping…). Optional.</summary>
+    public NodeStatus? Status { get; init; }
 
     [JsonIgnore] public bool IsTrunk => Tagged.Count > 0;
 }
