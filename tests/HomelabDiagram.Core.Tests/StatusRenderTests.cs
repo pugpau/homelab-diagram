@@ -47,6 +47,15 @@ public class StatusRenderTests
         Assert.Contains("jack-status", svg);
     }
 
+    /// <summary>The export is XML: no element may carry two class attributes (a second one made a file no XML reader opened).</summary>
+    [Fact]
+    public void The_export_with_every_status_mark_is_well_formed_xml()
+    {
+        var p = WithStatus().Run(new SetNodeProps { Id = "srv", Props = new JsonObject { ["tags"] = new JsonArray("netmap:lost-candidate") } });
+        System.Xml.Linq.XDocument.Parse(Svg(p));
+        System.Xml.Linq.XDocument.Parse(Svg(ProjectJson.Deserialize(File.ReadAllText(Repo.Path_("tests", "HomelabDiagram.Core.Tests", "Data", "netmap-status.homelab.json")))));
+    }
+
     [Fact]
     public void An_inferred_cable_is_dashed_and_a_confirmed_one_is_not()
     {

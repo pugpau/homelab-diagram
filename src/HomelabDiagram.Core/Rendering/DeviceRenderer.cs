@@ -471,7 +471,11 @@ internal sealed class DeviceRenderer(Draw d)
     {
         var g = d.Group("jack");
         var portStatus = Ctx.StatusColor(port.Status);
-        if (portStatus is not null) g.A("class", $"jack jack-status jack-status-{RenderContext.StatusWord(port.Status)}");
+        if (portStatus is not null)
+        {
+            g.Attrs.RemoveAll(a => a.Key == "class");   // one class attribute: the export is XML
+            g.A("class", $"jack jack-status jack-status-{RenderContext.StatusWord(port.Status)}");
+        }
         var cable = Ctx.Project.LinkAt(n.Id, port.Id);
         var x = cx - w / 2;
         const double h = 36;
