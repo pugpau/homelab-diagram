@@ -186,8 +186,14 @@
      "untagged": "office"
     },
     {
+     "id": "Gi1/0/24",
+     "label": "Gi1/0/24",
+     "status": "critical"
+    },
+    {
      "id": "Gi1/0/7",
-     "label": "Gi1/0/7 (netmap-agent 2026-12-13 10:00)"
+     "label": "Gi1/0/7",
+     "short": "netmap-agent 2026-12-13 10:00"
     }
    ],
    "showPortRow": true
@@ -256,8 +262,8 @@
      "severity": "critical",
      "targetKind": "device",
      "targetId": "dev-001d73aabb01",
-     "firstDetected": "2026-12-14T09:10:00",
-     "lastSeen": "2026-12-14T09:10:00",
+     "firstDetected": "2026-12-14T09:15:00",
+     "lastSeen": "2026-12-14T09:15:00",
      "value": "3 回連続で応答なし",
      "threshold": "3 回連続",
      "source": "librenms",
@@ -273,7 +279,7 @@
    "vlan": "203-0-113-0-24",
    "model": "GS1900-24",
    "os": "zyxel",
-   "notes": "[critical] ping_loss: 3 回連続で応答なし(2026-12-14T09:10)",
+   "notes": "[critical] ping_loss: 3 回連続で応答なし(2026-12-14T09:15)",
    "tags": [
     "issue:ping_loss",
     "kind:lldp:Bridge",
