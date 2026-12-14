@@ -70,7 +70,7 @@
 
     /// <summary>Cards and links a monitoring tool gave a status: the status layer is offered when there are any.</summary>
     private int StatusCount => State.Project.Nodes.Count(n => n.Status is not null || n.Issues is { Count: > 0 })
-        + State.Project.Links.Count(l => l.Status is not null || l.Confidence is not null);
+        + State.Project.Links.Count(l => l.Status is not null || l.Confidence is not null || l.Issues is { Count: > 0 });
 
     protected override void OnInitialized() => State.Changed += Refresh;
     public void Dispose() => State.Changed -= Refresh;

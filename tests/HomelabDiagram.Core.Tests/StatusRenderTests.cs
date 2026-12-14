@@ -66,6 +66,11 @@ public class StatusRenderTests
         Assert.DoesNotContain("status-critical", svg);
         Assert.DoesNotContain("status-mark", svg);
         Assert.DoesNotContain("jack-status", svg);
+        Assert.DoesNotContain("confidence-inferred", svg);   // the dash belongs to the layer too (FR-D23)
+        var lost = TestData.Small().Run(
+            new SetNodeProps { Id = "pc", Props = new JsonObject { ["tags"] = new JsonArray("netmap:lost-candidate") } },
+            new SetStatusLayer { Hidden = true });
+        Assert.DoesNotContain("lost-candidate", Svg(lost));
         var json = ProjectJson.Serialize(p);
         Assert.Contains("\"hideStatus\": true", json);
         Assert.True(ProjectJson.Deserialize(json).HideStatus);

@@ -688,11 +688,10 @@
     private async Task ApplyDeviceList(IReadOnlySet<int> chosen)
     {
         if (_deviceListResult is null || _deviceListRows is null) return;
-        // the rows the user left ticked (netmap FR-D24: lost candidates start unticked); planned again on the current project
-        var result = _deviceListResult;
-        var changing = result.Lines.Where(l => l.Outcome is HomelabDiagram.Core.Import.DeviceListOutcome.Updated or HomelabDiagram.Core.Import.DeviceListOutcome.Added).Select(l => l.Row).ToHashSet();
-        if (!chosen.SetEquals(changing))
-            result = HomelabDiagram.Core.Import.DeviceList.Plan(State.Project, _deviceListRows.Where(r => chosen.Contains(r.Line) || !changing.Contains(r.Line)).ToList());
+        // the rows the user left ticked (netmap FR-D24: lost candidates start unticked), planned again on the project as it is
+        // now (the diagram may have changed while the summary was open)
+        var changing = _deviceListResult.Lines.Where(l => l.Outcome is HomelabDiagram.Core.Import.DeviceListOutcome.Updated or HomelabDiagram.Core.Import.DeviceListOutcome.Added).Select(l => l.Row).ToHashSet();
+        var result = HomelabDiagram.Core.Import.DeviceList.Plan(State.Project, _deviceListRows.Where(r => chosen.Contains(r.Line) || !changing.Contains(r.Line)).ToList());
         if (result.Command is not { } cmd) return;
         var before = State.Project.Nodes.Select(n => n.Id).ToHashSet();
         if (!State.Dispatch(cmd).Ok) return;

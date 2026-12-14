@@ -107,19 +107,21 @@ internal sealed class DeviceRenderer(Draw d)
         // the status layer (netmap): a warning or fault colours the frame and adds a mark; a card not seen lately is faded
         var worst = StatusInfo.Worst(p, n);
         var statusColor = Ctx.StatusColor(worst);
-        var cls = "node device";
+        var baseClass = g.Attrs.Find(a => a.Key == "class").Value ?? "node device";
+        var cls = baseClass;
         if (statusColor is not null)
         {
             stroke = statusColor;
             sw = worst == NodeStatus.Critical ? sw + 1.2 : sw + 0.6;
             cls += $" status status-{RenderContext.StatusWord(worst)}";
         }
-        if (n.Tags?.Contains("netmap:lost-candidate") == true)
+        // a card the monitoring has not seen for a while is faded: part of the status layer too
+        if (Ctx.ShowsStatus && n.Tags?.Contains("netmap:lost-candidate") == true)
         {
             cls += " lost-candidate";
             g.A("opacity", 0.45);
         }
-        if (cls != "node device")
+        if (cls != baseClass)
         {
             g.Attrs.RemoveAll(a => a.Key == "class");
             g.A("class", cls);

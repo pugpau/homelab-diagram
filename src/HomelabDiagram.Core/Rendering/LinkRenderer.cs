@@ -75,7 +75,7 @@ public static class LinkRenderer
             cls += $" status status-{RenderContext.StatusWord(c.Status)}";
             look = look with { Trunk = false, Color = statusColor };
         }
-        var inferred = c.Confidence == LinkConfidence.Inferred;
+        var inferred = ctx.ShowsStatus && c.Confidence == LinkConfidence.Inferred;   // the dash is part of the status layer
         if (inferred) cls += " confidence-inferred";
         var g = d.Group(cls).A("data-cable", c.Id);
         var pts = rc.Points;
